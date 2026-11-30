@@ -1,6 +1,6 @@
 ---
 source_url: https://www.americansocceranalysis.com/home
-scraped_at: 2026-11-23T20:40:14.893103+00:00
+scraped_at: 2026-11-30T21:44:15.505830+00:00
 source: americansocceranalysis.com
 ---
 
@@ -17,6 +17,16 @@ American Soccer Analysis — American Soccer Analysis
 [![American Soccer Analysis](https://images.squarespace-cdn.com/content/v1/5352fb7ce4b0bf79997bfc81/1435180609079-51SLX979FJ44N8A4R9PG/banner-03.png?format=1500w)](https://www.americansocceranalysis.com/)
 
 No results found
+
+[![How the Turn Tables](https://images.squarespace-cdn.com/content/v1/5352fb7ce4b0bf79997bfc81/1795626854473-Q1W52RS0QPBVS2XKJX6V/turntables.jpeg)](https://www.americansocceranalysis.com/home/2026/11/25/how-the-turn-tables)
+
+By Kieran Doyle
+
+I was sitting in bad traffic a few weeks ago and was on the phone with one of my coaching friends, who was in the midst of their playoff run in the Canadian college season. We were talking about how playoff soccer immediately turns players into pumpkins: everyone is scared to play passes to people who can turn, and players who can turn are scared to do so. Through the first few weeks of the MLS playoffs and the entire NWSL playoff run, I felt the same.
+
+So I started by looking at exactly that: do players turn less in the playoffs? First, that required defining what a “turn” actually is.
+
+[Read More](https://www.americansocceranalysis.com/home/2026/11/25/how-the-turn-tables)
 
 [![The Defense Problem: Why WAR doesn't work for soccer yet, and what we're learning on the way](https://images.squarespace-cdn.com/content/v1/5352fb7ce4b0bf79997bfc81/1795412564864-WK8O7BSOQE2EMHDRDQI3/image4.png)](https://www.americansocceranalysis.com/home/2026/11/23/the-defense-problem-why-war-doesnt-work-for-soccer-yet-and-what-were-learning-on-the-way)
 
@@ -106,18 +116,6 @@ Then take all those things, stick it in some neural networks, and try to predict
 Where my brain went when I read this paper six years ago was, wow, this would be a great approach to trying to figure out how good young players might be. Three months after this, MLS Next Pro started its inaugural season, in March of 2022. While Opta’s work on this was based on some 26,000 samples and 2600 transfers, after four seasons of MLS Next Pro we certainly don’t have 2600 players graduating to their first team, but we might have enough to try.
 
 [Read More](https://www.americansocceranalysis.com/home/2026/8/22/replication-project-ish-projecting-mls-performance-based-on-mls-next-pro-data)
-
-[![Scream and Shout: an xClaim Model for Goalkeeper Cross Collection](https://images.squarespace-cdn.com/content/v1/5352fb7ce4b0bf79997bfc81/1785390163930-J0YZ9705RRYJJR777CLH/xclaim_cross_type_clusters_v3.png)](https://www.americansocceranalysis.com/home/2026/7/29/scream-and-shout-an-xclaim-model-for-goalkeeper-cross-collection)
-
-[By Kieran Doyle](https://bsky.app/profile/kierdoyle.bsky.social)
-
-Ever since we built [goals added (g+)](https://www.americansocceranalysis.com/what-are-goals-added) oh so many years ago, I’ve largely been unhappy with how we’ve treated goalkeepers here at ASA. ASA, the masterful puppeteer in the shadows crafting the rise of [Matt Turner and Djordje Petrovic](https://www.americansocceranalysis.com/home/2023/8/28/thomas-bayes-meet-djordje-petrovic) to the Premier League, letting them down! And so, my fellow analytics practitioners, ask not what your goalkeeper can do for you, but what you can do for your goalkeeper.
-
-ASA and the analytics community at large has gotten to a pretty good place with goalkeeper shotstopping, at least with event only data. You scale the saves they make by the quality of chances they face, you accept that’s a pretty noisy metric season to season, it tracks directly to goals, it’s sort of easy. We have done a somewhat less good job looking at how the other parts of being a goalkeeper impact the game. Goals added does an okay job, assigning the value of their sweeping to the situations they interrupt. But it’s an imperfect picture, the whole point of sweeping is that you are preventing a much more dangerous situation from occurring further down the road, but where you are now is not actually that dangerous on its own. The ball playing side is similar, goalkeepers are so far from goal that aside from long kicks up the field, virtually all the passing they do is meaningless in the eye of a possession value model.
-
-Today, though, we start with cross claiming. If you take the entire MLS dataset we have at ASA, the most productive cross claiming season by g+ is about +0.5 g+ across the entire season. Half a goal. Intercepting a cross in the 6 yard box off the head of a striker itself is worth half a goal! It’s wrong, and I won’t stand for this goalkeeper cross claiming erasure #GKUnion.
-
-[Read More](https://www.americansocceranalysis.com/home/2026/7/29/scream-and-shout-an-xclaim-model-for-goalkeeper-cross-collection)
 
 0items
 

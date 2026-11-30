@@ -1,6 +1,6 @@
 ---
 source_url: https://fbref.com/en/comps/22/passing/Major-League-Soccer-Stats
-scraped_at: 2026-11-23T20:38:57.470099+00:00
+scraped_at: 2026-11-30T21:43:27.482532+00:00
 source: fbref.com
 ---
 

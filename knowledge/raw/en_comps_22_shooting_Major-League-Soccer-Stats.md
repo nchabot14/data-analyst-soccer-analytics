@@ -1,6 +1,6 @@
 ---
 source_url: https://fbref.com/en/comps/22/shooting/Major-League-Soccer-Stats
-scraped_at: 2026-11-23T20:38:48.989898+00:00
+scraped_at: 2026-11-30T21:43:20.982415+00:00
 source: fbref.com
 ---
 
