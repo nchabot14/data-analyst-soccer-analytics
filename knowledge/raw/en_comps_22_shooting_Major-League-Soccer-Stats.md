@@ -1,10 +1,10 @@
 ---
 source_url: https://fbref.com/en/comps/22/shooting/Major-League-Soccer-Stats
-scraped_at: 2026-11-30T21:43:20.982415+00:00
+scraped_at: 2026-12-07T22:11:30.261499+00:00
 source: fbref.com
 ---
 
-![ Logo](https://cdn.ssref.net/req/202611040/tlogo/fb/22.png)
+![ Logo](https://cdn.ssref.net/req/202612020/tlogo/fb/22.png)
 
 # 2026 Major League Soccer Shooting Stats
 

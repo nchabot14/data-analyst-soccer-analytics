@@ -1,6 +1,6 @@
 ---
 source_url: https://fbref.com/en/players/8b04d6c1/Jordi-Alba
-scraped_at: 2026-11-30T21:43:53.581896+00:00
+scraped_at: 2026-12-07T22:11:59.597445+00:00
 source: fbref.com
 ---
 
@@ -16,7 +16,7 @@ source: fbref.com
 
 **Born:**
 August 5, 1995
-(Age: 31-117d)
+(Age: 31-124d)
 
 in Copenhagen, Denmark
 
@@ -48,19 +48,19 @@ More Player Info
 
 **MP**
 
-9
+10
 
 4
 
 **Min**
 
-803
+893
 
 296
 
 **Gls**
 
-1
+2
 
 0
 
@@ -119,7 +119,7 @@ Stathead & Player Comparison
 
   - [Player Match Finder](https://www.sports-reference.com/stathead/fbref/player-match-finder.cgi?player_id=8b04d6c1&comp_gender=m&utm_source=fb&utm_medium=sr_xsite&utm_campaign=2023_11_player_innernav_stathead)
   - [Player Season Finder](https://www.sports-reference.com/stathead/fbref/player-season-finder.cgi?player_id=8b04d6c1&comp_gender=m&utm_source=fb&utm_medium=sr_xsite&utm_campaign=2023_11_player_innernav_stathead)
-  - [Player Comparison](https://fbref.com/en/stathead/player_comparison.cgi?show_form=1&request=1&sum=0&comp_type=by_type&dom_lg=1&player_id1=8b04d6c1&p1yrfrom=2026-2027&player_id2=57d88cf9&p2yrfrom=2026-2027&player_id3=0ddabe9e&p3yrfrom=2026&player_id4=5ff4ab71&p4yrfrom=2026-2027&player_id5=6025fab1&p5yrfrom=2026-2027&player_id6=3741ca58&p6yrfrom=2026-2027)
+  - [Player Comparison](https://fbref.com/en/stathead/player_comparison.cgi?show_form=1&request=1&sum=0&comp_type=by_type&dom_lg=1&player_id1=8b04d6c1&p1yrfrom=2026-2027&player_id2=57d88cf9&p2yrfrom=2026-2027&player_id3=0ddabe9e&p3yrfrom=2026&player_id4=5ff4ab71&p4yrfrom=2026-2027&player_id5=3741ca58&p5yrfrom=2026-2027&player_id6=6025fab1&p6yrfrom=2026-2027)
 
 - Stats by Competition
 
@@ -164,13 +164,13 @@ Stathead & Player Comparison
 
   - [Player Match Finder](https://www.sports-reference.com/stathead/fbref/player-match-finder.cgi?player_id=8b04d6c1&comp_gender=m&utm_source=fb&utm_medium=sr_xsite&utm_campaign=2023_11_player_innernav_stathead)
   - [Player Season Finder](https://www.sports-reference.com/stathead/fbref/player-season-finder.cgi?player_id=8b04d6c1&comp_gender=m&utm_source=fb&utm_medium=sr_xsite&utm_campaign=2023_11_player_innernav_stathead)
-  - [Player Comparison](https://fbref.com/en/stathead/player_comparison.cgi?show_form=1&request=1&sum=0&comp_type=by_type&dom_lg=1&player_id1=8b04d6c1&p1yrfrom=2026-2027&player_id2=57d88cf9&p2yrfrom=2026-2027&player_id3=0ddabe9e&p3yrfrom=2026&player_id4=5ff4ab71&p4yrfrom=2026-2027&player_id5=6025fab1&p5yrfrom=2026-2027&player_id6=3741ca58&p6yrfrom=2026-2027)
+  - [Player Comparison](https://fbref.com/en/stathead/player_comparison.cgi?show_form=1&request=1&sum=0&comp_type=by_type&dom_lg=1&player_id1=8b04d6c1&p1yrfrom=2026-2027&player_id2=57d88cf9&p2yrfrom=2026-2027&player_id3=0ddabe9e&p3yrfrom=2026&player_id4=5ff4ab71&p4yrfrom=2026-2027&player_id5=3741ca58&p5yrfrom=2026-2027&player_id6=6025fab1&p6yrfrom=2026-2027)
 
 - On this page
 
 
   - [Last 5 Matches](https://fbref.com/en/players/8b04d6c1/Pierre-Hojbjerg#all_last_5_matchlogs)
-  - [Player News](https://fbref.com/en/players/8b04d6c1/Pierre-Hojbjerg#all_6326905798)
+  - [Player News](https://fbref.com/en/players/8b04d6c1/Pierre-Hojbjerg#all_5175324875)
   - [Standard Stats](https://fbref.com/en/players/8b04d6c1/Pierre-Hojbjerg#all_stats_standard)
   - [Shooting](https://fbref.com/en/players/8b04d6c1/Pierre-Hojbjerg#all_stats_shooting)
   - [Playing Time](https://fbref.com/en/players/8b04d6c1/Pierre-Hojbjerg#all_stats_playing_time)
@@ -221,11 +221,11 @@ Domestic Leagues
 | --- | --- | --- |
 | Date | Day | Comp | Round | Venue | Result | Squad | Opponent | Start | Pos | Min | Gls | Ast | PK | PKatt | Sh | SoT | CrdY | CrdR | Fls | Fld | Off | Crs | TklW | Int | OG | PKwon | PKcon | Match Report |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [2026-12-06](https://fbref.com/en/matches/2f8f6008/Marseille-Nice-December-6-2026-Ligue-1) | Sun | [Ligue 1](https://fbref.com/en/comps/13/Ligue-1-Stats) | [Matchweek 13](https://fbref.com/en/comps/13/Ligue-1-Stats) | Home | W 1–0 | [Marseille](https://fbref.com/en/squads/5725cc7b/Marseille-Stats) | [Nice](https://fbref.com/en/squads/132ebc33/Nice-Stats) | Y | DM | 90 | 1 | 0 | 0 | 0 | 4 | 1 | 1 | 0 | 1 | 1 | 0 | 0 | 0 | 3 | 0 |  |  | [Match Report](https://fbref.com/en/matches/2f8f6008/Marseille-Nice-December-6-2026-Ligue-1) |
 | [2026-11-29](https://fbref.com/en/matches/d7a16580/Auxerre-Marseille-November-29-2026-Ligue-1) | Sun | [Ligue 1](https://fbref.com/en/comps/13/Ligue-1-Stats) | [Matchweek 12](https://fbref.com/en/comps/13/Ligue-1-Stats) | Away | W 2–0 | [Marseille](https://fbref.com/en/squads/5725cc7b/Marseille-Stats) | [Auxerre](https://fbref.com/en/squads/5ae09109/Auxerre-Stats) | Y | DM | 90 | 0 | 0 | 0 | 0 | 2 | 1 | 0 | 0 | 1 | 4 | 0 | 0 | 3 | 1 | 0 |  |  | [Match Report](https://fbref.com/en/matches/d7a16580/Auxerre-Marseille-November-29-2026-Ligue-1) |
 | [2026-11-08](https://fbref.com/en/matches/584a366c/Lens-Marseille-November-8-2026-Ligue-1) | Sun | [Ligue 1](https://fbref.com/en/comps/13/Ligue-1-Stats) | [Matchweek 10](https://fbref.com/en/comps/13/Ligue-1-Stats) | Away | W 2–1 | [Marseille](https://fbref.com/en/squads/5725cc7b/Marseille-Stats) | [Lens](https://fbref.com/en/squads/fd4e0f7d/Lens-Stats) | Y | DM | 90 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 1 | 4 | 0 |  |  | [Match Report](https://fbref.com/en/matches/584a366c/Lens-Marseille-November-8-2026-Ligue-1) |
 | [2026-11-01](https://fbref.com/en/matches/2d536442/Marseille-Toulouse-November-1-2026-Ligue-1) | Sun | [Ligue 1](https://fbref.com/en/comps/13/Ligue-1-Stats) | [Matchweek 9](https://fbref.com/en/comps/13/Ligue-1-Stats) | Home | W 2–0 | [Marseille](https://fbref.com/en/squads/5725cc7b/Marseille-Stats) | [Toulouse](https://fbref.com/en/squads/3f8c4b5f/Toulouse-Stats) | Y | DM | 90 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 4 | 2 | 0 | 0 | 1 | 1 | 0 |  |  | [Match Report](https://fbref.com/en/matches/2d536442/Marseille-Toulouse-November-1-2026-Ligue-1) |
 | [2026-10-25](https://fbref.com/en/matches/026599c2/Marseille-Le-Havre-October-25-2026-Ligue-1) | Sun | [Ligue 1](https://fbref.com/en/comps/13/Ligue-1-Stats) | [Matchweek 8](https://fbref.com/en/comps/13/Ligue-1-Stats) | Home | W 4–3 | [Marseille](https://fbref.com/en/squads/5725cc7b/Marseille-Stats) | [Le Havre](https://fbref.com/en/squads/5c2737db/Le-Havre-Stats) | Y | DM | 83 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 3 | 3 | 0 | 0 | 0 | 3 | 0 |  |  | [Match Report](https://fbref.com/en/matches/026599c2/Marseille-Le-Havre-October-25-2026-Ligue-1) |
-| [2026-09-20](https://fbref.com/en/matches/233ec102/Marseille-Paris-Saint-Germain-September-20-2026-Ligue-1) | Sun | [Ligue 1](https://fbref.com/en/comps/13/Ligue-1-Stats) | [Matchweek 5](https://fbref.com/en/comps/13/Ligue-1-Stats) | Home | L 1–2 | [Marseille](https://fbref.com/en/squads/5725cc7b/Marseille-Stats) | [Paris SG](https://fbref.com/en/squads/e2d8892c/Paris-Saint-Germain-Stats) | Y | CM | 90 | 0 | 0 | 0 | 0 | 3 | 3 | 0 | 0 | 2 | 0 | 0 | 0 | 1 | 0 | 0 |  |  | [Match Report](https://fbref.com/en/matches/233ec102/Marseille-Paris-Saint-Germain-September-20-2026-Ligue-1) |
 
 Last 5 Matches Table
 
@@ -235,7 +235,7 @@ Javascript is required for the selection of a player.
 
 Choice is:
 
-Ex: Jude Bellingham, Enzo Fernández, Luka Modrić
+Ex: Jude Bellingham, Enzo Fernández, Arda Güler
 
 Career
 
@@ -302,20 +302,20 @@ Sports Reference Hub is your free, customizable homepage for the teams, leagues,
 | 2023-2024 | 27 | [Tottenham](https://fbref.com/en/squads/361ca564/2023-2024/c9/Tottenham-Hotspur-Stats-Premier-League) | [eng](https://fbref.com/en/country/ENG/England-Football) [ENG](https://fbref.com/en/country/ENG/England-Football) | 1. [Premier League](https://fbref.com/en/comps/9/2023-2024/2023-2024-Premier-League-Stats) | 5th | 36 | 8 | 1,311 | 14.6 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | [Matches](https://fbref.com/en/players/8b04d6c1/matchlogs/2023-2024/summary/Pierre-Hojbjerg-Match-Logs) |
 | 2024-2025 | 28 | [Marseille](https://fbref.com/en/squads/5725cc7b/2024-2025/c13/Marseille-Stats-Ligue-1) | [fr](https://fbref.com/en/country/FRA/France-Football) [FRA](https://fbref.com/en/country/FRA/France-Football) | 1. [Ligue 1](https://fbref.com/en/comps/13/2024-2025/2024-2025-Ligue-1-Stats) | 2nd | 30 | 30 | 2,664 | 29.6 | 2 | 4 | 6 | 2 | 0 | 0 | 5 | 0 | 0.07 | 0.14 | 0.20 | 0.07 | 0.20 | [Matches](https://fbref.com/en/players/8b04d6c1/matchlogs/2024-2025/summary/Pierre-Hojbjerg-Match-Logs) |
 | 2025-2026 | 29 | [Marseille](https://fbref.com/en/squads/5725cc7b/2025-2026/c13/Marseille-Stats-Ligue-1) | [fr](https://fbref.com/en/country/FRA/France-Football) [FRA](https://fbref.com/en/country/FRA/France-Football) | 1. [Ligue 1](https://fbref.com/en/comps/13/2025-2026/2025-2026-Ligue-1-Stats) | 5th | 32 | 30 | 2,712 | 30.1 | 4 | 5 | 9 | 4 | 0 | 0 | 4 | 0 | 0.13 | 0.17 | 0.30 | 0.13 | 0.30 | [Matches](https://fbref.com/en/players/8b04d6c1/matchlogs/2025-2026/summary/Pierre-Hojbjerg-Match-Logs) |
-| 2026-2027 | 30 | [Marseille](https://fbref.com/en/squads/5725cc7b/2026-2027/c13/Marseille-Stats-Ligue-1) | [fr](https://fbref.com/en/country/FRA/France-Football) [FRA](https://fbref.com/en/country/FRA/France-Football) | 1. [Ligue 1](https://fbref.com/en/comps/13/Ligue-1-Stats) | 3rd | 9 | 9 | 803 | 8.9 | 1 | 0 | 1 | 1 | 0 | 0 | 1 | 0 | 0.11 | 0.00 | 0.11 | 0.11 | 0.11 | [Matches](https://fbref.com/en/players/8b04d6c1/matchlogs/2026-2027/summary/Pierre-Hojbjerg-Match-Logs) |
-| 15 Seasons | 6 Clubs |  | 3 Leagues |  | 381 | 308 | 28,599 | 317.8 | 21 | 29 | 50 | 21 | 0 | 0 | 61 | 3 | 0.07 | 0.09 | 0.16 | 0.07 | 0.16 |  |
+| 2026-2027 | 30 | [Marseille](https://fbref.com/en/squads/5725cc7b/2026-2027/c13/Marseille-Stats-Ligue-1) | [fr](https://fbref.com/en/country/FRA/France-Football) [FRA](https://fbref.com/en/country/FRA/France-Football) | 1. [Ligue 1](https://fbref.com/en/comps/13/Ligue-1-Stats) | 3rd | 10 | 10 | 893 | 9.9 | 2 | 0 | 2 | 2 | 0 | 0 | 2 | 0 | 0.20 | 0.00 | 0.20 | 0.20 | 0.20 | [Matches](https://fbref.com/en/players/8b04d6c1/matchlogs/2026-2027/summary/Pierre-Hojbjerg-Match-Logs) |
+| 15 Seasons | 6 Clubs |  | 3 Leagues |  | 382 | 309 | 28,689 | 318.8 | 22 | 29 | 51 | 22 | 0 | 0 | 62 | 3 | 0.07 | 0.09 | 0.16 | 0.07 | 0.16 |  |
 |  | Country | Comp | LgRank | MP | Starts | Min | 90s | Gls | Ast | G+A | G-PK | PK | PKatt | CrdY | CrdR | Gls | Ast | G+A | G-PK | G+A-PK | Matches |
 | Tottenham (4 Seasons) |  | 1 League |  | 145 | 117 | 11,058 | 122.9 | 8 | 11 | 19 | 8 | 0 | 0 | 21 | 0 | 0.07 | 0.09 | 0.15 | 0.07 | 0.15 |  |
 | Southampton (4 Seasons) |  | 1 League |  | 109 | 94 | 8,483 | 94.3 | 4 | 4 | 8 | 4 | 0 | 0 | 22 | 3 | 0.04 | 0.04 | 0.08 | 0.04 | 0.08 |  |
 | Bayern Munich (4 Seasons) |  | 1 League |  | 17 | 5 | 593 | 6.6 | 0 | 1 | 1 | 0 | 0 | 0 | 1 | 0 | 0.00 | 0.15 | 0.15 | 0.00 | 0.15 |  |
-| Marseille (3 Seasons) |  | 1 League |  | 71 | 69 | 6,179 | 68.7 | 7 | 9 | 16 | 7 | 0 | 0 | 10 | 0 | 0.10 | 0.13 | 0.23 | 0.10 | 0.23 |  |
+| Marseille (3 Seasons) |  | 1 League |  | 72 | 70 | 6,269 | 69.7 | 8 | 9 | 17 | 8 | 0 | 0 | 11 | 0 | 0.11 | 0.13 | 0.24 | 0.11 | 0.24 |  |
 | Southampton (2 Seasons) |  | 2 Leagues |  | 5 | 5 | 450 | 5.0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |  |
 | Schalke 04 (1 Season) |  | 1 League |  | 23 | 13 | 1,279 | 14.2 | 0 | 1 | 1 | 0 | 0 | 0 | 3 | 0 | 0.00 | 0.07 | 0.07 | 0.00 | 0.07 |  |
 | Augsburg (1 Season) |  | 1 League |  | 16 | 10 | 1,007 | 11.2 | 2 | 3 | 5 | 2 | 0 | 0 | 4 | 0 | 0.18 | 0.27 | 0.45 | 0.18 | 0.45 |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Premier League (8 Seasons) |  |  |  | 254 | 211 | 19,541 | 217.1 | 12 | 15 | 27 | 12 | 0 | 0 | 43 | 3 | 0.06 | 0.07 | 0.12 | 0.06 | 0.12 |  |
 | Bundesliga (4 Seasons) |  |  |  | 56 | 28 | 2,879 | 32.0 | 2 | 5 | 7 | 2 | 0 | 0 | 8 | 0 | 0.06 | 0.16 | 0.22 | 0.06 | 0.22 |  |
-| Ligue 1 (3 Seasons) |  |  |  | 71 | 69 | 6,179 | 68.7 | 7 | 9 | 16 | 7 | 0 | 0 | 10 | 0 | 0.10 | 0.13 | 0.23 | 0.10 | 0.23 |  |
+| Ligue 1 (3 Seasons) |  |  |  | 72 | 70 | 6,269 | 69.7 | 8 | 9 | 17 | 8 | 0 | 0 | 11 | 0 | 0.11 | 0.13 | 0.24 | 0.11 | 0.24 |  |
 | PL2 — Div. 2 (1 Season) |  |  |  | 3 | 3 | 270 | 3.0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |  |
 | PL2 — Div. 1 (1 Season) |  |  |  | 2 | 2 | 180 | 2.0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |  |
 
@@ -360,20 +360,20 @@ Standard Stats: Domestic Leagues Table
 | 2023-2024 | 27 | [Tottenham](https://fbref.com/en/squads/361ca564/2023-2024/c9/Tottenham-Hotspur-Stats-Premier-League) | [eng](https://fbref.com/en/country/ENG/England-Football) [ENG](https://fbref.com/en/country/ENG/England-Football) | 1. [Premier League](https://fbref.com/en/comps/9/2023-2024/2023-2024-Premier-League-Stats) | 5th | 14.6 | 0 | 19 | 6 | 31.6 | 1.30 | 0.41 | 0.00 | 0.00 | 0 | 0 | [Matches](https://fbref.com/en/players/8b04d6c1/matchlogs/2023-2024/summary/Pierre-Hojbjerg-Match-Logs) |
 | 2024-2025 | 28 | [Marseille](https://fbref.com/en/squads/5725cc7b/2024-2025/c13/Marseille-Stats-Ligue-1) | [fr](https://fbref.com/en/country/FRA/France-Football) [FRA](https://fbref.com/en/country/FRA/France-Football) | 1. [Ligue 1](https://fbref.com/en/comps/13/2024-2025/2024-2025-Ligue-1-Stats) | 2nd | 29.6 | 2 | 33 | 8 | 24.2 | 1.11 | 0.27 | 0.06 | 0.25 | 0 | 0 | [Matches](https://fbref.com/en/players/8b04d6c1/matchlogs/2024-2025/summary/Pierre-Hojbjerg-Match-Logs) |
 | 2025-2026 | 29 | [Marseille](https://fbref.com/en/squads/5725cc7b/2025-2026/c13/Marseille-Stats-Ligue-1) | [fr](https://fbref.com/en/country/FRA/France-Football) [FRA](https://fbref.com/en/country/FRA/France-Football) | 1. [Ligue 1](https://fbref.com/en/comps/13/2025-2026/2025-2026-Ligue-1-Stats) | 5th | 30.1 | 4 | 46 | 14 | 30.4 | 1.53 | 0.46 | 0.09 | 0.29 | 0 | 0 | [Matches](https://fbref.com/en/players/8b04d6c1/matchlogs/2025-2026/summary/Pierre-Hojbjerg-Match-Logs) |
-| 2026-2027 | 30 | [Marseille](https://fbref.com/en/squads/5725cc7b/2026-2027/c13/Marseille-Stats-Ligue-1) | [fr](https://fbref.com/en/country/FRA/France-Football) [FRA](https://fbref.com/en/country/FRA/France-Football) | 1. [Ligue 1](https://fbref.com/en/comps/13/Ligue-1-Stats) | 3rd | 8.9 | 1 | 16 | 6 | 37.5 | 1.79 | 0.67 | 0.06 | 0.17 | 0 | 0 | [Matches](https://fbref.com/en/players/8b04d6c1/matchlogs/2026-2027/summary/Pierre-Hojbjerg-Match-Logs) |
-| 15 Seasons | 6 Clubs |  | 3 Leagues |  | 317.8 | 21 | 335 | 119 | 30.1 | 1.17 | 0.37 | 0.06 | 0.18 | 0 | 0 |  |
+| 2026-2027 | 30 | [Marseille](https://fbref.com/en/squads/5725cc7b/2026-2027/c13/Marseille-Stats-Ligue-1) | [fr](https://fbref.com/en/country/FRA/France-Football) [FRA](https://fbref.com/en/country/FRA/France-Football) | 1. [Ligue 1](https://fbref.com/en/comps/13/Ligue-1-Stats) | 3rd | 9.9 | 2 | 20 | 7 | 35.0 | 2.02 | 0.71 | 0.10 | 0.29 | 0 | 0 | [Matches](https://fbref.com/en/players/8b04d6c1/matchlogs/2026-2027/summary/Pierre-Hojbjerg-Match-Logs) |
+| 15 Seasons | 6 Clubs |  | 3 Leagues |  | 318.8 | 22 | 339 | 120 | 30.1 | 1.18 | 0.38 | 0.06 | 0.18 | 0 | 0 |  |
 |  | Country | Comp | LgRank | 90s | Gls | Sh | SoT | SoT% | Sh/90 | SoT/90 | G/Sh | G/SoT | PK | PKatt | Matches |
 | Tottenham (4 Seasons) |  | 1 League |  | 122.9 | 8 | 97 | 33 | 34.0 | 0.79 | 0.27 | 0.08 | 0.24 | 0 | 0 |  |
 | Southampton (4 Seasons) |  | 1 League |  | 94.3 | 4 | 143 | 40 | 28.0 | 1.52 | 0.42 | 0.03 | 0.10 | 0 | 0 |  |
 | Bayern Munich (4 Seasons) |  | 1 League |  | 6.6 | 0 |  | 3 |  |  | 0.46 |  | 0.00 | 0 | 0 |  |
-| Marseille (3 Seasons) |  | 1 League |  | 68.7 | 7 | 95 | 28 | 29.5 | 1.38 | 0.41 | 0.07 | 0.25 | 0 | 0 |  |
+| Marseille (3 Seasons) |  | 1 League |  | 69.7 | 8 | 99 | 29 | 29.3 | 1.42 | 0.42 | 0.08 | 0.28 | 0 | 0 |  |
 | Southampton (2 Seasons) |  | 2 Leagues |  | 5.0 | 0 |  |  |  |  |  |  |  | 0 | 0 |  |
 | Schalke 04 (1 Season) |  | 1 League |  | 14.2 | 0 |  | 9 |  |  | 0.63 |  | 0.00 | 0 | 0 |  |
 | Augsburg (1 Season) |  | 1 League |  | 11.2 | 2 |  | 6 |  |  | 0.54 |  | 0.33 | 0 | 0 |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Premier League (8 Seasons) |  |  |  | 217.1 | 12 | 240 | 73 | 30.4 | 1.11 | 0.34 | 0.05 | 0.16 | 0 | 0 |  |
 | Bundesliga (4 Seasons) |  |  |  | 32.0 | 2 |  | 18 |  |  | 0.56 |  | 0.11 | 0 | 0 |  |
-| Ligue 1 (3 Seasons) |  |  |  | 68.7 | 7 | 95 | 28 | 29.5 | 1.38 | 0.41 | 0.07 | 0.25 | 0 | 0 |  |
+| Ligue 1 (3 Seasons) |  |  |  | 69.7 | 8 | 99 | 29 | 29.3 | 1.42 | 0.42 | 0.08 | 0.28 | 0 | 0 |  |
 | PL2 — Div. 2 (1 Season) |  |  |  | 3.0 | 0 |  |  |  |  |  |  |  | 0 | 0 |  |
 | PL2 — Div. 1 (1 Season) |  |  |  | 2.0 | 0 |  |  |  |  |  |  |  | 0 | 0 |  |
 
@@ -418,20 +418,20 @@ Shooting: Domestic Leagues Table
 | 2023-2024 | 27 | [Tottenham](https://fbref.com/en/squads/361ca564/2023-2024/c9/Tottenham-Hotspur-Stats-Premier-League) | [eng](https://fbref.com/en/country/ENG/England-Football) [ENG](https://fbref.com/en/country/ENG/England-Football) | 1. [Premier League](https://fbref.com/en/comps/9/2023-2024/2023-2024-Premier-League-Stats) | 5th | 36 | 1,311 | 36 | 38.3 | 14.6 | 8 | 83 | 4 | 28 | 23 | 2 | 1.81 | 32 | 28 | +4 | +0.27 | -0.11 | [Matches](https://fbref.com/en/players/8b04d6c1/matchlogs/2023-2024/summary/Pierre-Hojbjerg-Match-Logs) |
 | 2024-2025 | 28 | [Marseille](https://fbref.com/en/squads/5725cc7b/2024-2025/c13/Marseille-Stats-Ligue-1) | [fr](https://fbref.com/en/country/FRA/France-Football) [FRA](https://fbref.com/en/country/FRA/France-Football) | 1. [Ligue 1](https://fbref.com/en/comps/13/2024-2025/2024-2025-Ligue-1-Stats) | 2nd | 30 | 2,664 | 89 | 87.1 | 29.6 | 30 | 89 | 28 | 0 |  | 1 | 1.97 | 64 | 36 | +28 | +0.95 | +1.17 | [Matches](https://fbref.com/en/players/8b04d6c1/matchlogs/2024-2025/summary/Pierre-Hojbjerg-Match-Logs) |
 | 2025-2026 | 29 | [Marseille](https://fbref.com/en/squads/5725cc7b/2025-2026/c13/Marseille-Stats-Ligue-1) | [fr](https://fbref.com/en/country/FRA/France-Football) [FRA](https://fbref.com/en/country/FRA/France-Football) | 1. [Ligue 1](https://fbref.com/en/comps/13/2025-2026/2025-2026-Ligue-1-Stats) | 5th | 32 | 2,712 | 85 | 88.6 | 30.1 | 30 | 89 | 25 | 2 | 24 | 0 | 1.75 | 54 | 40 | +14 | +0.46 | -0.57 | [Matches](https://fbref.com/en/players/8b04d6c1/matchlogs/2025-2026/summary/Pierre-Hojbjerg-Match-Logs) |
-| 2026-2027 | 30 | [Marseille](https://fbref.com/en/squads/5725cc7b/2026-2027/c13/Marseille-Stats-Ligue-1) | [fr](https://fbref.com/en/country/FRA/France-Football) [FRA](https://fbref.com/en/country/FRA/France-Football) | 1. [Ligue 1](https://fbref.com/en/comps/13/Ligue-1-Stats) | 3rd | 9 | 803 | 89 | 74.4 | 8.9 | 9 | 89 | 8 | 0 |  | 0 | 1.67 | 17 | 10 | +7 | +0.78 | +0.13 | [Matches](https://fbref.com/en/players/8b04d6c1/matchlogs/2026-2027/summary/Pierre-Hojbjerg-Match-Logs) |
-| 15 Seasons | 6 Clubs |  | 3 Leagues |  | 381 | 28,599 | 75 | 54.0 | 317.8 | 308 | 89 | 265 | 73 | 23 | 40 | 1.57 | 523 | 447 | +76 | +0.24 | -0.10 |  |
+| 2026-2027 | 30 | [Marseille](https://fbref.com/en/squads/5725cc7b/2026-2027/c13/Marseille-Stats-Ligue-1) | [fr](https://fbref.com/en/country/FRA/France-Football) [FRA](https://fbref.com/en/country/FRA/France-Football) | 1. [Ligue 1](https://fbref.com/en/comps/13/Ligue-1-Stats) | 3rd | 10 | 893 | 89 | 76.3 | 9.9 | 10 | 89 | 9 | 0 |  | 0 | 1.80 | 18 | 10 | +8 | +0.81 | +0.16 | [Matches](https://fbref.com/en/players/8b04d6c1/matchlogs/2026-2027/summary/Pierre-Hojbjerg-Match-Logs) |
+| 15 Seasons | 6 Clubs |  | 3 Leagues |  | 382 | 28,689 | 75 | 54.1 | 318.8 | 309 | 89 | 266 | 73 | 23 | 40 | 1.58 | 524 | 447 | +77 | +0.24 | -0.10 |  |
 |  | Country | Comp | LgRank | MP | Min | Mn/MP | Min% | 90s | Starts | Mn/Start | Compl | Subs | Mn/Sub | unSub | PPM | onG | onGA | +/- | +/-90 | On-Off | Matches |
 | Tottenham (4 Seasons) |  | 1 League |  | 145 | 11,058 | 76 | 80.8 | 122.9 | 117 | 89 | 108 | 28 | 23 | 3 | 1.75 | 230 | 164 | +66 | +0.54 | +0.33 |  |
 | Southampton (4 Seasons) |  | 1 League |  | 109 | 8,483 | 78 | 62.0 | 94.3 | 94 | 89 | 78 | 15 | 18 | 23 | 1.16 | 113 | 155 | -42 | -0.45 | -0.22 |  |
 | Bayern Munich (4 Seasons) |  | 1 League |  | 17 | 593 | 35 | 4.8 | 6.6 | 5 |  | 4 | 12 |  | 7 | 2.50 | 9 | 1 | +8 | +2.51 | +0.76 |  |
-| Marseille (3 Seasons) |  | 1 League |  | 71 | 6,179 | 87 | 85.8 | 68.7 | 69 | 89 | 61 | 2 | 24 | 1 | 1.83 | 135 | 86 | +49 | +0.71 | +0.27 |  |
+| Marseille (3 Seasons) |  | 1 League |  | 72 | 6,269 | 87 | 86.0 | 69.7 | 70 | 89 | 62 | 2 | 24 | 1 | 1.85 | 136 | 86 | +50 | +0.72 | +0.28 |  |
 | Southampton (2 Seasons) |  | 2 Leagues |  | 5 | 450 | 90 | 12.2 | 5.0 | 5 | 90 | 5 | 0 |  | 0 | 1.00 | 12 | 10 | +2 | +0.40 | +0.68 |  |
 | Schalke 04 (1 Season) |  | 1 League |  | 23 | 1,279 | 56 | 41.8 | 14.2 | 13 |  | 9 | 10 |  | 6 | 1.52 | 22 | 24 | -2 | -0.14 | -0.34 |  |
 | Augsburg (1 Season) |  | 1 League |  | 16 | 1,007 | 63 | 32.9 | 11.2 | 10 |  | 5 | 6 |  | 0 | 1.19 | 14 | 17 | -3 | -0.27 | -0.40 |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Premier League (8 Seasons) |  |  |  | 254 | 19,541 | 77 | 71.4 | 217.1 | 211 | 89 | 186 | 43 | 23 | 26 | 1.50 | 343 | 319 | +24 | +0.11 | +0.19 |  |
 | Bundesliga (4 Seasons) |  |  |  | 56 | 2,879 | 51 | 15.7 | 32.0 | 28 |  | 18 | 28 |  | 13 | 1.57 | 45 | 42 | +3 | +0.10 | -0.73 |  |
-| Ligue 1 (3 Seasons) |  |  |  | 71 | 6,179 | 87 | 85.8 | 68.7 | 69 | 89 | 61 | 2 | 24 | 1 | 1.83 | 135 | 86 | +49 | +0.71 | +0.27 |  |
+| Ligue 1 (3 Seasons) |  |  |  | 72 | 6,269 | 87 | 86.0 | 69.7 | 70 | 89 | 62 | 2 | 24 | 1 | 1.85 | 136 | 86 | +50 | +0.72 | +0.28 |  |
 | PL2 — Div. 2 (1 Season) |  |  |  | 3 | 270 | 90 | 15.8 | 3.0 | 3 | 90 | 3 | 0 |  | 0 | 1.00 | 9 | 7 | +2 | +0.67 | +0.54 |  |
 | PL2 — Div. 1 (1 Season) |  |  |  | 2 | 180 | 90 | 9.1 | 2.0 | 2 | 90 | 2 | 0 |  | 0 | 1.00 | 3 | 3 | 0 | 0.00 | +0.60 |  |
 
@@ -475,20 +475,20 @@ Playing Time: Domestic Leagues Table
 | 2023-2024 | 27 | [Tottenham](https://fbref.com/en/squads/361ca564/2023-2024/c9/Tottenham-Hotspur-Stats-Premier-League) | [eng](https://fbref.com/en/country/ENG/England-Football) [ENG](https://fbref.com/en/country/ENG/England-Football) | 1. [Premier League](https://fbref.com/en/comps/9/2023-2024/2023-2024-Premier-League-Stats) | 5th | 14.6 | 4 | 0 | 0 | 20 | 17 | 0 | 14 | 16 | 16 |  |  | 1 | [Matches](https://fbref.com/en/players/8b04d6c1/matchlogs/2023-2024/misc/Pierre-Hojbjerg-Match-Logs) |
 | 2024-2025 | 28 | [Marseille](https://fbref.com/en/squads/5725cc7b/2024-2025/c13/Marseille-Stats-Ligue-1) | [fr](https://fbref.com/en/country/FRA/France-Football) [FRA](https://fbref.com/en/country/FRA/France-Football) | 1. [Ligue 1](https://fbref.com/en/comps/13/2024-2025/2024-2025-Ligue-1-Stats) | 2nd | 29.6 | 5 | 0 | 0 | 30 | 39 | 0 | 19 | 42 | 45 |  |  | 0 | [Matches](https://fbref.com/en/players/8b04d6c1/matchlogs/2024-2025/misc/Pierre-Hojbjerg-Match-Logs) |
 | 2025-2026 | 29 | [Marseille](https://fbref.com/en/squads/5725cc7b/2025-2026/c13/Marseille-Stats-Ligue-1) | [fr](https://fbref.com/en/country/FRA/France-Football) [FRA](https://fbref.com/en/country/FRA/France-Football) | 1. [Ligue 1](https://fbref.com/en/comps/13/2025-2026/2025-2026-Ligue-1-Stats) | 5th | 30.1 | 4 | 0 | 0 | 38 | 46 | 0 | 10 | 26 | 24 |  |  | 0 | [Matches](https://fbref.com/en/players/8b04d6c1/matchlogs/2025-2026/misc/Pierre-Hojbjerg-Match-Logs) |
-| 2026-2027 | 30 | [Marseille](https://fbref.com/en/squads/5725cc7b/2026-2027/c13/Marseille-Stats-Ligue-1) | [fr](https://fbref.com/en/country/FRA/France-Football) [FRA](https://fbref.com/en/country/FRA/France-Football) | 1. [Ligue 1](https://fbref.com/en/comps/13/Ligue-1-Stats) | 3rd | 8.9 | 1 | 0 | 0 | 15 | 12 | 0 | 3 | 18 | 12 |  |  | 0 | [Matches](https://fbref.com/en/players/8b04d6c1/matchlogs/2026-2027/misc/Pierre-Hojbjerg-Match-Logs) |
-| 15 Seasons | 6 Clubs |  | 3 Leagues |  | 317.8 | 61 | 3 | 1 | 445 | 386 | 3 | 176 | 424 | 384 | 0 | 0 | 1 |  |
+| 2026-2027 | 30 | [Marseille](https://fbref.com/en/squads/5725cc7b/2026-2027/c13/Marseille-Stats-Ligue-1) | [fr](https://fbref.com/en/country/FRA/France-Football) [FRA](https://fbref.com/en/country/FRA/France-Football) | 1. [Ligue 1](https://fbref.com/en/comps/13/Ligue-1-Stats) | 3rd | 9.9 | 2 | 0 | 0 | 16 | 13 | 0 | 3 | 21 | 12 |  |  | 0 | [Matches](https://fbref.com/en/players/8b04d6c1/matchlogs/2026-2027/misc/Pierre-Hojbjerg-Match-Logs) |
+| 15 Seasons | 6 Clubs |  | 3 Leagues |  | 318.8 | 62 | 3 | 1 | 446 | 387 | 3 | 176 | 427 | 384 | 0 | 0 | 1 |  |
 |  | Country | Comp | LgRank | 90s | CrdY | CrdR | 2CrdY | Fls | Fld | Off | Crs | Int | TklW | PKwon | PKcon | OG | Matches |
 | Tottenham (4 Seasons) |  | 1 League |  | 122.9 | 21 | 0 | 0 | 155 | 145 | 1 | 54 | 159 | 142 |  |  | 1 |  |
 | Southampton (4 Seasons) |  | 1 League |  | 94.3 | 22 | 3 | 1 | 145 | 144 | 2 | 90 | 179 | 161 | 0 | 0 | 0 |  |
 | Bayern Munich (4 Seasons) |  | 1 League |  | 6.6 | 1 | 0 | 0 | 11 |  |  |  |  |  |  |  |  |  |
-| Marseille (3 Seasons) |  | 1 League |  | 68.7 | 10 | 0 | 0 | 83 | 97 | 0 | 32 | 86 | 81 |  |  | 0 |  |
+| Marseille (3 Seasons) |  | 1 League |  | 69.7 | 11 | 0 | 0 | 84 | 98 | 0 | 32 | 89 | 81 |  |  | 0 |  |
 | Southampton (2 Seasons) |  | 2 Leagues |  | 5.0 | 2 | 0 | 0 |  |  |  |  |  |  |  |  | 0 |  |
 | Schalke 04 (1 Season) |  | 1 League |  | 14.2 | 3 | 0 | 0 | 26 |  |  |  |  |  |  |  |  |  |
 | Augsburg (1 Season) |  | 1 League |  | 11.2 | 4 | 0 | 0 | 25 |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Premier League (8 Seasons) |  |  |  | 217.1 | 43 | 3 | 1 | 300 | 289 | 3 | 144 | 338 | 303 | 0 | 0 | 1 |  |
 | Bundesliga (4 Seasons) |  |  |  | 32.0 | 8 | 0 | 0 | 62 |  |  |  |  |  |  |  |  |  |
-| Ligue 1 (3 Seasons) |  |  |  | 68.7 | 10 | 0 | 0 | 83 | 97 | 0 | 32 | 86 | 81 |  |  | 0 |  |
+| Ligue 1 (3 Seasons) |  |  |  | 69.7 | 11 | 0 | 0 | 84 | 98 | 0 | 32 | 89 | 81 |  |  | 0 |  |
 | PL2 — Div. 2 (1 Season) |  |  |  | 3.0 | 2 | 0 | 0 |  |  |  |  |  |  |  |  | 0 |  |
 | PL2 — Div. 1 (1 Season) |  |  |  | 2.0 | 0 | 0 | 0 |  |  |  |  |  |  |  |  | 0 |  |
 
@@ -532,8 +532,8 @@ Miscellaneous Stats: Domestic Leagues Table
 | 2023-2024 | 27 | [Tottenham](https://fbref.com/en/squads/361ca564/2023-2024/Tottenham-Hotspur-Stats) | [eng](https://fbref.com/en/country/ENG/England-Football) [ENG](https://fbref.com/en/country/ENG/England-Football) | 1. [Premier League](https://fbref.com/en/comps/9/2023-2024/2023-2024-Premier-League-Stats) | 36 | 1,311 | 0 | 0 | 3 | 223 | 0 | 0 |  |  |  |  | 39 | 1,534 | 0 | 0 | [Matches](https://fbref.com/en/players/8b04d6c1/matchlogs/2023-2024/Pierre-Hojbjerg-Match-Logs) |
 | 2024-2025 | 28 | [Marseille](https://fbref.com/en/squads/5725cc7b/2024-2025/Marseille-Stats) | [fr](https://fbref.com/en/country/FRA/France-Football) [FRA](https://fbref.com/en/country/FRA/France-Football) | 1. [Ligue 1](https://fbref.com/en/comps/13/2024-2025/2024-2025-Ligue-1-Stats) | 30 | 2,664 | 2 | 4 | 2 | 180 | 1 | 0 |  |  |  |  | 32 | 2,844 | 3 | 4 | [Matches](https://fbref.com/en/players/8b04d6c1/matchlogs/2024-2025/Pierre-Hojbjerg-Match-Logs) |
 | 2025-2026 | 29 | [Marseille](https://fbref.com/en/squads/5725cc7b/2025-2026/Marseille-Stats) | [fr](https://fbref.com/en/country/FRA/France-Football) [FRA](https://fbref.com/en/country/FRA/France-Football) | 1. [Ligue 1](https://fbref.com/en/comps/13/2025-2026/2025-2026-Ligue-1-Stats) | 32 | 2,712 | 4 | 5 | 3 | 300 | 1 | 0 | 8 | 659 | 0 | 0 | 43 | 3,671 | 5 | 5 | [Matches](https://fbref.com/en/players/8b04d6c1/matchlogs/2025-2026/Pierre-Hojbjerg-Match-Logs) |
-| 2026-2027 | 30 | [Marseille](https://fbref.com/en/squads/5725cc7b/Marseille-Stats) | [fr](https://fbref.com/en/country/FRA/France-Football) [FRA](https://fbref.com/en/country/FRA/France-Football) | 1. [Ligue 1](https://fbref.com/en/comps/13/Ligue-1-Stats) | 9 | 803 | 1 | 0 |  |  |  |  | 4 | 296 | 0 | 0 | 13 | 1,099 | 1 | 0 | [Matches](https://fbref.com/en/players/8b04d6c1/matchlogs/2026-2027/Pierre-Hojbjerg-Match-Logs) |
-| [15 Seasons](https://fbref.com/en/players/8b04d6c1/Pierre-Hojbjerg#coverage)\* | 6 Clubs |  |  | 381 | 28,599 | 21 | 29 | 46 | 3,486 | 3 | 4 | 45 | 3,017 | 2 | 2 | 472 | 35,102 | 26 | 35 |  |
+| 2026-2027 | 30 | [Marseille](https://fbref.com/en/squads/5725cc7b/Marseille-Stats) | [fr](https://fbref.com/en/country/FRA/France-Football) [FRA](https://fbref.com/en/country/FRA/France-Football) | 1. [Ligue 1](https://fbref.com/en/comps/13/Ligue-1-Stats) | 10 | 893 | 2 | 0 |  |  |  |  | 4 | 296 | 0 | 0 | 14 | 1,189 | 2 | 0 | [Matches](https://fbref.com/en/players/8b04d6c1/matchlogs/2026-2027/Pierre-Hojbjerg-Match-Logs) |
+| [15 Seasons](https://fbref.com/en/players/8b04d6c1/Pierre-Hojbjerg#coverage)\* | 6 Clubs |  |  | 382 | 28,689 | 22 | 29 | 46 | 3,486 | 3 | 4 | 45 | 3,017 | 2 | 2 | 473 | 35,192 | 27 | 35 |  |
 
 Player Club Summary Table
 
@@ -558,6 +558,10 @@ Player Club Summary Table
 #### Interceptions
 
 [2024-2025 Ligue 1](https://fbref.com/en/comps/13/2024-2025/2024-2025-Ligue-1-Stats)  42 (8th)
+
+[2026-2027 Ligue 1](https://fbref.com/en/comps/13/Ligue-1-Stats)  21 (8th)
+
+2 Appearances in Top 10
 
 #### Minutes
 
@@ -622,7 +626,7 @@ Player Club Summary Table
 | 2023-2024 | 27 | [Tottenham](https://fbref.com/en/squads/361ca564/2023-2024/Tottenham-Hotspur-Stats) | [eng](https://fbref.com/en/country/ENG/England-Football) [ENG](https://fbref.com/en/country/ENG/England-Football) | 1. [Premier League](https://fbref.com/en/comps/9/2023-2024/2023-2024-Premier-League-Stats) | **£ 100,000** (€ 118,369, $127,204) | **£ 5,200,000** (€ 6,155,169, $6,614,600) |  |
 | 2024-2025 | 28 | [Marseille](https://fbref.com/en/squads/5725cc7b/2024-2025/Marseille-Stats) | [fr](https://fbref.com/en/country/FRA/France-Football) [FRA](https://fbref.com/en/country/FRA/France-Football) | 1. [Ligue 1](https://fbref.com/en/comps/13/2024-2025/2024-2025-Ligue-1-Stats) | **€ 118,846** (£ 100,296, $134,638) | **€ 6,180,000** (£ 5,215,400, $7,001,184) | Unverified estimation |
 | 2025-2026 | 29 | [Marseille](https://fbref.com/en/squads/5725cc7b/2025-2026/Marseille-Stats) | [fr](https://fbref.com/en/country/FRA/France-Football) [FRA](https://fbref.com/en/country/FRA/France-Football) | 1. [Ligue 1](https://fbref.com/en/comps/13/2025-2026/2025-2026-Ligue-1-Stats) | **€ 122,308** (£ 105,850, $140,917) | **€ 6,360,000** (£ 5,504,195, $7,327,672) |  |
-| 2026-2027 | 30 | [Marseille](https://fbref.com/en/squads/5725cc7b/Marseille-Stats) | [fr](https://fbref.com/en/country/FRA/France-Football) [FRA](https://fbref.com/en/country/FRA/France-Football) | 1. [Ligue 1](https://fbref.com/en/comps/13/Ligue-1-Stats) | **€ 122,308** (£ 103,469, $136,962) | **€ 6,360,000** (£ 5,380,408, $7,122,014) |  |
+| 2026-2027 | 30 | [Marseille](https://fbref.com/en/squads/5725cc7b/Marseille-Stats) | [fr](https://fbref.com/en/country/FRA/France-Football) [FRA](https://fbref.com/en/country/FRA/France-Football) | 1. [Ligue 1](https://fbref.com/en/comps/13/Ligue-1-Stats) | **€ 122,308** (£ 102,176, $133,247) | **€ 6,360,000** (£ 5,313,139, $6,928,819) |  |
 | [9 Seasons](https://fbref.com/en/players/8b04d6c1/Pierre-Hojbjerg#coverage)\* |  | 3 Clubs |  |  |  |  |  |
 
 Wages Table
@@ -631,8 +635,8 @@ Wages Table
 
 [Wikipedia](https://en.wikipedia.org/wiki/Pierre-Emile%20H%C3%B8jbjerg)
 · [Transfermarkt.com](https://www.transfermarkt.com/xx-xx/profil/spieler/167799)
-· [FIFA.com](https://fbref.com/en/players/8b04d6c1/336128)
 · [Soccerway.com](https://int.soccerway.com/players/pierre-emil--hojbjerg/182609/)
+· [FIFA.com](https://fbref.com/en/players/8b04d6c1/336128)
 · [Wikidata](https://www.wikidata.org/wiki/Q11059683)
 
 ### About FBref.com
@@ -697,4 +701,4 @@ Stathead & Player Comparison
 
 - [Player Match Finder](https://www.sports-reference.com/stathead/fbref/player-match-finder.cgi?player_id=8b04d6c1&comp_gender=m&utm_source=fb&utm_medium=sr_xsite&utm_campaign=2023_11_player_innernav_stathead)
 - [Player Season Finder](https://www.sports-reference.com/stathead/fbref/player-season-finder.cgi?player_id=8b04d6c1&comp_gender=m&utm_source=fb&utm_medium=sr_xsite&utm_campaign=2023_11_player_innernav_stathead)
-- [Player Comparison](https://fbref.com/en/stathead/player_comparison.cgi?show_form=1&request=1&sum=0&comp_type=by_type&dom_lg=1&player_id1=8b04d6c1&p1yrfrom=2026-2027&player_id2=57d88cf9&p2yrfrom=2026-2027&player_id3=0ddabe9e&p3yrfrom=2026&player_id4=5ff4ab71&p4yrfrom=2026-2027&player_id5=6025fab1&p5yrfrom=2026-2027&player_id6=3741ca58&p6yrfrom=2026-2027)
+- [Player Comparison](https://fbref.com/en/stathead/player_comparison.cgi?show_form=1&request=1&sum=0&comp_type=by_type&dom_lg=1&player_id1=8b04d6c1&p1yrfrom=2026-2027&player_id2=57d88cf9&p2yrfrom=2026-2027&player_id3=0ddabe9e&p3yrfrom=2026&player_id4=5ff4ab71&p4yrfrom=2026-2027&player_id5=3741ca58&p5yrfrom=2026-2027&player_id6=6025fab1&p6yrfrom=2026-2027)

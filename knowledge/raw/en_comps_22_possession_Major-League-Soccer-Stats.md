@@ -1,10 +1,10 @@
 ---
 source_url: https://fbref.com/en/comps/22/possession/Major-League-Soccer-Stats
-scraped_at: 2026-11-30T21:43:37.303680+00:00
+scraped_at: 2026-12-07T22:11:44.771832+00:00
 source: fbref.com
 ---
 
-![ Logo](https://cdn.ssref.net/req/202611040/tlogo/fb/22.png)
+![ Logo](https://cdn.ssref.net/req/202612020/tlogo/fb/22.png)
 
 # 2026 Major League Soccer Possession Stats
 

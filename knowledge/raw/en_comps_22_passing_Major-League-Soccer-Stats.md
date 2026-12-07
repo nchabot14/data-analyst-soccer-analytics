@@ -1,10 +1,10 @@
 ---
 source_url: https://fbref.com/en/comps/22/passing/Major-League-Soccer-Stats
-scraped_at: 2026-11-30T21:43:27.482532+00:00
+scraped_at: 2026-12-07T22:11:35.946268+00:00
 source: fbref.com
 ---
 
-![ Logo](https://cdn.ssref.net/req/202611040/tlogo/fb/22.png)
+![ Logo](https://cdn.ssref.net/req/202612020/tlogo/fb/22.png)
 
 # 2026 Major League Soccer Passing Stats
 
