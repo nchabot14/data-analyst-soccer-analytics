@@ -1,6 +1,6 @@
 ---
 source_url: https://fbref.com/en/players/00e7e57b/Sergio-Busquets
-scraped_at: 2026-12-07T22:11:55.012995+00:00
+scraped_at: 2026-12-15T05:46:02.950259+00:00
 source: fbref.com
 ---
 

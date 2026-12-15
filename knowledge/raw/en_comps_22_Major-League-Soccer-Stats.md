@@ -1,127 +1,10 @@
 ---
 source_url: https://fbref.com/en/comps/22/Major-League-Soccer-Stats
-scraped_at: 2026-12-07T22:11:22.530492+00:00
+scraped_at: 2026-12-15T05:45:25.803185+00:00
 source: fbref.com
 ---
 
-![ Logo](https://cdn.ssref.net/req/202612020/tlogo/fb/22.png)
-
 # 2026 Major League Soccer Stats
-
-[Previous Season](https://fbref.com/en/comps/22/2025/2025-Major-League-Soccer-Stats)
-
-**Governing Country**: [United States](https://fbref.com/en/country/USA/United-States-Football) us
-
-**Level**: 1st Tier ( [See League Structure](https://fbref.com/en/comps/22/Major-League-Soccer-Stats#all_league_structure))
-
-**Gender**: Male
-
-**Most Goals**: [Lionel Messi](https://fbref.com/en/players/d70ce98e/Lionel-Messi) (Inter Miami) - 26
-
-**Most Assists**: [Cristian Espinoza](https://fbref.com/en/players/9c794a80/Cristian-Espinoza) (Nashville SC), [Albert Rusnák](https://fbref.com/en/players/0adeafaa/Albert-Rusnak) (Seattle Sounders)... - 13
-
-**Most Clean Sheets**: [Brian Schwake](https://fbref.com/en/players/e287eefa/Brian-Schwake) (Nashville SC) - 16
-
-[Become a Stathead & surf this site ad-free.](https://www.sports-reference.com/stathead/?ref=fb&utm_source=fb&utm_medium=sr_xsite&utm_campaign=2024_04_23_adfree_callouts)
-
-**2026 Major League Soccer** Menu
-
-- [2026 Major League Soccer Season](https://fbref.com/en/comps/22/Major-League-Soccer-Stats)
-- More 2026 Major League Soccer Pages
-
-
-[Major League Soccer History](https://fbref.com/en/comps/22/history/Major-League-Soccer-Seasons)
-
-
-
-[Scores & Fixtures](https://fbref.com/en/comps/22/schedule/Major-League-Soccer-Scores-and-Fixtures)
-
-
-
-[Nationalities](https://fbref.com/en/comps/22/nations/Major-League-Soccer-Nationalities)
-
-
-
-[Squad & Player Wages](https://fbref.com/en/comps/22/wages/Major-League-Soccer-Wages)
-
-
-
-[2026 MLS Draft](https://fbref.com/en/draft/22/2026/2026-MLS-Draft)
-
-
-
-Squad & Player Stats
-
-
-
-  - [Standard Stats](https://fbref.com/en/comps/22/stats/Major-League-Soccer-Stats)
-  - [Goalkeeping](https://fbref.com/en/comps/22/keepers/Major-League-Soccer-Stats)
-  - [Shooting](https://fbref.com/en/comps/22/shooting/Major-League-Soccer-Stats)
-  - [Playing Time](https://fbref.com/en/comps/22/playingtime/Major-League-Soccer-Stats)
-  - [Miscellaneous Stats](https://fbref.com/en/comps/22/misc/Major-League-Soccer-Stats)
-
-Other 2026 Leagues
-
-  - [2026 National Women's Soccer League (F)](https://fbref.com/en/comps/182/NWSL-Stats)
-  - [2026 USL Championship](https://fbref.com/en/comps/73/USL-Championship-Stats)
-  - [2026 USL League One](https://fbref.com/en/comps/137/USL-League-One-Stats)
-  - [2026 Lamar Hunt U.S. Open Cup](https://fbref.com/en/comps/577/US-Open-Cup-Stats)
-  - [2026 NWSL Challenge Cup (F)](https://fbref.com/en/comps/881/NWSL-Challenge-Cup-Stats)
-
-- [Major League Soccer History](https://fbref.com/en/comps/22/history/Major-League-Soccer-Seasons)
-- [Scores & Fixtures](https://fbref.com/en/comps/22/schedule/Major-League-Soccer-Scores-and-Fixtures)
-- Squad & Player Stats
-
-
-  - [Standard Stats](https://fbref.com/en/comps/22/stats/Major-League-Soccer-Stats)
-  - [Goalkeeping](https://fbref.com/en/comps/22/keepers/Major-League-Soccer-Stats)
-  - [Shooting](https://fbref.com/en/comps/22/shooting/Major-League-Soccer-Stats)
-  - [Playing Time](https://fbref.com/en/comps/22/playingtime/Major-League-Soccer-Stats)
-  - [Miscellaneous Stats](https://fbref.com/en/comps/22/misc/Major-League-Soccer-Stats)
-
-- [Nationalities](https://fbref.com/en/comps/22/nations/Major-League-Soccer-Nationalities)
-- [Squad & Player Wages](https://fbref.com/en/comps/22/wages/Major-League-Soccer-Wages)
-- [2026 MLS Draft](https://fbref.com/en/draft/22/2026/2026-MLS-Draft)
-- Other 2026 Leagues
-
-
-  - [2026 National Women's Soccer League (F)](https://fbref.com/en/comps/182/NWSL-Stats)
-  - [2026 USL Championship](https://fbref.com/en/comps/73/USL-Championship-Stats)
-  - [2026 USL League One](https://fbref.com/en/comps/137/USL-League-One-Stats)
-  - [2026 Lamar Hunt U.S. Open Cup](https://fbref.com/en/comps/577/US-Open-Cup-Stats)
-  - [2026 NWSL Challenge Cup (F)](https://fbref.com/en/comps/881/NWSL-Challenge-Cup-Stats)
-
-- On this page
-
-
-  - [Eastern Conference](https://fbref.com/en/comps/22/Major-League-Soccer-Stats#all_results2026221Eastern-Conference)
-  - [Western Conference](https://fbref.com/en/comps/22/Major-League-Soccer-Stats#all_results2026221Western-Conference)
-  - [MLS Cup Playoffs](https://fbref.com/en/comps/22/Major-League-Soccer-Stats#a72395)
-  - [Matchup 1](https://fbref.com/en/comps/22/Major-League-Soccer-Stats#all_results202622221)
-  - [Matchup 2](https://fbref.com/en/comps/22/Major-League-Soccer-Stats#all_results202622222)
-  - [Matchup 3](https://fbref.com/en/comps/22/Major-League-Soccer-Stats#all_results202622223)
-  - [Matchup 4](https://fbref.com/en/comps/22/Major-League-Soccer-Stats#all_results202622224)
-  - [Matchup 5](https://fbref.com/en/comps/22/Major-League-Soccer-Stats#all_results202622225)
-  - [Matchup 6](https://fbref.com/en/comps/22/Major-League-Soccer-Stats#all_results202622226)
-  - [Matchup 7](https://fbref.com/en/comps/22/Major-League-Soccer-Stats#all_results202622227)
-  - [Matchup 8](https://fbref.com/en/comps/22/Major-League-Soccer-Stats#all_results202622228)
-  - [Squad Standard Stats](https://fbref.com/en/comps/22/Major-League-Soccer-Stats#all_stats_squads_standard)
-  - [Squad Goalkeeping](https://fbref.com/en/comps/22/Major-League-Soccer-Stats#all_stats_squads_keeper)
-  - [Squad Shooting](https://fbref.com/en/comps/22/Major-League-Soccer-Stats#all_stats_squads_shooting)
-  - [Squad Playing Time](https://fbref.com/en/comps/22/Major-League-Soccer-Stats#all_stats_squads_playing_time)
-  - [Squad Miscellaneous Stats](https://fbref.com/en/comps/22/Major-League-Soccer-Stats#all_stats_squads_misc)
-  - [Leaders](https://fbref.com/en/comps/22/Major-League-Soccer-Stats#all_leaders)
-  - [Nationalities](https://fbref.com/en/comps/22/Major-League-Soccer-Stats#all_nations)
-  - [League Notes](https://fbref.com/en/comps/22/Major-League-Soccer-Stats#all_league_structure)
-  - [Full Site Menu](https://fbref.com/en/comps/22/Major-League-Soccer-Stats#site_menu_link)
-
-**Keyboard Shortcuts**
-
-\ to toggle sidebar navigation
-
-/ to toggle search input
-
-[More about this update](https://www.sports-reference.com/blog/2025/11/in-page-navigation-redesign-on-basketball-reference/)
 
 ## Regular Season
 
@@ -131,33 +14,11 @@ Other 2026 Leagues
 - Share & Export
 
 
-  - Modify, Export & Share Table
-  - Get as Excel Workbook
-  - Get table as CSV (for Excel)
-  - Get Link to Table
-  - About Sharing Tools
-  - [Video: SR Sharing Tools & How-to](https://www.youtube.com/watch?v=MWapXbaWs_U&feature=youtu.be)
-  - [Video: Stats Table Tips & Tricks](https://www.youtube.com/watch?v=JkDLV0roT14&feature=youtu.be)
-  - [Data Usage Terms](https://www.sports-reference.com/data_use.html)
-
-- Glossary
-
 ## Eastern Conference
 
 - promoted, relegated, CupQualifier [See Rank Key](https://fbref.com/en/comps/22/Major-League-Soccer-Stats#all_rank_key)
 - Share & Export
 
-
-  - Modify, Export & Share Table
-  - Get as Excel Workbook
-  - Get table as CSV (for Excel)
-  - Get Link to Table
-  - About Sharing Tools
-  - [Video: SR Sharing Tools & How-to](https://www.youtube.com/watch?v=MWapXbaWs_U&feature=youtu.be)
-  - [Video: Stats Table Tips & Tricks](https://www.youtube.com/watch?v=JkDLV0roT14&feature=youtu.be)
-  - [Data Usage Terms](https://www.sports-reference.com/data_use.html)
-
-- Glossary
 
 Overall
 
@@ -167,7 +28,7 @@ Home/Away
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | ![Club Crest](https://cdn.ssref.net/req/202611301/tlogo/fb/mini.35f1b818.png)[Nashville SC](https://fbref.com/en/squads/35f1b818/Nashville-SC-Stats) | 34 | 23 | 8 | 3 | 71 | 25 | +46 | 77 | 2.26 | 27,545 | [Sam Surridge](https://fbref.com/en/players/b017b770/Sam-Surridge) \- 21 | [Brian Schwake](https://fbref.com/en/players/e287eefa/Brian-Schwake) |  |
 | 2 | ![Club Crest](https://cdn.ssref.net/req/202611301/tlogo/fb/mini.cb8b86a2.png)[Inter Miami](https://fbref.com/en/squads/cb8b86a2/Inter-Miami-Stats) | 34 | 16 | 12 | 6 | 80 | 59 | +21 | 60 | 1.76 | 27,648 | [Lionel Messi](https://fbref.com/en/players/d70ce98e/Lionel-Messi) \- 26 | [Dayne St. Clair](https://fbref.com/en/players/3f41d25f/Dayne-St-Clair) |  |
-| 3 | ![Club Crest](https://cdn.ssref.net/req/202611301/tlogo/fb/mini.3c079def.png)[NE Revolution](https://fbref.com/en/squads/3c079def/New-England-Revolution-Stats) | 34 | 18 | 4 | 12 | 55 | 47 | +8 | 58 | 1.71 | 26,950 | [Carles Gil](https://fbref.com/en/players/11c30a46/Carles-Gil) \- 13 | [Matt Turner](https://fbref.com/en/players/4a51ba65/Matt-Turner) |  |
+| 3 | ![Club Crest](https://cdn.ssref.net/req/202611301/tlogo/fb/mini.3c079def.png)[NE Revolution](https://fbref.com/en/squads/3c079def/New-England-Revolution-Stats) | 34 | 18 | 4 | 12 | 55 | 47 | +8 | 58 | 1.71 | 28,724 | [Carles Gil](https://fbref.com/en/players/11c30a46/Carles-Gil) \- 13 | [Matt Turner](https://fbref.com/en/players/4a51ba65/Matt-Turner) |  |
 | 4 | ![Club Crest](https://cdn.ssref.net/req/202611301/tlogo/fb/mini.f9940243.png)[Chicago Fire](https://fbref.com/en/squads/f9940243/Chicago-Fire-Stats) | 34 | 16 | 7 | 11 | 64 | 54 | +10 | 55 | 1.62 | 26,694 | [Hugo Cuypers](https://fbref.com/en/players/9f417f8c/Hugo-Cuypers), [Maren Haile-Selassie](https://fbref.com/en/players/aee414b1/Maren-Haile-Selassie) \- 13 | [Chris Brady](https://fbref.com/en/players/a71768a2/Chris-Brady) |  |
 | 5 | ![Club Crest](https://cdn.ssref.net/req/202611301/tlogo/fb/mini.eb57545a.png)[Charlotte](https://fbref.com/en/squads/eb57545a/Charlotte-FC-Stats) | 34 | 15 | 9 | 10 | 66 | 51 | +15 | 54 | 1.59 | 31,946 | [Idan Markovich](https://fbref.com/en/players/dd97f441/Idan-Markovich) \- 15 | [Kristijan Kahlina](https://fbref.com/en/players/53e360bb/Kristijan-Kahlina) |  |
 | 6 | ![Club Crest](https://cdn.ssref.net/req/202611301/tlogo/fb/mini.46024eeb.png)[Philadelphia](https://fbref.com/en/squads/46024eeb/Philadelphia-Union-Stats) | 34 | 14 | 8 | 12 | 66 | 52 | +14 | 50 | 1.47 | 19,597 | [Milan Iloski](https://fbref.com/en/players/4f87c75f/Milan-Iloski) \- 19 | [Andre Blake](https://fbref.com/en/players/b3b21a11/Andre-Blake) |  |
@@ -211,33 +72,11 @@ Eastern Conference Table
 - Share & Export
 
 
-  - Modify, Export & Share Table
-  - Get as Excel Workbook
-  - Get table as CSV (for Excel)
-  - Get Link to Table
-  - About Sharing Tools
-  - [Video: SR Sharing Tools & How-to](https://www.youtube.com/watch?v=MWapXbaWs_U&feature=youtu.be)
-  - [Video: Stats Table Tips & Tricks](https://www.youtube.com/watch?v=JkDLV0roT14&feature=youtu.be)
-  - [Data Usage Terms](https://www.sports-reference.com/data_use.html)
-
-- Glossary
-
 ## Western Conference
 
 - promoted, relegated, CupQualifier [See Rank Key](https://fbref.com/en/comps/22/Major-League-Soccer-Stats#all_rank_key)
 - Share & Export
 
-
-  - Modify, Export & Share Table
-  - Get as Excel Workbook
-  - Get table as CSV (for Excel)
-  - Get Link to Table
-  - About Sharing Tools
-  - [Video: SR Sharing Tools & How-to](https://www.youtube.com/watch?v=MWapXbaWs_U&feature=youtu.be)
-  - [Video: Stats Table Tips & Tricks](https://www.youtube.com/watch?v=JkDLV0roT14&feature=youtu.be)
-  - [Data Usage Terms](https://www.sports-reference.com/data_use.html)
-
-- Glossary
 
 Overall
 
@@ -245,8 +84,8 @@ Home/Away
 
 | Rk | Squad | MP | W | D | L | GF | GA | GD | Pts | Pts/MP | Attendance | Top Team Scorer | Goalkeeper | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | ![Club Crest](https://cdn.ssref.net/req/202611301/tlogo/fb/mini.ab41cb90.png)[Vancouver](https://fbref.com/en/squads/ab41cb90/Vancouver-Whitecaps-Stats) | 34 | 19 | 7 | 8 | 74 | 34 | +40 | 64 | 1.88 | 28,950 | [Brian White](https://fbref.com/en/players/54c948de/Brian-White) \- 20 | [Yohei Takaoka](https://fbref.com/en/players/52be0b7d/Yohei-Takaoka) |  |
-| 2 | ![Club Crest](https://cdn.ssref.net/req/202611301/tlogo/fb/mini.15cf8f40.png)[FC Dallas](https://fbref.com/en/squads/15cf8f40/FC-Dallas-Stats) | 34 | 16 | 10 | 8 | 62 | 51 | +11 | 58 | 1.71 | 11,609 | [Petar Musa](https://fbref.com/en/players/4567a0b4/Petar-Musa) \- 22 | [Michael Collodi](https://fbref.com/en/players/e5857da0/Michael-Collodi) |  |
+| 1 | ![Club Crest](https://cdn.ssref.net/req/202611301/tlogo/fb/mini.ab41cb90.png)[Vancouver](https://fbref.com/en/squads/ab41cb90/Vancouver-Whitecaps-Stats) | 34 | 19 | 7 | 8 | 74 | 34 | +40 | 64 | 1.88 | 31,906 | [Brian White](https://fbref.com/en/players/54c948de/Brian-White) \- 20 | [Yohei Takaoka](https://fbref.com/en/players/52be0b7d/Yohei-Takaoka) |  |
+| 2 | ![Club Crest](https://cdn.ssref.net/req/202611301/tlogo/fb/mini.15cf8f40.png)[FC Dallas](https://fbref.com/en/squads/15cf8f40/FC-Dallas-Stats) | 34 | 16 | 10 | 8 | 62 | 51 | +11 | 58 | 1.71 | 12,252 | [Petar Musa](https://fbref.com/en/players/4567a0b4/Petar-Musa) \- 22 | [Michael Collodi](https://fbref.com/en/players/e5857da0/Michael-Collodi) |  |
 | 3 | ![Club Crest](https://cdn.ssref.net/req/202611301/tlogo/fb/mini.bd97ac1f.png)[St. Louis City](https://fbref.com/en/squads/bd97ac1f/St-Louis-City-Stats) | 34 | 15 | 9 | 10 | 59 | 48 | +11 | 54 | 1.59 | 25,050 | [Rafael Navarro](https://fbref.com/en/players/4b5ab509/Rafael-Navarro), [Simon Becher](https://fbref.com/en/players/bc921182/Simon-Becher) \- 9 | [Roman Bürki](https://fbref.com/en/players/9d12e142/Roman-Burki) |  |
 | 4 | ![Club Crest](https://cdn.ssref.net/req/202611301/tlogo/fb/mini.ca460650.png)[SJ Earthquakes](https://fbref.com/en/squads/ca460650/San-Jose-Earthquakes-Stats) | 34 | 14 | 10 | 10 | 57 | 51 | +6 | 52 | 1.53 | 20,888 | [Preston Judd](https://fbref.com/en/players/00534d73/Preston-Judd) \- 17 | [Angus Gunn](https://fbref.com/en/players/e082af5b/Angus-Gunn) |  |
 | 5 | ![Club Crest](https://cdn.ssref.net/req/202611301/tlogo/fb/mini.0d885416.png)[Houston](https://fbref.com/en/squads/0d885416/Houston-Dynamo-Stats) | 34 | 14 | 9 | 11 | 43 | 43 | 0 | 51 | 1.50 | 19,927 | [Guilherme](https://fbref.com/en/players/58649f05/Guilherme) \- 16 | [Jonathan Bond](https://fbref.com/en/players/c3a86eea/Jonathan-Bond) |  |
@@ -429,22 +268,29 @@ Result
 
 ### Conference Finals
 
-Dec 12
+Result
 
 ![Club Crest](https://cdn.ssref.net/req/202611301/tlogo/fb/mini.ab41cb90.png)[Vancouver](https://fbref.com/en/squads/ab41cb90/Vancouver-Whitecaps-Stats)
 
-
-
-–
-
-
-
+[2–0](https://fbref.com/en/matches/122d12d9/Vancouver-Whitecaps-St-Louis-City-December-12-2026-Major-League-Soccer)
 
 [St. Louis City](https://fbref.com/en/squads/bd97ac1f/St-Louis-City-Stats)![Club Crest](https://cdn.ssref.net/req/202611301/tlogo/fb/mini.bd97ac1f.png)
 
-Results are from a single match.
+**Vancouver** won match in normal time and advance to MLS Cup.
 
-Dec 12
+Result
+
+![Club Crest](https://cdn.ssref.net/req/202611301/tlogo/fb/mini.3c079def.png)[NE Revolution](https://fbref.com/en/squads/3c079def/New-England-Revolution-Stats)
+
+[2–0](https://fbref.com/en/matches/26cce725/New-England-Revolution-Charlotte-FC-December-12-2026-Major-League-Soccer)
+
+[Charlotte](https://fbref.com/en/squads/eb57545a/Charlotte-FC-Stats)![Club Crest](https://cdn.ssref.net/req/202611301/tlogo/fb/mini.eb57545a.png)
+
+**NE Revolution** won match in normal time and advance to MLS Cup.
+
+### MLS Cup
+
+Dec 18
 
 ![Club Crest](https://cdn.ssref.net/req/202611301/tlogo/fb/mini.3c079def.png)[NE Revolution](https://fbref.com/en/squads/3c079def/New-England-Revolution-Stats)
 
@@ -455,7 +301,7 @@ Dec 12
 
 
 
-[Charlotte](https://fbref.com/en/squads/eb57545a/Charlotte-FC-Stats)![Club Crest](https://cdn.ssref.net/req/202611301/tlogo/fb/mini.eb57545a.png)
+[Vancouver](https://fbref.com/en/squads/ab41cb90/Vancouver-Whitecaps-Stats)![Club Crest](https://cdn.ssref.net/req/202611301/tlogo/fb/mini.ab41cb90.png)
 
 Results are from a single match.
 
@@ -465,35 +311,11 @@ Results are from a single match.
 - Share & Export
 
 
-  - Modify, Export & Share Table
-  - Get as Excel Workbook
-  - Get table as CSV (for Excel)
-  - Get Link to Table
-  - About Sharing Tools
-  - [Video: SR Sharing Tools & How-to](https://www.youtube.com/watch?v=MWapXbaWs_U&feature=youtu.be)
-  - [Video: Stats Table Tips & Tricks](https://www.youtube.com/watch?v=JkDLV0roT14&feature=youtu.be)
-  - [Data Usage Terms](https://www.sports-reference.com/data_use.html)
-
-- Glossary
-- Toggle Per90 Stats
-
 ## Squad Standard Stats 2026 Major League Soccer
 
 - [View Player Stats](https://fbref.com/en/comps/22/stats/Major-League-Soccer-Stats#all_stats_standard)
 - Share & Export
 
-
-  - Modify, Export & Share Table
-  - Get as Excel Workbook
-  - Get table as CSV (for Excel)
-  - Get Link to Table
-  - About Sharing Tools
-  - [Video: SR Sharing Tools & How-to](https://www.youtube.com/watch?v=MWapXbaWs_U&feature=youtu.be)
-  - [Video: Stats Table Tips & Tricks](https://www.youtube.com/watch?v=JkDLV0roT14&feature=youtu.be)
-  - [Data Usage Terms](https://www.sports-reference.com/data_use.html)
-
-- Glossary
-- Toggle Per90 Stats
 
 Squad Stats
 
@@ -504,11 +326,11 @@ Opponent Stats
 | Squad | \# Pl | Age | Poss | MP | Starts | Min | 90s | Gls | Ast | G+A | G-PK | PK | PKatt | CrdY | CrdR | Gls | Ast | G+A | G-PK | G+A-PK |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Atlanta Utd](https://fbref.com/en/squads/1ebc1a5b/Atlanta-United-Stats) | 35 | 28.3 | 50.9 | 34 | 374 | 3,060 | 34.0 | 41 | 27 | 68 | 39 | 2 | 3 | 73 | 1 | 1.21 | 0.79 | 2.00 | 1.15 | 1.94 |
-| [Austin FC](https://fbref.com/en/squads/b918956d/Austin-FC-Stats) | 28 | 29.2 | 49.2 | 34 | 374 | 3,060 | 34.0 | 41 | 28 | 69 | 40 | 1 | 1 | 62 | 3 | 1.21 | 0.82 | 2.03 | 1.18 | 2.00 |
+| [Austin FC](https://fbref.com/en/squads/b918956d/Austin-FC-Stats) | 28 | 29.3 | 49.2 | 34 | 374 | 3,060 | 34.0 | 41 | 28 | 69 | 40 | 1 | 1 | 62 | 3 | 1.21 | 0.82 | 2.03 | 1.18 | 2.00 |
 | [CF Montréal](https://fbref.com/en/squads/fc22273c/CF-Montreal-Stats) | 32 | 25.9 | 47.8 | 34 | 374 | 3,060 | 34.0 | 37 | 23 | 60 | 30 | 7 | 8 | 76 | 2 | 1.09 | 0.68 | 1.76 | 0.88 | 1.56 |
 | [Charlotte](https://fbref.com/en/squads/eb57545a/Charlotte-FC-Stats) | 26 | 29.7 | 46.4 | 34 | 374 | 3,060 | 34.0 | 66 | 52 | 118 | 62 | 4 | 6 | 67 | 4 | 1.94 | 1.53 | 3.47 | 1.82 | 3.35 |
 | [Chicago Fire](https://fbref.com/en/squads/f9940243/Chicago-Fire-Stats) | 32 | 28.2 | 51.7 | 34 | 374 | 3,060 | 34.0 | 62 | 38 | 100 | 56 | 6 | 10 | 80 | 3 | 1.82 | 1.12 | 2.94 | 1.65 | 2.76 |
-| [Colorado Rapids](https://fbref.com/en/squads/415b4465/Colorado-Rapids-Stats) | 32 | 25.0 | 55.5 | 34 | 374 | 3,060 | 34.0 | 45 | 32 | 77 | 42 | 3 | 4 | 88 | 7 | 1.32 | 0.94 | 2.26 | 1.24 | 2.18 |
+| [Colorado Rapids](https://fbref.com/en/squads/415b4465/Colorado-Rapids-Stats) | 32 | 25.1 | 55.5 | 34 | 374 | 3,060 | 34.0 | 45 | 32 | 77 | 42 | 3 | 4 | 88 | 7 | 1.32 | 0.94 | 2.26 | 1.24 | 2.18 |
 | [Columbus Crew](https://fbref.com/en/squads/529ba333/Columbus-Crew-Stats) | 33 | 28.0 | 54.8 | 34 | 374 | 3,060 | 34.0 | 55 | 36 | 91 | 51 | 4 | 5 | 60 | 1 | 1.62 | 1.06 | 2.68 | 1.50 | 2.56 |
 | [D.C. United](https://fbref.com/en/squads/44117292/DC-United-Stats) | 27 | 27.9 | 39.4 | 34 | 374 | 3,060 | 34.0 | 38 | 23 | 61 | 32 | 6 | 7 | 68 | 2 | 1.12 | 0.68 | 1.79 | 0.94 | 1.62 |
 | [FC Cincinnati](https://fbref.com/en/squads/e9ea41b2/FC-Cincinnati-Stats) | 29 | 27.6 | 50.7 | 34 | 374 | 3,060 | 34.0 | 66 | 49 | 115 | 60 | 6 | 6 | 72 | 7 | 1.94 | 1.44 | 3.38 | 1.76 | 3.21 |
@@ -516,22 +338,22 @@ Opponent Stats
 | [Houston](https://fbref.com/en/squads/0d885416/Houston-Dynamo-Stats) | 27 | 29.1 | 47.7 | 34 | 374 | 3,060 | 34.0 | 43 | 25 | 68 | 40 | 3 | 3 | 66 | 7 | 1.26 | 0.74 | 2.00 | 1.18 | 1.91 |
 | [Inter Miami](https://fbref.com/en/squads/cb8b86a2/Inter-Miami-Stats) | 29 | 28.8 | 57.1 | 34 | 374 | 3,060 | 34.0 | 78 | 56 | 134 | 75 | 3 | 4 | 88 | 3 | 2.29 | 1.65 | 3.94 | 2.21 | 3.85 |
 | [LA Galaxy](https://fbref.com/en/squads/d8b46897/LA-Galaxy-Stats) | 30 | 28.4 | 48.4 | 34 | 374 | 3,060 | 34.0 | 48 | 33 | 81 | 45 | 3 | 3 | 70 | 6 | 1.41 | 0.97 | 2.38 | 1.32 | 2.29 |
-| [LAFC](https://fbref.com/en/squads/81d817a3/Los-Angeles-FC-Stats) | 34 | 30.3 | 47.1 | 34 | 374 | 3,060 | 34.0 | 49 | 38 | 87 | 48 | 1 | 1 | 59 | 1 | 1.44 | 1.12 | 2.56 | 1.41 | 2.53 |
+| [LAFC](https://fbref.com/en/squads/81d817a3/Los-Angeles-FC-Stats) | 34 | 30.4 | 47.1 | 34 | 374 | 3,060 | 34.0 | 49 | 38 | 87 | 48 | 1 | 1 | 59 | 1 | 1.44 | 1.12 | 2.56 | 1.41 | 2.53 |
 | [Minnesota Utd](https://fbref.com/en/squads/99ea75a6/Minnesota-United-Stats) | 30 | 27.4 | 46.4 | 34 | 374 | 3,060 | 34.0 | 54 | 42 | 96 | 51 | 3 | 4 | 70 | 1 | 1.59 | 1.24 | 2.82 | 1.50 | 2.74 |
 | [Nashville SC](https://fbref.com/en/squads/35f1b818/Nashville-SC-Stats) | 24 | 27.9 | 54.4 | 34 | 374 | 3,060 | 34.0 | 68 | 46 | 114 | 64 | 4 | 4 | 56 | 1 | 2.00 | 1.35 | 3.35 | 1.88 | 3.24 |
-| [NE Revolution](https://fbref.com/en/squads/3c079def/New-England-Revolution-Stats) | 32 | 26.6 | 50.7 | 34 | 374 | 3,060 | 34.0 | 55 | 41 | 96 | 48 | 7 | 8 | 55 | 0 | 1.62 | 1.21 | 2.82 | 1.41 | 2.62 |
+| [NE Revolution](https://fbref.com/en/squads/3c079def/New-England-Revolution-Stats) | 32 | 26.7 | 50.7 | 34 | 374 | 3,060 | 34.0 | 55 | 41 | 96 | 48 | 7 | 8 | 55 | 0 | 1.62 | 1.21 | 2.82 | 1.41 | 2.62 |
 | [NYCFC](https://fbref.com/en/squads/64e81410/New-York-City-FC-Stats) | 30 | 26.8 | 54.1 | 34 | 374 | 3,060 | 34.0 | 48 | 33 | 81 | 41 | 7 | 9 | 58 | 1 | 1.41 | 0.97 | 2.38 | 1.21 | 2.18 |
 | [Orlando City](https://fbref.com/en/squads/46ef01d0/Orlando-City-Stats) | 31 | 27.2 | 49.5 | 34 | 374 | 3,060 | 34.0 | 63 | 46 | 109 | 58 | 5 | 5 | 76 | 2 | 1.85 | 1.35 | 3.21 | 1.71 | 3.06 |
 | [Philadelphia](https://fbref.com/en/squads/46024eeb/Philadelphia-Union-Stats) | 30 | 25.5 | 47.1 | 34 | 374 | 3,060 | 34.0 | 63 | 47 | 110 | 54 | 9 | 10 | 76 | 4 | 1.85 | 1.38 | 3.24 | 1.59 | 2.97 |
-| [Portland Timbers](https://fbref.com/en/squads/d076914e/Portland-Timbers-Stats) | 26 | 27.7 | 50.3 | 34 | 374 | 3,060 | 34.0 | 60 | 47 | 107 | 57 | 3 | 4 | 57 | 4 | 1.76 | 1.38 | 3.15 | 1.68 | 3.06 |
+| [Portland Timbers](https://fbref.com/en/squads/d076914e/Portland-Timbers-Stats) | 26 | 27.8 | 50.3 | 34 | 374 | 3,060 | 34.0 | 60 | 47 | 107 | 57 | 3 | 4 | 57 | 4 | 1.76 | 1.38 | 3.15 | 1.68 | 3.06 |
 | [RB New York](https://fbref.com/en/squads/69a0fb10/Red-Bull-New-York-Stats) | 34 | 24.4 | 51.6 | 34 | 374 | 3,060 | 34.0 | 45 | 35 | 80 | 44 | 1 | 2 | 68 | 2 | 1.32 | 1.03 | 2.35 | 1.29 | 2.32 |
-| [Real Salt Lake](https://fbref.com/en/squads/f7d86a43/Real-Salt-Lake-Stats) | 35 | 27.1 | 49.3 | 34 | 374 | 3,060 | 34.0 | 50 | 43 | 93 | 50 | 0 | 0 | 78 | 1 | 1.47 | 1.26 | 2.74 | 1.47 | 2.74 |
+| [Real Salt Lake](https://fbref.com/en/squads/f7d86a43/Real-Salt-Lake-Stats) | 35 | 27.2 | 49.3 | 34 | 374 | 3,060 | 34.0 | 50 | 43 | 93 | 50 | 0 | 0 | 78 | 1 | 1.47 | 1.26 | 2.74 | 1.47 | 2.74 |
 | [San Diego FC](https://fbref.com/en/squads/91b092e1/San-Diego-FC-Stats) | 33 | 26.8 | 59.9 | 34 | 374 | 3,060 | 34.0 | 56 | 39 | 95 | 46 | 10 | 12 | 66 | 8 | 1.65 | 1.15 | 2.79 | 1.35 | 2.50 |
 | [Seattle Sounders](https://fbref.com/en/squads/6218ebd4/Seattle-Sounders-Stats) | 32 | 27.9 | 51.3 | 34 | 374 | 3,060 | 34.0 | 44 | 32 | 76 | 42 | 2 | 3 | 56 | 1 | 1.29 | 0.94 | 2.24 | 1.24 | 2.18 |
 | [SJ Earthquakes](https://fbref.com/en/squads/ca460650/San-Jose-Earthquakes-Stats) | 28 | 27.2 | 48.5 | 34 | 374 | 3,060 | 34.0 | 56 | 43 | 99 | 52 | 4 | 7 | 77 | 2 | 1.65 | 1.26 | 2.91 | 1.53 | 2.79 |
 | [Sporting KC](https://fbref.com/en/squads/4acb0537/Sporting-Kansas-City-Stats) | 30 | 25.8 | 44.8 | 34 | 374 | 3,060 | 34.0 | 40 | 28 | 68 | 39 | 1 | 2 | 62 | 3 | 1.18 | 0.82 | 2.00 | 1.15 | 1.97 |
 | [St. Louis City](https://fbref.com/en/squads/bd97ac1f/St-Louis-City-Stats) | 32 | 27.8 | 52.6 | 34 | 374 | 3,060 | 34.0 | 58 | 40 | 98 | 55 | 3 | 3 | 67 | 3 | 1.71 | 1.18 | 2.88 | 1.62 | 2.79 |
-| [Toronto FC](https://fbref.com/en/squads/130f43fa/Toronto-FC-Stats) | 34 | 27.9 | 46.0 | 34 | 374 | 3,060 | 34.0 | 48 | 38 | 86 | 48 | 0 | 0 | 62 | 3 | 1.41 | 1.12 | 2.53 | 1.41 | 2.53 |
+| [Toronto FC](https://fbref.com/en/squads/130f43fa/Toronto-FC-Stats) | 34 | 28.0 | 46.0 | 34 | 374 | 3,060 | 34.0 | 48 | 38 | 86 | 48 | 0 | 0 | 62 | 3 | 1.41 | 1.12 | 2.53 | 1.41 | 2.53 |
 | [Vancouver](https://fbref.com/en/squads/ab41cb90/Vancouver-Whitecaps-Stats) | 32 | 27.2 | 55.1 | 34 | 374 | 3,060 | 34.0 | 73 | 50 | 123 | 66 | 7 | 8 | 68 | 3 | 2.15 | 1.47 | 3.62 | 1.94 | 3.41 |
 
 Squad Standard Stats 2026 Major League Soccer Table
@@ -546,21 +368,21 @@ Squad Standard Stats 2026 Major League Soccer Table
 | [vs Charlotte](https://fbref.com/en/squads/eb57545a/Charlotte-FC-Stats) | 26 | 27.2 | 53.6 | 34 | 374 | 3,060 | 34.0 | 50 | 38 | 88 | 48 | 2 | 2 | 80 | 4 | 1.47 | 1.12 | 2.59 | 1.41 | 2.53 |
 | [vs Chicago Fire](https://fbref.com/en/squads/f9940243/Chicago-Fire-Stats) | 32 | 27.2 | 48.3 | 34 | 374 | 3,060 | 34.0 | 53 | 38 | 91 | 48 | 5 | 5 | 67 | 2 | 1.56 | 1.12 | 2.68 | 1.41 | 2.53 |
 | [vs Colorado Rapids](https://fbref.com/en/squads/415b4465/Colorado-Rapids-Stats) | 32 | 28.0 | 44.5 | 34 | 374 | 3,060 | 34.0 | 47 | 33 | 80 | 44 | 3 | 3 | 74 | 8 | 1.38 | 0.97 | 2.35 | 1.29 | 2.26 |
-| [vs Columbus Crew](https://fbref.com/en/squads/529ba333/Columbus-Crew-Stats) | 33 | 27.3 | 45.2 | 34 | 374 | 3,060 | 34.0 | 52 | 40 | 92 | 47 | 5 | 6 | 75 | 3 | 1.53 | 1.18 | 2.71 | 1.38 | 2.56 |
+| [vs Columbus Crew](https://fbref.com/en/squads/529ba333/Columbus-Crew-Stats) | 33 | 27.4 | 45.2 | 34 | 374 | 3,060 | 34.0 | 52 | 40 | 92 | 47 | 5 | 6 | 75 | 3 | 1.53 | 1.18 | 2.71 | 1.38 | 2.56 |
 | [vs D.C. United](https://fbref.com/en/squads/44117292/DC-United-Stats) | 27 | 27.6 | 60.6 | 34 | 374 | 3,060 | 34.0 | 60 | 38 | 98 | 56 | 4 | 5 | 66 | 2 | 1.76 | 1.12 | 2.88 | 1.65 | 2.76 |
 | [vs FC Cincinnati](https://fbref.com/en/squads/e9ea41b2/FC-Cincinnati-Stats) | 29 | 27.5 | 49.3 | 34 | 374 | 3,060 | 34.0 | 72 | 50 | 122 | 63 | 9 | 10 | 59 | 0 | 2.12 | 1.47 | 3.59 | 1.85 | 3.32 |
-| [vs FC Dallas](https://fbref.com/en/squads/15cf8f40/FC-Dallas-Stats) | 28 | 27.6 | 56.7 | 34 | 374 | 3,060 | 34.0 | 50 | 32 | 82 | 47 | 3 | 5 | 70 | 3 | 1.47 | 0.94 | 2.41 | 1.38 | 2.32 |
+| [vs FC Dallas](https://fbref.com/en/squads/15cf8f40/FC-Dallas-Stats) | 28 | 27.7 | 56.7 | 34 | 374 | 3,060 | 34.0 | 50 | 32 | 82 | 47 | 3 | 5 | 70 | 3 | 1.47 | 0.94 | 2.41 | 1.38 | 2.32 |
 | [vs Houston](https://fbref.com/en/squads/0d885416/Houston-Dynamo-Stats) | 27 | 27.5 | 52.3 | 34 | 374 | 3,060 | 34.0 | 40 | 32 | 72 | 36 | 4 | 6 | 75 | 6 | 1.18 | 0.94 | 2.12 | 1.06 | 2.00 |
 | [vs Inter Miami](https://fbref.com/en/squads/cb8b86a2/Inter-Miami-Stats) | 29 | 27.5 | 42.9 | 34 | 374 | 3,060 | 34.0 | 56 | 39 | 95 | 49 | 7 | 9 | 61 | 2 | 1.65 | 1.15 | 2.79 | 1.44 | 2.59 |
 | [vs LA Galaxy](https://fbref.com/en/squads/d8b46897/LA-Galaxy-Stats) | 30 | 27.7 | 51.6 | 34 | 374 | 3,060 | 34.0 | 56 | 37 | 93 | 48 | 8 | 9 | 80 | 4 | 1.65 | 1.09 | 2.74 | 1.41 | 2.50 |
 | [vs LAFC](https://fbref.com/en/squads/81d817a3/Los-Angeles-FC-Stats) | 34 | 27.4 | 52.9 | 34 | 374 | 3,060 | 34.0 | 38 | 24 | 62 | 36 | 2 | 3 | 73 | 5 | 1.12 | 0.71 | 1.82 | 1.06 | 1.76 |
 | [vs Minnesota Utd](https://fbref.com/en/squads/99ea75a6/Minnesota-United-Stats) | 30 | 27.6 | 53.6 | 34 | 374 | 3,060 | 34.0 | 57 | 35 | 92 | 49 | 8 | 8 | 60 | 2 | 1.68 | 1.03 | 2.71 | 1.44 | 2.47 |
-| [vs Nashville SC](https://fbref.com/en/squads/35f1b818/Nashville-SC-Stats) | 24 | 27.1 | 45.6 | 34 | 374 | 3,060 | 34.0 | 24 | 20 | 44 | 22 | 2 | 5 | 55 | 1 | 0.71 | 0.59 | 1.29 | 0.65 | 1.24 |
+| [vs Nashville SC](https://fbref.com/en/squads/35f1b818/Nashville-SC-Stats) | 24 | 27.2 | 45.6 | 34 | 374 | 3,060 | 34.0 | 24 | 20 | 44 | 22 | 2 | 5 | 55 | 1 | 0.71 | 0.59 | 1.29 | 0.65 | 1.24 |
 | [vs NE Revolution](https://fbref.com/en/squads/3c079def/New-England-Revolution-Stats) | 32 | 27.6 | 49.3 | 34 | 374 | 3,060 | 34.0 | 45 | 30 | 75 | 42 | 3 | 3 | 60 | 3 | 1.32 | 0.88 | 2.21 | 1.24 | 2.12 |
 | [vs NYCFC](https://fbref.com/en/squads/64e81410/New-York-City-FC-Stats) | 30 | 27.4 | 45.9 | 34 | 374 | 3,060 | 34.0 | 45 | 28 | 73 | 40 | 5 | 6 | 98 | 4 | 1.32 | 0.82 | 2.15 | 1.18 | 2.00 |
-| [vs Orlando City](https://fbref.com/en/squads/46ef01d0/Orlando-City-Stats) | 31 | 27.5 | 50.5 | 34 | 374 | 3,060 | 34.0 | 75 | 59 | 134 | 69 | 6 | 8 | 68 | 1 | 2.21 | 1.74 | 3.94 | 2.03 | 3.76 |
+| [vs Orlando City](https://fbref.com/en/squads/46ef01d0/Orlando-City-Stats) | 31 | 27.6 | 50.5 | 34 | 374 | 3,060 | 34.0 | 75 | 59 | 134 | 69 | 6 | 8 | 68 | 1 | 2.21 | 1.74 | 3.94 | 2.03 | 3.76 |
 | [vs Philadelphia](https://fbref.com/en/squads/46024eeb/Philadelphia-Union-Stats) | 30 | 27.4 | 52.9 | 34 | 374 | 3,060 | 34.0 | 51 | 38 | 89 | 47 | 4 | 5 | 78 | 4 | 1.50 | 1.12 | 2.62 | 1.38 | 2.50 |
-| [vs Portland Timbers](https://fbref.com/en/squads/d076914e/Portland-Timbers-Stats) | 26 | 27.5 | 49.7 | 34 | 374 | 3,060 | 34.0 | 61 | 48 | 109 | 59 | 2 | 3 | 70 | 2 | 1.79 | 1.41 | 3.21 | 1.74 | 3.15 |
+| [vs Portland Timbers](https://fbref.com/en/squads/d076914e/Portland-Timbers-Stats) | 26 | 27.6 | 49.7 | 34 | 374 | 3,060 | 34.0 | 61 | 48 | 109 | 59 | 2 | 3 | 70 | 2 | 1.79 | 1.41 | 3.21 | 1.74 | 3.15 |
 | [vs RB New York](https://fbref.com/en/squads/69a0fb10/Red-Bull-New-York-Stats) | 34 | 27.5 | 48.4 | 34 | 374 | 3,060 | 34.0 | 59 | 43 | 102 | 54 | 5 | 6 | 59 | 2 | 1.74 | 1.26 | 3.00 | 1.59 | 2.85 |
 | [vs Real Salt Lake](https://fbref.com/en/squads/f7d86a43/Real-Salt-Lake-Stats) | 35 | 27.7 | 50.7 | 34 | 374 | 3,060 | 34.0 | 50 | 36 | 86 | 48 | 2 | 2 | 70 | 2 | 1.47 | 1.06 | 2.53 | 1.41 | 2.47 |
 | [vs San Diego FC](https://fbref.com/en/squads/91b092e1/San-Diego-FC-Stats) | 33 | 27.5 | 40.1 | 34 | 374 | 3,060 | 34.0 | 62 | 49 | 111 | 59 | 3 | 4 | 77 | 4 | 1.82 | 1.44 | 3.26 | 1.74 | 3.18 |
@@ -579,35 +401,11 @@ Squad Standard Stats 2026 Major League Soccer Table
 - Share & Export
 
 
-  - Modify, Export & Share Table
-  - Get as Excel Workbook
-  - Get table as CSV (for Excel)
-  - Get Link to Table
-  - About Sharing Tools
-  - [Video: SR Sharing Tools & How-to](https://www.youtube.com/watch?v=MWapXbaWs_U&feature=youtu.be)
-  - [Video: Stats Table Tips & Tricks](https://www.youtube.com/watch?v=JkDLV0roT14&feature=youtu.be)
-  - [Data Usage Terms](https://www.sports-reference.com/data_use.html)
-
-- Glossary
-- Toggle Per90 Stats
-
 ## Squad Goalkeeping 2026 Major League Soccer
 
 - [View Player Stats](https://fbref.com/en/comps/22/keepers/Major-League-Soccer-Stats#all_stats_keeper)
 - Share & Export
 
-
-  - Modify, Export & Share Table
-  - Get as Excel Workbook
-  - Get table as CSV (for Excel)
-  - Get Link to Table
-  - About Sharing Tools
-  - [Video: SR Sharing Tools & How-to](https://www.youtube.com/watch?v=MWapXbaWs_U&feature=youtu.be)
-  - [Video: Stats Table Tips & Tricks](https://www.youtube.com/watch?v=JkDLV0roT14&feature=youtu.be)
-  - [Data Usage Terms](https://www.sports-reference.com/data_use.html)
-
-- Glossary
-- Toggle Per90 Stats
 
 Squad Stats
 
@@ -693,35 +491,11 @@ Squad Goalkeeping 2026 Major League Soccer Table
 - Share & Export
 
 
-  - Modify, Export & Share Table
-  - Get as Excel Workbook
-  - Get table as CSV (for Excel)
-  - Get Link to Table
-  - About Sharing Tools
-  - [Video: SR Sharing Tools & How-to](https://www.youtube.com/watch?v=MWapXbaWs_U&feature=youtu.be)
-  - [Video: Stats Table Tips & Tricks](https://www.youtube.com/watch?v=JkDLV0roT14&feature=youtu.be)
-  - [Data Usage Terms](https://www.sports-reference.com/data_use.html)
-
-- Glossary
-- Toggle Per90 Stats
-
 ## Squad Shooting 2026 Major League Soccer
 
 - [View Player Stats](https://fbref.com/en/comps/22/shooting/Major-League-Soccer-Stats#all_stats_shooting)
 - Share & Export
 
-
-  - Modify, Export & Share Table
-  - Get as Excel Workbook
-  - Get table as CSV (for Excel)
-  - Get Link to Table
-  - About Sharing Tools
-  - [Video: SR Sharing Tools & How-to](https://www.youtube.com/watch?v=MWapXbaWs_U&feature=youtu.be)
-  - [Video: Stats Table Tips & Tricks](https://www.youtube.com/watch?v=JkDLV0roT14&feature=youtu.be)
-  - [Data Usage Terms](https://www.sports-reference.com/data_use.html)
-
-- Glossary
-- Toggle Per90 Stats
 
 Squad Stats
 
@@ -807,35 +581,11 @@ Squad Shooting 2026 Major League Soccer Table
 - Share & Export
 
 
-  - Modify, Export & Share Table
-  - Get as Excel Workbook
-  - Get table as CSV (for Excel)
-  - Get Link to Table
-  - About Sharing Tools
-  - [Video: SR Sharing Tools & How-to](https://www.youtube.com/watch?v=MWapXbaWs_U&feature=youtu.be)
-  - [Video: Stats Table Tips & Tricks](https://www.youtube.com/watch?v=JkDLV0roT14&feature=youtu.be)
-  - [Data Usage Terms](https://www.sports-reference.com/data_use.html)
-
-- Glossary
-- Toggle Per90 Stats
-
 ## Squad Playing Time 2026 Major League Soccer
 
 - [View Player Stats](https://fbref.com/en/comps/22/playingtime/Major-League-Soccer-Stats#all_stats_playing_time)
 - Share & Export
 
-
-  - Modify, Export & Share Table
-  - Get as Excel Workbook
-  - Get table as CSV (for Excel)
-  - Get Link to Table
-  - About Sharing Tools
-  - [Video: SR Sharing Tools & How-to](https://www.youtube.com/watch?v=MWapXbaWs_U&feature=youtu.be)
-  - [Video: Stats Table Tips & Tricks](https://www.youtube.com/watch?v=JkDLV0roT14&feature=youtu.be)
-  - [Data Usage Terms](https://www.sports-reference.com/data_use.html)
-
-- Glossary
-- Toggle Per90 Stats
 
 Squad Stats
 
@@ -846,11 +596,11 @@ Opponent Stats
 | Squad | \# Pl | Age | MP | Min | Mn/MP | Min% | 90s | Starts | Mn/Start | Compl | Subs | Mn/Sub | unSub | PPM | onG | onGA | +/- | +/-90 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Atlanta Utd](https://fbref.com/en/squads/1ebc1a5b/Atlanta-United-Stats) | 35 | 28.3 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 83 | 233 | 143 | 18 | 163 | 0.97 | 43 | 60 | -17 | -0.50 |
-| [Austin FC](https://fbref.com/en/squads/b918956d/Austin-FC-Stats) | 28 | 29.2 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 81 | 217 | 158 | 21 | 145 | 1.00 | 42 | 65 | -23 | -0.68 |
+| [Austin FC](https://fbref.com/en/squads/b918956d/Austin-FC-Stats) | 28 | 29.3 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 81 | 217 | 158 | 21 | 145 | 1.00 | 42 | 65 | -23 | -0.68 |
 | [CF Montréal](https://fbref.com/en/squads/fc22273c/CF-Montreal-Stats) | 32 | 25.9 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 81 | 221 | 152 | 22 | 147 | 0.76 | 37 | 69 | -32 | -0.94 |
 | [Charlotte](https://fbref.com/en/squads/eb57545a/Charlotte-FC-Stats) | 26 | 29.7 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 82 | 220 | 150 | 19 | 156 | 1.59 | 66 | 51 | +15 | +0.44 |
 | [Chicago Fire](https://fbref.com/en/squads/f9940243/Chicago-Fire-Stats) | 32 | 28.2 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 82 | 227 | 144 | 19 | 159 | 1.62 | 64 | 54 | +10 | +0.29 |
-| [Colorado Rapids](https://fbref.com/en/squads/415b4465/Colorado-Rapids-Stats) | 32 | 25.0 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 80 | 221 | 151 | 22 | 153 | 1.26 | 47 | 50 | -3 | -0.09 |
+| [Colorado Rapids](https://fbref.com/en/squads/415b4465/Colorado-Rapids-Stats) | 32 | 25.1 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 80 | 221 | 151 | 22 | 153 | 1.26 | 47 | 50 | -3 | -0.09 |
 | [Columbus Crew](https://fbref.com/en/squads/529ba333/Columbus-Crew-Stats) | 33 | 28.0 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 82 | 221 | 152 | 19 | 155 | 1.38 | 59 | 52 | +7 | +0.21 |
 | [D.C. United](https://fbref.com/en/squads/44117292/DC-United-Stats) | 27 | 27.9 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 84 | 245 | 127 | 18 | 168 | 0.97 | 39 | 61 | -22 | -0.65 |
 | [FC Cincinnati](https://fbref.com/en/squads/e9ea41b2/FC-Cincinnati-Stats) | 29 | 27.6 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 80 | 198 | 174 | 20 | 126 | 1.35 | 67 | 75 | -8 | -0.24 |
@@ -858,22 +608,22 @@ Opponent Stats
 | [Houston](https://fbref.com/en/squads/0d885416/Houston-Dynamo-Stats) | 27 | 29.1 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 83 | 215 | 156 | 16 | 145 | 1.50 | 43 | 43 | 0 | 0.00 |
 | [Inter Miami](https://fbref.com/en/squads/cb8b86a2/Inter-Miami-Stats) | 29 | 28.8 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 83 | 252 | 121 | 20 | 182 | 1.76 | 80 | 59 | +21 | +0.62 |
 | [LA Galaxy](https://fbref.com/en/squads/d8b46897/LA-Galaxy-Stats) | 30 | 28.4 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 81 | 218 | 153 | 21 | 145 | 1.29 | 50 | 57 | -7 | -0.21 |
-| [LAFC](https://fbref.com/en/squads/81d817a3/Los-Angeles-FC-Stats) | 34 | 30.3 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 82 | 226 | 148 | 20 | 158 | 1.38 | 52 | 40 | +12 | +0.35 |
+| [LAFC](https://fbref.com/en/squads/81d817a3/Los-Angeles-FC-Stats) | 34 | 30.4 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 82 | 226 | 148 | 20 | 158 | 1.38 | 52 | 40 | +12 | +0.35 |
 | [Minnesota Utd](https://fbref.com/en/squads/99ea75a6/Minnesota-United-Stats) | 30 | 27.4 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 83 | 218 | 155 | 16 | 151 | 1.29 | 56 | 58 | -2 | -0.06 |
 | [Nashville SC](https://fbref.com/en/squads/35f1b818/Nashville-SC-Stats) | 24 | 27.9 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 83 | 208 | 165 | 16 | 141 | 2.26 | 71 | 25 | +46 | +1.35 |
-| [NE Revolution](https://fbref.com/en/squads/3c079def/New-England-Revolution-Stats) | 32 | 26.6 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 84 | 231 | 145 | 15 | 161 | 1.71 | 55 | 47 | +8 | +0.24 |
+| [NE Revolution](https://fbref.com/en/squads/3c079def/New-England-Revolution-Stats) | 32 | 26.7 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 84 | 231 | 145 | 15 | 161 | 1.71 | 55 | 47 | +8 | +0.24 |
 | [NYCFC](https://fbref.com/en/squads/64e81410/New-York-City-FC-Stats) | 30 | 26.8 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 83 | 232 | 141 | 19 | 164 | 1.24 | 49 | 45 | +4 | +0.12 |
 | [Orlando City](https://fbref.com/en/squads/46ef01d0/Orlando-City-Stats) | 31 | 27.2 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 80 | 215 | 157 | 24 | 149 | 1.35 | 63 | 78 | -15 | -0.44 |
 | [Philadelphia](https://fbref.com/en/squads/46024eeb/Philadelphia-Union-Stats) | 30 | 25.5 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 83 | 226 | 144 | 19 | 160 | 1.47 | 66 | 52 | +14 | +0.41 |
-| [Portland Timbers](https://fbref.com/en/squads/d076914e/Portland-Timbers-Stats) | 26 | 27.7 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 82 | 218 | 153 | 19 | 144 | 1.35 | 62 | 61 | +1 | +0.03 |
+| [Portland Timbers](https://fbref.com/en/squads/d076914e/Portland-Timbers-Stats) | 26 | 27.8 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 82 | 218 | 153 | 19 | 144 | 1.35 | 62 | 61 | +1 | +0.03 |
 | [RB New York](https://fbref.com/en/squads/69a0fb10/Red-Bull-New-York-Stats) | 34 | 24.4 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 81 | 212 | 163 | 21 | 141 | 1.24 | 48 | 62 | -14 | -0.41 |
-| [Real Salt Lake](https://fbref.com/en/squads/f7d86a43/Real-Salt-Lake-Stats) | 35 | 27.1 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 82 | 219 | 155 | 20 | 147 | 1.32 | 53 | 52 | +1 | +0.03 |
+| [Real Salt Lake](https://fbref.com/en/squads/f7d86a43/Real-Salt-Lake-Stats) | 35 | 27.2 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 82 | 219 | 155 | 20 | 147 | 1.32 | 53 | 52 | +1 | +0.03 |
 | [San Diego FC](https://fbref.com/en/squads/91b092e1/San-Diego-FC-Stats) | 33 | 26.8 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 81 | 209 | 161 | 20 | 144 | 1.12 | 57 | 63 | -6 | -0.18 |
 | [Seattle Sounders](https://fbref.com/en/squads/6218ebd4/Seattle-Sounders-Stats) | 32 | 27.9 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 79 | 213 | 161 | 25 | 134 | 1.35 | 44 | 46 | -2 | -0.06 |
 | [SJ Earthquakes](https://fbref.com/en/squads/ca460650/San-Jose-Earthquakes-Stats) | 28 | 27.2 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 81 | 215 | 158 | 21 | 147 | 1.53 | 57 | 51 | +6 | +0.18 |
 | [Sporting KC](https://fbref.com/en/squads/4acb0537/Sporting-Kansas-City-Stats) | 30 | 25.8 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 81 | 226 | 145 | 21 | 155 | 0.76 | 40 | 81 | -41 | -1.21 |
 | [St. Louis City](https://fbref.com/en/squads/bd97ac1f/St-Louis-City-Stats) | 32 | 27.8 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 83 | 223 | 150 | 18 | 154 | 1.59 | 59 | 48 | +11 | +0.32 |
-| [Toronto FC](https://fbref.com/en/squads/130f43fa/Toronto-FC-Stats) | 34 | 27.9 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 82 | 238 | 133 | 22 | 169 | 1.15 | 52 | 67 | -15 | -0.44 |
+| [Toronto FC](https://fbref.com/en/squads/130f43fa/Toronto-FC-Stats) | 34 | 28.0 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 82 | 238 | 133 | 22 | 169 | 1.15 | 52 | 67 | -15 | -0.44 |
 | [Vancouver](https://fbref.com/en/squads/ab41cb90/Vancouver-Whitecaps-Stats) | 32 | 27.2 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 81 | 217 | 154 | 22 | 152 | 1.88 | 74 | 34 | +40 | +1.18 |
 
 Squad Playing Time 2026 Major League Soccer Table
@@ -888,21 +638,21 @@ Squad Playing Time 2026 Major League Soccer Table
 | [vs Charlotte](https://fbref.com/en/squads/eb57545a/Charlotte-FC-Stats) | 26 | 27.2 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 82 | 227 | 143 | 19 | 156 | 1.15 | 51 | 66 | -15 | -0.44 |
 | [vs Chicago Fire](https://fbref.com/en/squads/f9940243/Chicago-Fire-Stats) | 32 | 27.2 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 82 | 227 | 145 | 19 | 154 | 1.18 | 54 | 64 | -10 | -0.29 |
 | [vs Colorado Rapids](https://fbref.com/en/squads/415b4465/Colorado-Rapids-Stats) | 32 | 28.0 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 80 | 209 | 159 | 20 | 142 | 1.53 | 50 | 47 | +3 | +0.09 |
-| [vs Columbus Crew](https://fbref.com/en/squads/529ba333/Columbus-Crew-Stats) | 33 | 27.3 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 82 | 227 | 146 | 23 | 157 | 1.47 | 52 | 59 | -7 | -0.21 |
+| [vs Columbus Crew](https://fbref.com/en/squads/529ba333/Columbus-Crew-Stats) | 33 | 27.4 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 82 | 227 | 146 | 23 | 157 | 1.47 | 52 | 59 | -7 | -0.21 |
 | [vs D.C. United](https://fbref.com/en/squads/44117292/DC-United-Stats) | 27 | 27.6 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 84 | 227 | 146 | 20 | 157 | 1.68 | 61 | 39 | +22 | +0.65 |
 | [vs FC Cincinnati](https://fbref.com/en/squads/e9ea41b2/FC-Cincinnati-Stats) | 29 | 27.5 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 80 | 231 | 143 | 18 | 160 | 1.35 | 75 | 67 | +8 | +0.24 |
-| [vs FC Dallas](https://fbref.com/en/squads/15cf8f40/FC-Dallas-Stats) | 28 | 27.6 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 82 | 226 | 146 | 19 | 156 | 1.00 | 51 | 62 | -11 | -0.32 |
+| [vs FC Dallas](https://fbref.com/en/squads/15cf8f40/FC-Dallas-Stats) | 28 | 27.7 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 82 | 226 | 146 | 19 | 156 | 1.00 | 51 | 62 | -11 | -0.32 |
 | [vs Houston](https://fbref.com/en/squads/0d885416/Houston-Dynamo-Stats) | 27 | 27.5 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 83 | 210 | 161 | 20 | 141 | 1.24 | 43 | 43 | 0 | 0.00 |
 | [vs Inter Miami](https://fbref.com/en/squads/cb8b86a2/Inter-Miami-Stats) | 29 | 27.5 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 83 | 228 | 145 | 18 | 159 | 0.88 | 59 | 80 | -21 | -0.62 |
 | [vs LA Galaxy](https://fbref.com/en/squads/d8b46897/LA-Galaxy-Stats) | 30 | 27.7 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 81 | 220 | 153 | 20 | 153 | 1.38 | 57 | 50 | +7 | +0.21 |
 | [vs LAFC](https://fbref.com/en/squads/81d817a3/Los-Angeles-FC-Stats) | 34 | 27.4 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 82 | 225 | 146 | 19 | 154 | 1.29 | 40 | 52 | -12 | -0.35 |
 | [vs Minnesota Utd](https://fbref.com/en/squads/99ea75a6/Minnesota-United-Stats) | 30 | 27.6 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 83 | 216 | 159 | 20 | 144 | 1.38 | 58 | 56 | +2 | +0.06 |
-| [vs Nashville SC](https://fbref.com/en/squads/35f1b818/Nashville-SC-Stats) | 24 | 27.1 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 83 | 227 | 147 | 21 | 158 | 0.50 | 25 | 71 | -46 | -1.35 |
+| [vs Nashville SC](https://fbref.com/en/squads/35f1b818/Nashville-SC-Stats) | 24 | 27.2 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 83 | 227 | 147 | 21 | 158 | 0.50 | 25 | 71 | -46 | -1.35 |
 | [vs NE Revolution](https://fbref.com/en/squads/3c079def/New-England-Revolution-Stats) | 32 | 27.6 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 84 | 226 | 146 | 20 | 157 | 1.18 | 47 | 55 | -8 | -0.24 |
 | [vs NYCFC](https://fbref.com/en/squads/64e81410/New-York-City-FC-Stats) | 30 | 27.4 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 83 | 226 | 145 | 20 | 155 | 1.41 | 45 | 49 | -4 | -0.12 |
-| [vs Orlando City](https://fbref.com/en/squads/46ef01d0/Orlando-City-Stats) | 31 | 27.5 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 80 | 220 | 154 | 19 | 151 | 1.44 | 78 | 63 | +15 | +0.44 |
+| [vs Orlando City](https://fbref.com/en/squads/46ef01d0/Orlando-City-Stats) | 31 | 27.6 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 80 | 220 | 154 | 19 | 151 | 1.44 | 78 | 63 | +15 | +0.44 |
 | [vs Philadelphia](https://fbref.com/en/squads/46024eeb/Philadelphia-Union-Stats) | 30 | 27.4 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 83 | 223 | 148 | 20 | 157 | 1.29 | 52 | 66 | -14 | -0.41 |
-| [vs Portland Timbers](https://fbref.com/en/squads/d076914e/Portland-Timbers-Stats) | 26 | 27.5 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 82 | 216 | 159 | 22 | 144 | 1.44 | 61 | 62 | -1 | -0.03 |
+| [vs Portland Timbers](https://fbref.com/en/squads/d076914e/Portland-Timbers-Stats) | 26 | 27.6 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 82 | 216 | 159 | 22 | 144 | 1.44 | 61 | 62 | -1 | -0.03 |
 | [vs RB New York](https://fbref.com/en/squads/69a0fb10/Red-Bull-New-York-Stats) | 34 | 27.5 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 81 | 218 | 155 | 20 | 151 | 1.59 | 62 | 48 | +14 | +0.41 |
 | [vs Real Salt Lake](https://fbref.com/en/squads/f7d86a43/Real-Salt-Lake-Stats) | 35 | 27.7 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 82 | 224 | 149 | 21 | 155 | 1.50 | 52 | 53 | -1 | -0.03 |
 | [vs San Diego FC](https://fbref.com/en/squads/91b092e1/San-Diego-FC-Stats) | 33 | 27.5 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 81 | 218 | 155 | 21 | 149 | 1.56 | 63 | 57 | +6 | +0.18 |
@@ -921,35 +671,11 @@ Squad Playing Time 2026 Major League Soccer Table
 - Share & Export
 
 
-  - Modify, Export & Share Table
-  - Get as Excel Workbook
-  - Get table as CSV (for Excel)
-  - Get Link to Table
-  - About Sharing Tools
-  - [Video: SR Sharing Tools & How-to](https://www.youtube.com/watch?v=MWapXbaWs_U&feature=youtu.be)
-  - [Video: Stats Table Tips & Tricks](https://www.youtube.com/watch?v=JkDLV0roT14&feature=youtu.be)
-  - [Data Usage Terms](https://www.sports-reference.com/data_use.html)
-
-- Glossary
-- Toggle Per90 Stats
-
 ## Squad Miscellaneous Stats 2026 Major League Soccer
 
 - [View Player Stats](https://fbref.com/en/comps/22/misc/Major-League-Soccer-Stats#all_stats_misc)
 - Share & Export
 
-
-  - Modify, Export & Share Table
-  - Get as Excel Workbook
-  - Get table as CSV (for Excel)
-  - Get Link to Table
-  - About Sharing Tools
-  - [Video: SR Sharing Tools & How-to](https://www.youtube.com/watch?v=MWapXbaWs_U&feature=youtu.be)
-  - [Video: Stats Table Tips & Tricks](https://www.youtube.com/watch?v=JkDLV0roT14&feature=youtu.be)
-  - [Data Usage Terms](https://www.sports-reference.com/data_use.html)
-
-- Glossary
-- Toggle Per90 Stats
 
 Squad Stats
 
@@ -1031,8 +757,6 @@ Squad Miscellaneous Stats 2026 Major League Soccer Table
 
 ## Leaders
 
-- Expand all Leaderboards
-
 #### Goals
 
 1.[Lionel Messi](https://fbref.com/en/players/d70ce98e/Lionel-Messi) • [Inter Miami](https://fbref.com/en/squads/cb8b86a2/Inter-Miami-Stats) 26
@@ -1059,8 +783,6 @@ Squad Miscellaneous Stats 2026 Major League Soccer Table
 
 [Luis Suárez](https://fbref.com/en/players/a6154613/Luis-Suarez) • [Inter Miami](https://fbref.com/en/squads/cb8b86a2/Inter-Miami-Stats) 17
 
-Show #2-9
-
 [Compare Leaders](https://fbref.com/en/stathead/player_comparison.cgi?request=1&sum=0&comp_type=spec&dom_lg=1&spec_comps=22&player_id1=d70ce98e&p1yrfrom=2026&player_id2=4567a0b4&p2yrfrom=2026&player_id3=b017b770&p3yrfrom=2026&player_id4=54c948de&p4yrfrom=2026&player_id5=4b5ab509&p5yrfrom=2026&player_id6=4f87c75f&p6yrfrom=2026&player_id7=0b0cbe5b&p7yrfrom=2026)
 
 #### Goals/90
@@ -1084,8 +806,6 @@ Show #2-9
 9.[Milan Iloski](https://fbref.com/en/players/4f87c75f/Milan-Iloski) • [Philadelphia](https://fbref.com/en/squads/46024eeb/Philadelphia-Union-Stats) 0.68
 
 10.[Preston Judd](https://fbref.com/en/players/00534d73/Preston-Judd) • [SJ Earthquakes](https://fbref.com/en/squads/ca460650/San-Jose-Earthquakes-Stats) 0.67
-
-Show #2-10
 
 [Compare Leaders](https://fbref.com/en/stathead/player_comparison.cgi?request=1&sum=0&comp_type=spec&dom_lg=1&spec_comps=22&player_id1=4567a0b4&p1yrfrom=2026&player_id2=d70ce98e&p2yrfrom=2026&player_id3=b017b770&p3yrfrom=2026&player_id4=df69b544&p4yrfrom=2026&player_id5=f5ae006d&p5yrfrom=2026&player_id6=54c948de&p6yrfrom=2026&player_id7=a6154613&p7yrfrom=2026)
 
@@ -1117,8 +837,6 @@ Show #2-10
 
 [Justin Ellis](https://fbref.com/en/players/fee55588/Justin-Ellis) • [Orlando City](https://fbref.com/en/squads/46ef01d0/Orlando-City-Stats) 10
 
-Show #2-9
-
 [Compare Leaders](https://fbref.com/en/stathead/player_comparison.cgi?request=1&sum=0&comp_type=spec&dom_lg=1&spec_comps=22&player_id1=0adeafaa&p1yrfrom=2026&player_id2=4352d221&p2yrfrom=2026&player_id3=98af660d&p3yrfrom=2026&player_id4=9c794a80&p4yrfrom=2026&player_id5=d70ce98e&p5yrfrom=2026&player_id6=36a3ff67&p6yrfrom=2026&player_id7=92e7e919&p7yrfrom=2026)
 
 #### Assists/90
@@ -1142,8 +860,6 @@ Show #2-9
 9.[Luca Langoni](https://fbref.com/en/players/b9532512/Luca-Langoni) • [NE Revolution](https://fbref.com/en/squads/3c079def/New-England-Revolution-Stats) 0.46
 
 10.[Albert Rusnák](https://fbref.com/en/players/0adeafaa/Albert-Rusnak) • [Seattle Sounders](https://fbref.com/en/squads/6218ebd4/Seattle-Sounders-Stats) 0.45
-
-Show #2-10
 
 [Compare Leaders](https://fbref.com/en/stathead/player_comparison.cgi?request=1&sum=0&comp_type=spec&dom_lg=1&spec_comps=22&player_id1=fee55588&p1yrfrom=2026&player_id2=9c794a80&p2yrfrom=2026&player_id3=7f06a1d2&p3yrfrom=2026&player_id4=36a3ff67&p4yrfrom=2026&player_id5=cb501677&p5yrfrom=2026&player_id6=f99f37fc&p6yrfrom=2026&player_id7=4352d221&p7yrfrom=2026)
 
@@ -1169,8 +885,6 @@ Show #2-10
 
 [Pep Biel](https://fbref.com/en/players/1c59240b/Pep-Biel) • [Charlotte](https://fbref.com/en/squads/eb57545a/Charlotte-FC-Stats) 23
 
-Show #2-9
-
 [Compare Leaders](https://fbref.com/en/stathead/player_comparison.cgi?request=1&sum=0&comp_type=spec&dom_lg=1&spec_comps=22&player_id1=d70ce98e&p1yrfrom=2026&player_id2=4352d221&p2yrfrom=2026&player_id3=4567a0b4&p3yrfrom=2026&player_id4=c6486b01&p4yrfrom=2026&player_id5=4b5ab509&p5yrfrom=2026&player_id6=58649f05&p6yrfrom=2026&player_id7=87fe8526&p7yrfrom=2026)
 
 #### Goals + Assists/90
@@ -1195,8 +909,6 @@ Show #2-9
 
 10.[Robert Lewandowski](https://fbref.com/en/players/8d78e732/Robert-Lewandowski) • [Chicago Fire](https://fbref.com/en/squads/f9940243/Chicago-Fire-Stats) 0.88
 
-Show #2-10
-
 [Compare Leaders](https://fbref.com/en/stathead/player_comparison.cgi?request=1&sum=0&comp_type=spec&dom_lg=1&spec_comps=22&player_id1=d70ce98e&p1yrfrom=2026&player_id2=df69b544&p2yrfrom=2026&player_id3=4567a0b4&p3yrfrom=2026&player_id4=7f06a1d2&p4yrfrom=2026&player_id5=4352d221&p5yrfrom=2026&player_id6=a6154613&p6yrfrom=2026&player_id7=1339039e&p7yrfrom=2026)
 
 #### Penalty Kicks Made
@@ -1220,8 +932,6 @@ Show #2-10
 [Thomas Müller](https://fbref.com/en/players/3c6089ab/Thomas-Muller) • [Vancouver](https://fbref.com/en/squads/ab41cb90/Vancouver-Whitecaps-Stats) 4
 
 [Nicolás Fernández](https://fbref.com/en/players/3409de86/Nicolas-Fernandez) • [NYCFC](https://fbref.com/en/squads/64e81410/New-York-City-FC-Stats) 4
-
-Show #2-8
 
 [Compare Leaders](https://fbref.com/en/stathead/player_comparison.cgi?request=1&sum=0&comp_type=spec&dom_lg=1&spec_comps=22&player_id1=11c30a46&p1yrfrom=2026&player_id2=8377ba6a&p2yrfrom=2026&player_id3=c6486b01&p3yrfrom=2026&player_id4=016a7f95&p4yrfrom=2026&player_id5=4f87c75f&p5yrfrom=2026&player_id6=4567a0b4&p6yrfrom=2026&player_id7=18a8e594&p7yrfrom=2026)
 
@@ -1253,8 +963,6 @@ Show #2-8
 
 [Kelvin Yeboah](https://fbref.com/en/players/ea0893d6/Kelvin-Yeboah) • [Minnesota Utd](https://fbref.com/en/squads/99ea75a6/Minnesota-United-Stats) 15
 
-Show #2-8
-
 [Compare Leaders](https://fbref.com/en/stathead/player_comparison.cgi?request=1&sum=0&comp_type=spec&dom_lg=1&spec_comps=22&player_id1=d70ce98e&p1yrfrom=2026&player_id2=54c948de&p2yrfrom=2026&player_id3=b017b770&p3yrfrom=2026&player_id4=00534d73&p4yrfrom=2026&player_id5=0b0cbe5b&p5yrfrom=2026&player_id6=4567a0b4&p6yrfrom=2026&player_id7=87fe8526&p7yrfrom=2026)
 
 #### Non-Penalty Goals/90
@@ -1279,8 +987,6 @@ Show #2-8
 
 10.[Sergi Solans](https://fbref.com/en/players/a5c74923/Sergi-Solans) • [Real Salt Lake](https://fbref.com/en/squads/f7d86a43/Real-Salt-Lake-Stats) 0.59
 
-Show #2-10
-
 [Compare Leaders](https://fbref.com/en/stathead/player_comparison.cgi?request=1&sum=0&comp_type=spec&dom_lg=1&spec_comps=22&player_id1=d70ce98e&p1yrfrom=2026&player_id2=df69b544&p2yrfrom=2026&player_id3=b017b770&p3yrfrom=2026&player_id4=f5ae006d&p4yrfrom=2026&player_id5=4567a0b4&p5yrfrom=2026&player_id6=00534d73&p6yrfrom=2026&player_id7=54c948de&p7yrfrom=2026)
 
 #### Non-Penalty Goals + Assists/90
@@ -1304,8 +1010,6 @@ Show #2-10
 [Tom Barlow](https://fbref.com/en/players/da4821de/Tom-Barlow) • [FC Cincinnati](https://fbref.com/en/squads/e9ea41b2/FC-Cincinnati-Stats) 0.81
 
 10.[Kevin Kelsy](https://fbref.com/en/players/136958ad/Kevin-Kelsy) • [Portland Timbers](https://fbref.com/en/squads/d076914e/Portland-Timbers-Stats) 0.80
-
-Show #2-10
 
 [Compare Leaders](https://fbref.com/en/stathead/player_comparison.cgi?request=1&sum=0&comp_type=spec&dom_lg=1&spec_comps=22&player_id1=d70ce98e&p1yrfrom=2026&player_id2=df69b544&p2yrfrom=2026&player_id3=7f06a1d2&p3yrfrom=2026&player_id4=a6154613&p4yrfrom=2026&player_id5=4567a0b4&p5yrfrom=2026&player_id6=1339039e&p6yrfrom=2026&player_id7=4352d221&p7yrfrom=2026)
 
@@ -1333,8 +1037,6 @@ Show #2-10
 
 [Anders Dreyer](https://fbref.com/en/players/c6486b01/Anders-Dreyer) • [San Diego FC](https://fbref.com/en/squads/91b092e1/San-Diego-FC-Stats) 99
 
-Show #2-10
-
 [Compare Leaders](https://fbref.com/en/stathead/player_comparison.cgi?request=1&sum=0&comp_type=spec&dom_lg=1&spec_comps=22&player_id1=d70ce98e&p1yrfrom=2026&player_id2=4f87c75f&p2yrfrom=2026&player_id3=92e7e919&p3yrfrom=2026&player_id4=4352d221&p4yrfrom=2026&player_id5=87fe8526&p5yrfrom=2026&player_id6=c5c1627c&p6yrfrom=2026&player_id7=4567a0b4&p7yrfrom=2026)
 
 #### Shots Total/90
@@ -1358,8 +1060,6 @@ Show #2-10
 9.[Son Heung-min](https://fbref.com/en/players/92e7e919/Son-Heung-min) • [LAFC](https://fbref.com/en/squads/81d817a3/Los-Angeles-FC-Stats) 3.82
 
 10.[Brian White](https://fbref.com/en/players/54c948de/Brian-White) • [Vancouver](https://fbref.com/en/squads/ab41cb90/Vancouver-Whitecaps-Stats) 3.54
-
-Show #2-10
 
 [Compare Leaders](https://fbref.com/en/stathead/player_comparison.cgi?request=1&sum=0&comp_type=spec&dom_lg=1&spec_comps=22&player_id1=d70ce98e&p1yrfrom=2026&player_id2=c37ce1ca&p2yrfrom=2026&player_id3=4f87c75f&p3yrfrom=2026&player_id4=4567a0b4&p4yrfrom=2026&player_id5=4692ecb3&p5yrfrom=2026&player_id6=614eca9b&p6yrfrom=2026&player_id7=4352d221&p7yrfrom=2026)
 
@@ -1385,8 +1085,6 @@ Show #2-10
 
 10.[Anders Dreyer](https://fbref.com/en/players/c6486b01/Anders-Dreyer) • [San Diego FC](https://fbref.com/en/squads/91b092e1/San-Diego-FC-Stats) 43
 
-Show #2-10
-
 [Compare Leaders](https://fbref.com/en/stathead/player_comparison.cgi?request=1&sum=0&comp_type=spec&dom_lg=1&spec_comps=22&player_id1=d70ce98e&p1yrfrom=2026&player_id2=4567a0b4&p2yrfrom=2026&player_id3=0b0cbe5b&p3yrfrom=2026&player_id4=54c948de&p4yrfrom=2026&player_id5=3409de86&p5yrfrom=2026&player_id6=4f87c75f&p6yrfrom=2026&player_id7=4b5ab509&p7yrfrom=2026)
 
 #### Shots on target/90
@@ -1410,8 +1108,6 @@ Show #2-10
 9.[Tom Barlow](https://fbref.com/en/players/da4821de/Tom-Barlow) • [FC Cincinnati](https://fbref.com/en/squads/e9ea41b2/FC-Cincinnati-Stats) 1.63
 
 [Antoine Griezmann](https://fbref.com/en/players/df69b544/Antoine-Griezmann) • [Orlando City](https://fbref.com/en/squads/46ef01d0/Orlando-City-Stats) 1.63
-
-Show #2-9
 
 [Compare Leaders](https://fbref.com/en/stathead/player_comparison.cgi?request=1&sum=0&comp_type=spec&dom_lg=1&spec_comps=22&player_id1=d70ce98e&p1yrfrom=2026&player_id2=c37ce1ca&p2yrfrom=2026&player_id3=4567a0b4&p3yrfrom=2026&player_id4=b017b770&p4yrfrom=2026&player_id5=f5ae006d&p5yrfrom=2026&player_id6=54c948de&p6yrfrom=2026&player_id7=4f87c75f&p7yrfrom=2026)
 
@@ -1439,8 +1135,6 @@ Show #2-9
 
 [Daniel Munie](https://fbref.com/en/players/ce44f0de/Daniel-Munie) • [SJ Earthquakes](https://fbref.com/en/squads/ca460650/San-Jose-Earthquakes-Stats) 56.3
 
-Show #2-10
-
 [Compare Leaders](https://fbref.com/en/stathead/player_comparison.cgi?request=1&sum=0&comp_type=spec&dom_lg=1&spec_comps=22&player_id1=e0d45022&p1yrfrom=2026&player_id2=da4821de&p2yrfrom=2026&player_id3=0af4dcf0&p3yrfrom=2026&player_id4=55a5d959&p4yrfrom=2026&player_id5=31429cca&p5yrfrom=2026&player_id6=1339039e&p6yrfrom=2026&player_id7=f023a03c&p7yrfrom=2026)
 
 #### Goals/Shot
@@ -1467,8 +1161,6 @@ Show #2-10
 
 [Daniel Edelman](https://fbref.com/en/players/a8de0bd5/Daniel-Edelman) • [St. Louis City](https://fbref.com/en/squads/bd97ac1f/St-Louis-City-Stats) 0.25
 
-Show #2-9
-
 [Compare Leaders](https://fbref.com/en/stathead/player_comparison.cgi?request=1&sum=0&comp_type=spec&dom_lg=1&spec_comps=22&player_id1=f023a03c&p1yrfrom=2026&player_id2=ce44f0de&p2yrfrom=2026&player_id3=9f417f8c&p3yrfrom=2026&player_id4=dd97f441&p4yrfrom=2026&player_id5=5e49d644&p5yrfrom=2026&player_id6=316d5521&p6yrfrom=2026&player_id7=a6154613&p7yrfrom=2026)
 
 #### Goals/Shot on Target
@@ -1493,8 +1185,6 @@ Show #2-9
 
 [Neil Pierre](https://fbref.com/en/players/b229cdc3/Neil-Pierre) • [Philadelphia](https://fbref.com/en/squads/46024eeb/Philadelphia-Union-Stats) 0.63
 
-Show #2-9
-
 [Compare Leaders](https://fbref.com/en/stathead/player_comparison.cgi?request=1&sum=0&comp_type=spec&dom_lg=1&spec_comps=22&player_id1=3264fa21&p1yrfrom=2026&player_id2=a8de0bd5&p2yrfrom=2026&player_id3=59fcbd6d&p3yrfrom=2026&player_id4=f4b0ea46&p4yrfrom=2026&player_id5=2d43686c&p5yrfrom=2026&player_id6=4d224fe8&p6yrfrom=2026&player_id7=0de73fa4&p7yrfrom=2026)
 
 #### Crosses
@@ -1518,8 +1208,6 @@ Show #2-9
 [Nicolás Fernández](https://fbref.com/en/players/3409de86/Nicolas-Fernandez) • [NYCFC](https://fbref.com/en/squads/64e81410/New-York-City-FC-Stats) 174
 
 10.[Facundo Torres](https://fbref.com/en/players/4de3b2c0/Facundo-Torres) • [Austin FC](https://fbref.com/en/squads/b918956d/Austin-FC-Stats) 173
-
-Show #2-10
 
 [Compare Leaders](https://fbref.com/en/stathead/player_comparison.cgi?request=1&sum=0&comp_type=spec&dom_lg=1&spec_comps=22&player_id1=dddab740&p1yrfrom=2026&player_id2=a5ea254c&p2yrfrom=2026&player_id3=c5c1627c&p3yrfrom=2026&player_id4=0adeafaa&p4yrfrom=2026&player_id5=c6486b01&p5yrfrom=2026&player_id6=98af660d&p6yrfrom=2026&player_id7=9c794a80&p7yrfrom=2026)
 
@@ -1549,8 +1237,6 @@ Show #2-10
 
 [Obinna Nwobodo](https://fbref.com/en/players/897c8066/Obinna-Nwobodo) • [FC Cincinnati](https://fbref.com/en/squads/e9ea41b2/FC-Cincinnati-Stats) 43
 
-Show #2-10
-
 [Compare Leaders](https://fbref.com/en/stathead/player_comparison.cgi?request=1&sum=0&comp_type=spec&dom_lg=1&spec_comps=22&player_id1=9b40a6ea&p1yrfrom=2026&player_id2=f8342731&p2yrfrom=2026&player_id3=55a5d959&p3yrfrom=2026&player_id4=90268125&p4yrfrom=2026&player_id5=5178f39c&p5yrfrom=2026&player_id6=8a861bc5&p6yrfrom=2026&player_id7=0acbd246&p7yrfrom=2026)
 
 #### Interceptions
@@ -1574,8 +1260,6 @@ Show #2-10
 [Yannick Bright](https://fbref.com/en/players/83b115d4/Yannick-Bright) • [Inter Miami](https://fbref.com/en/squads/cb8b86a2/Inter-Miami-Stats) 51
 
 10.[Adri Mehmeti](https://fbref.com/en/players/5178f39c/Adri-Mehmeti) • [RB New York](https://fbref.com/en/squads/69a0fb10/Red-Bull-New-York-Stats) 50
-
-Show #2-10
 
 [Compare Leaders](https://fbref.com/en/stathead/player_comparison.cgi?request=1&sum=0&comp_type=spec&dom_lg=1&spec_comps=22&player_id1=b3edbeff&p1yrfrom=2026&player_id2=faf827ca&p2yrfrom=2026&player_id3=0ffd4373&p3yrfrom=2026&player_id4=be3fb78d&p4yrfrom=2026&player_id5=6d526838&p5yrfrom=2026&player_id6=8caf6772&p6yrfrom=2026&player_id7=04391c12&p7yrfrom=2026)
 
@@ -1601,8 +1285,6 @@ Show #2-10
 
 10.[Nathan Harriel](https://fbref.com/en/players/b3edbeff/Nathan-Harriel) • [Philadelphia](https://fbref.com/en/squads/46024eeb/Philadelphia-Union-Stats) 3031
 
-Show all 8 players tied with 3060
-
 [Compare Leaders](https://fbref.com/en/stathead/player_comparison.cgi?request=1&sum=0&comp_type=spec&dom_lg=1&spec_comps=22&player_id1=1425ee30&p1yrfrom=2026&player_id2=380ee265&p2yrfrom=2026&player_id3=3f65d5ce&p3yrfrom=2026&player_id4=4a51ba65&p4yrfrom=2026&player_id5=53e360bb&p5yrfrom=2026&player_id6=901408ac&p6yrfrom=2026&player_id7=b8f47d7c&p7yrfrom=2026)
 
 #### Substitute Appearances
@@ -1627,23 +1309,21 @@ Show all 8 players tied with 3060
 
 [Ezekiel Kwame Alladoh](https://fbref.com/en/players/f8406838/Ezekiel-Kwame-Alladoh) • [Philadelphia](https://fbref.com/en/squads/46024eeb/Philadelphia-Union-Stats) 20
 
-Show #2-7
-
 [Compare Leaders](https://fbref.com/en/stathead/player_comparison.cgi?request=1&sum=0&comp_type=spec&dom_lg=1&spec_comps=22&player_id1=73fdc4c2&p1yrfrom=2026&player_id2=b055c837&p2yrfrom=2026&player_id3=062c4d41&p3yrfrom=2026&player_id4=7cd21bce&p4yrfrom=2026&player_id5=80a9110c&p5yrfrom=2026&player_id6=e0d45022&p6yrfrom=2026&player_id7=569362ab&p7yrfrom=2026)
 
 #### Points per Match
 
-1.[Ralph Priso](https://fbref.com/en/players/acb3e899/Ralph-Priso) • [Vancouver](https://fbref.com/en/squads/ab41cb90/Vancouver-Whitecaps-Stats) 2.29
+1.[Ralph Priso](https://fbref.com/en/players/acb3e899/Ralph-Priso) • [Vancouver](https://fbref.com/en/squads/ab41cb90/Vancouver-Whitecaps-Stats) 2.32
 
-[Sebastian Berhalter](https://fbref.com/en/players/f33ee427/Sebastian-Berhalter) • [Vancouver](https://fbref.com/en/squads/ab41cb90/Vancouver-Whitecaps-Stats) 2.29
+2.[Sebastian Berhalter](https://fbref.com/en/players/f33ee427/Sebastian-Berhalter) • [Vancouver](https://fbref.com/en/squads/ab41cb90/Vancouver-Whitecaps-Stats) 2.29
 
-3.[Thomas Müller](https://fbref.com/en/players/3c6089ab/Thomas-Muller) • [Vancouver](https://fbref.com/en/squads/ab41cb90/Vancouver-Whitecaps-Stats) 2.25
+3.[Thomas Müller](https://fbref.com/en/players/3c6089ab/Thomas-Muller) • [Vancouver](https://fbref.com/en/squads/ab41cb90/Vancouver-Whitecaps-Stats) 2.28
 
 4.[Jeison Palacios](https://fbref.com/en/players/44014034/Jeison-Palacios) • [Nashville SC](https://fbref.com/en/squads/35f1b818/Nashville-SC-Stats) 2.21
 
 5.[Cristian Espinoza](https://fbref.com/en/players/9c794a80/Cristian-Espinoza) • [Nashville SC](https://fbref.com/en/squads/35f1b818/Nashville-SC-Stats) 2.19
 
-6.[Allan Saint-Maximin](https://fbref.com/en/players/2b16cb1a/Allan-Saint-Maximin) • [Charlotte](https://fbref.com/en/squads/eb57545a/Charlotte-FC-Stats) 2.18
+6.[Édier Ocampo](https://fbref.com/en/players/a2484ef5/Edier-Ocampo) • [Vancouver](https://fbref.com/en/squads/ab41cb90/Vancouver-Whitecaps-Stats) 2.18
 
 7.[Edvard Sandvik Tagseth](https://fbref.com/en/players/215918bf/Edvard-Sandvik-Tagseth) • [Nashville SC](https://fbref.com/en/squads/35f1b818/Nashville-SC-Stats) 2.17
 
@@ -1653,9 +1333,7 @@ Show #2-7
 
 [Daniel Lovitz](https://fbref.com/en/players/db97d838/Daniel-Lovitz) • [Nashville SC](https://fbref.com/en/squads/35f1b818/Nashville-SC-Stats) 2.17
 
-Show #2-7
-
-[Compare Leaders](https://fbref.com/en/stathead/player_comparison.cgi?request=1&sum=0&comp_type=spec&dom_lg=1&spec_comps=22&player_id1=acb3e899&p1yrfrom=2026&player_id2=f33ee427&p2yrfrom=2026&player_id3=3c6089ab&p3yrfrom=2026&player_id4=44014034&p4yrfrom=2026&player_id5=9c794a80&p5yrfrom=2026&player_id6=2b16cb1a&p6yrfrom=2026&player_id7=215918bf&p7yrfrom=2026)
+[Compare Leaders](https://fbref.com/en/stathead/player_comparison.cgi?request=1&sum=0&comp_type=spec&dom_lg=1&spec_comps=22&player_id1=acb3e899&p1yrfrom=2026&player_id2=f33ee427&p2yrfrom=2026&player_id3=3c6089ab&p3yrfrom=2026&player_id4=44014034&p4yrfrom=2026&player_id5=9c794a80&p5yrfrom=2026&player_id6=a2484ef5&p6yrfrom=2026&player_id7=215918bf&p7yrfrom=2026)
 
 #### Plus/Minus
 
@@ -1683,8 +1361,6 @@ Show #2-7
 
 [Andy Najar](https://fbref.com/en/players/f8280175/Andy-Najar) • [Nashville SC](https://fbref.com/en/squads/35f1b818/Nashville-SC-Stats) +33
 
-Show #2-10
-
 [Compare Leaders](https://fbref.com/en/stathead/player_comparison.cgi?request=1&sum=0&comp_type=spec&dom_lg=1&spec_comps=22&player_id1=2b8798a6&p1yrfrom=2026&player_id2=87fe8526&p2yrfrom=2026&player_id3=e287eefa&p3yrfrom=2026&player_id4=44014034&p4yrfrom=2026&player_id5=a2484ef5&p5yrfrom=2026&player_id6=52be0b7d&p6yrfrom=2026&player_id7=54c948de&p7yrfrom=2026)
 
 #### Plus/Minus/90
@@ -1711,8 +1387,6 @@ Show #2-10
 
 [Hany Mukhtar](https://fbref.com/en/players/87fe8526/Hany-Mukhtar) • [Nashville SC](https://fbref.com/en/squads/35f1b818/Nashville-SC-Stats) +1.42
 
-Show #2-9
-
 [Compare Leaders](https://fbref.com/en/stathead/player_comparison.cgi?request=1&sum=0&comp_type=spec&dom_lg=1&spec_comps=22&player_id1=816d7aec&p1yrfrom=2026&player_id2=f33ee427&p2yrfrom=2026&player_id3=acb3e899&p3yrfrom=2026&player_id4=44014034&p4yrfrom=2026&player_id5=215918bf&p5yrfrom=2026&player_id6=a2484ef5&p6yrfrom=2026&player_id7=3c6089ab&p7yrfrom=2026)
 
 #### Yellow Cards
@@ -1736,8 +1410,6 @@ Show #2-9
 [Ronald Donkor](https://fbref.com/en/players/82a10738/Ronald-Donkor) • [RB New York](https://fbref.com/en/squads/69a0fb10/Red-Bull-New-York-Stats) 10
 
 [Édier Ocampo](https://fbref.com/en/players/a2484ef5/Edier-Ocampo) • [Vancouver](https://fbref.com/en/squads/ab41cb90/Vancouver-Whitecaps-Stats) 10
-
-Show #2-7
 
 [Compare Leaders](https://fbref.com/en/stathead/player_comparison.cgi?request=1&sum=0&comp_type=spec&dom_lg=1&spec_comps=22&player_id1=0ffd4373&p1yrfrom=2026&player_id2=495945ef&p2yrfrom=2026&player_id3=9142b22f&p3yrfrom=2026&player_id4=00534d73&p4yrfrom=2026&player_id5=1f084637&p5yrfrom=2026&player_id6=ec27d954&p6yrfrom=2026&player_id7=5e49d644&p7yrfrom=2026)
 
@@ -1901,8 +1573,6 @@ Show #2-7
 
 [Aliyu Ibrahim](https://fbref.com/en/players/363399b2/Aliyu-Ibrahim) • [Houston](https://fbref.com/en/squads/0d885416/Houston-Dynamo-Stats) 1
 
-Show #2-8
-
 [Compare Leaders](https://fbref.com/en/stathead/player_comparison.cgi?request=1&sum=0&comp_type=spec&dom_lg=1&spec_comps=22&player_id1=d8eb21b7&p1yrfrom=2026&player_id2=02c7236e&p2yrfrom=2026&player_id3=ca07c1c5&p3yrfrom=2026&player_id4=d79a8c87&p4yrfrom=2026&player_id5=149d8165&p5yrfrom=2026&player_id6=83b115d4&p6yrfrom=2026&player_id7=0646bd8a&p7yrfrom=2026)
 
 #### Fouls Committed
@@ -1927,8 +1597,6 @@ Show #2-8
 
 10.[Denis Bouanga](https://fbref.com/en/players/0b0cbe5b/Denis-Bouanga) • [LAFC](https://fbref.com/en/squads/81d817a3/Los-Angeles-FC-Stats) 52
 
-Show #2-10
-
 [Compare Leaders](https://fbref.com/en/stathead/player_comparison.cgi?request=1&sum=0&comp_type=spec&dom_lg=1&spec_comps=22&player_id1=4b5ab509&p1yrfrom=2026&player_id2=47546af8&p2yrfrom=2026&player_id3=443a4bb2&p3yrfrom=2026&player_id4=a5ea254c&p4yrfrom=2026&player_id5=0ffd4373&p5yrfrom=2026&player_id6=82a10738&p6yrfrom=2026&player_id7=3409de86&p7yrfrom=2026)
 
 #### Fouls Drawn
@@ -1952,8 +1620,6 @@ Show #2-10
 9.[Ousseni Bouda](https://fbref.com/en/players/0672f944/Ousseni-Bouda) • [SJ Earthquakes](https://fbref.com/en/squads/ca460650/San-Jose-Earthquakes-Stats) 62
 
 [Joseph Paintsil](https://fbref.com/en/players/88062e83/Joseph-Paintsil) • [LA Galaxy](https://fbref.com/en/squads/d8b46897/LA-Galaxy-Stats) 62
-
-Show #2-9
 
 [Compare Leaders](https://fbref.com/en/stathead/player_comparison.cgi?request=1&sum=0&comp_type=spec&dom_lg=1&spec_comps=22&player_id1=3409de86&p1yrfrom=2026&player_id2=58649f05&p2yrfrom=2026&player_id3=c5c1627c&p3yrfrom=2026&player_id4=276fdbe4&p4yrfrom=2026&player_id5=4b5ab509&p5yrfrom=2026&player_id6=11c30a46&p6yrfrom=2026&player_id7=3fbff39a&p7yrfrom=2026)
 
@@ -2043,8 +1709,6 @@ Show #2-9
 
 [Guilherme Biro](https://fbref.com/en/players/02c7236e/Guilherme-Biro) • [Austin FC](https://fbref.com/en/squads/b918956d/Austin-FC-Stats) 1
 
-Show #2-5
-
 [Compare Leaders](https://fbref.com/en/stathead/player_comparison.cgi?request=1&sum=0&comp_type=spec&dom_lg=1&spec_comps=22&player_id1=fd594b15&p1yrfrom=2026&player_id2=960a4473&p2yrfrom=2026&player_id3=4d224fe8&p3yrfrom=2026&player_id4=47a050ed&p4yrfrom=2026&player_id5=6b561720&p5yrfrom=2026&player_id6=65bf5126&p6yrfrom=2026&player_id7=79d3a503&p7yrfrom=2026)
 
 #### Clean Sheets
@@ -2069,8 +1733,6 @@ Show #2-5
 
 [Kristijan Kahlina](https://fbref.com/en/players/53e360bb/Kristijan-Kahlina) • [Charlotte](https://fbref.com/en/squads/eb57545a/Charlotte-FC-Stats) 7
 
-Show #2-9
-
 [Compare Leaders](https://fbref.com/en/stathead/player_comparison.cgi?request=1&sum=0&comp_type=spec&dom_lg=1&spec_comps=22&player_id1=e287eefa&p1yrfrom=2026&player_id2=c3a86eea&p2yrfrom=2026&player_id3=52be0b7d&p3yrfrom=2026&player_id4=8f62b6ee&p4yrfrom=2026&player_id5=b8f47d7c&p5yrfrom=2026&player_id6=1425ee30&p6yrfrom=2026&player_id7=636fc976&p7yrfrom=2026)
 
 #### Clean Sheet Percentage
@@ -2094,8 +1756,6 @@ Show #2-9
 [Patrick Schulte](https://fbref.com/en/players/b8f47d7c/Patrick-Schulte) • [Columbus Crew](https://fbref.com/en/squads/529ba333/Columbus-Crew-Stats) 23.5
 
 10.[Michael Collodi](https://fbref.com/en/players/e5857da0/Michael-Collodi) • [FC Dallas](https://fbref.com/en/squads/15cf8f40/FC-Dallas-Stats) 23.1
-
-Show #2-10
 
 [Compare Leaders](https://fbref.com/en/stathead/player_comparison.cgi?request=1&sum=0&comp_type=spec&dom_lg=1&spec_comps=22&player_id1=e287eefa&p1yrfrom=2026&player_id2=8f62b6ee&p2yrfrom=2026&player_id3=52be0b7d&p3yrfrom=2026&player_id4=c3a86eea&p4yrfrom=2026&player_id5=58d7534b&p5yrfrom=2026&player_id6=636fc976&p6yrfrom=2026&player_id7=56b6d34f&p7yrfrom=2026)
 
@@ -2125,8 +1785,6 @@ Show #2-10
 
 [Drake Callender](https://fbref.com/en/players/c4d9567d/Drake-Callender) • [Minnesota Utd](https://fbref.com/en/squads/99ea75a6/Minnesota-United-Stats) 105
 
-Show #2-10
-
 [Compare Leaders](https://fbref.com/en/stathead/player_comparison.cgi?request=1&sum=0&comp_type=spec&dom_lg=1&spec_comps=22&player_id1=53e360bb&p1yrfrom=2026&player_id2=4a51ba65&p2yrfrom=2026&player_id3=ea42e480&p3yrfrom=2026&player_id4=6a1940d5&p4yrfrom=2026&player_id5=901408ac&p5yrfrom=2026&player_id6=1425ee30&p6yrfrom=2026&player_id7=3f65d5ce&p7yrfrom=2026)
 
 #### Save Percentage
@@ -2150,8 +1808,6 @@ Show #2-10
 9.[Brad Stuver](https://fbref.com/en/players/6a1940d5/Brad-Stuver) • [Austin FC](https://fbref.com/en/squads/b918956d/Austin-FC-Stats) 72.3
 
 10.[Jonathan Bond](https://fbref.com/en/players/c3a86eea/Jonathan-Bond) • [Houston](https://fbref.com/en/squads/0d885416/Houston-Dynamo-Stats) 72.2
-
-Show #2-10
 
 [Compare Leaders](https://fbref.com/en/stathead/player_comparison.cgi?request=1&sum=0&comp_type=spec&dom_lg=1&spec_comps=22&player_id1=e287eefa&p1yrfrom=2026&player_id2=53e360bb&p2yrfrom=2026&player_id3=4a51ba65&p3yrfrom=2026&player_id4=2f49476c&p4yrfrom=2026&player_id5=636fc976&p5yrfrom=2026&player_id6=8f62b6ee&p6yrfrom=2026&player_id7=1425ee30&p7yrfrom=2026)
 
@@ -2177,8 +1833,6 @@ Show #2-10
 
 [Roman Bürki](https://fbref.com/en/players/9d12e142/Roman-Burki) • [St. Louis City](https://fbref.com/en/squads/bd97ac1f/St-Louis-City-Stats) 1.39
 
-Show #2-9
-
 [Compare Leaders](https://fbref.com/en/stathead/player_comparison.cgi?request=1&sum=0&comp_type=spec&dom_lg=1&spec_comps=22&player_id1=e287eefa&p1yrfrom=2026&player_id2=52be0b7d&p2yrfrom=2026&player_id3=636fc976&p3yrfrom=2026&player_id4=8f62b6ee&p4yrfrom=2026&player_id5=c3a86eea&p5yrfrom=2026&player_id6=2f49476c&p6yrfrom=2026&player_id7=1425ee30&p7yrfrom=2026)
 
 ## Nationalities 2026 Major League Soccer
@@ -2186,20 +1840,9 @@ Show #2-9
 - Share & Export
 
 
-  - Modify, Export & Share Table
-  - Get as Excel Workbook
-  - Get table as CSV (for Excel)
-  - Get Link to Table
-  - About Sharing Tools
-  - [Video: SR Sharing Tools & How-to](https://www.youtube.com/watch?v=MWapXbaWs_U&feature=youtu.be)
-  - [Video: Stats Table Tips & Tricks](https://www.youtube.com/watch?v=JkDLV0roT14&feature=youtu.be)
-  - [Data Usage Terms](https://www.sports-reference.com/data_use.html)
-
-- Glossary
-
-| Rk | Nation | \# Players | Min | List |
-| --- | --- | --- | --- | --- |
-| 1 | [us United States](https://fbref.com/en/country/USA/United-States-Football) | 403 | 326,329 | [Brian White](https://fbref.com/en/players/54c948de/Brian-White), [Milan Iloski](https://fbref.com/en/players/4f87c75f/Milan-Iloski), [Julian Hall](https://fbref.com/en/players/ea7733d4/Julian-Hall), [Paxten Aaronson](https://fbref.com/en/players/4cd41883/Paxten-Aaronson), [Preston Judd](https://fbref.com/en/players/00534d73/Preston-Judd), [Beau Leroux](https://fbref.com/en/players/6a9ab308/Beau-Leroux), [Peyton Miller](https://fbref.com/en/players/6cb5be4f/Peyton-Miller), [Josh Sargent](https://fbref.com/en/players/a8d4428b/Josh-Sargent), [Simon Becher](https://fbref.com/en/players/bc921182/Simon-Becher), [Nathan Harriel](https://fbref.com/en/players/b3edbeff/Nathan-Harriel) ... |
+| Nation | \# Players | Min | List |
+| --- | --- | --- | --- |
+| 1 | [us United States](https://fbref.com/en/country/USA/United-States-Football) | 403 | 327,420 | [Brian White](https://fbref.com/en/players/54c948de/Brian-White), [Milan Iloski](https://fbref.com/en/players/4f87c75f/Milan-Iloski), [Julian Hall](https://fbref.com/en/players/ea7733d4/Julian-Hall), [Paxten Aaronson](https://fbref.com/en/players/4cd41883/Paxten-Aaronson), [Preston Judd](https://fbref.com/en/players/00534d73/Preston-Judd), [Anthony Markanich](https://fbref.com/en/players/565fde4a/Anthony-Markanich), [Beau Leroux](https://fbref.com/en/players/6a9ab308/Beau-Leroux), [Peyton Miller](https://fbref.com/en/players/6cb5be4f/Peyton-Miller), [Josh Sargent](https://fbref.com/en/players/a8d4428b/Josh-Sargent), [Simon Becher](https://fbref.com/en/players/bc921182/Simon-Becher) ... |
 | 2 | [ca Canada](https://fbref.com/en/country/CAN/Canada-Football) | 64 | 49,463 | [James Pantemis](https://fbref.com/en/players/901408ac/James-Pantemis), [Luka Gavran](https://fbref.com/en/players/76c220e0/Luka-Gavran), [Maxime Crépeau](https://fbref.com/en/players/ea42e480/Maxime-Crepeau), [Luca Petrasso](https://fbref.com/en/players/fafeaf3d/Luca-Petrasso), [Richie Laryea](https://fbref.com/en/players/276fdbe4/Richie-Laryea), [Jonathan Osorio](https://fbref.com/en/players/70106ff6/Jonathan-Osorio), [Victor Loturi](https://fbref.com/en/players/6bc235e5/Victor-Loturi), [Dayne St. Clair](https://fbref.com/en/players/3f41d25f/Dayne-St-Clair), [Mathieu Choinière](https://fbref.com/en/players/017459bb/Mathieu-Choiniere), [Theo Corbeanu](https://fbref.com/en/players/25b82f9a/Theo-Corbeanu) ... |
 | 3 | [br Brazil](https://fbref.com/en/country/BRA/Brazil-Football) | 44 | 55,531 | [Rafael Navarro](https://fbref.com/en/players/4b5ab509/Rafael-Navarro), [Evander](https://fbref.com/en/players/4352d221/Evander), [Guilherme](https://fbref.com/en/players/58649f05/Guilherme), [Kaick](https://fbref.com/en/players/7703e0fe/Kaick), [Peglow](https://fbref.com/en/players/8a861bc5/Peglow), [Rafael Cabral](https://fbref.com/en/players/806f7a26/Rafael-Cabral), [Thiago Martins](https://fbref.com/en/players/4d6ec370/Thiago-Martins), [Guilherme Biro](https://fbref.com/en/players/02c7236e/Guilherme-Biro), [Ramiro Benetti](https://fbref.com/en/players/96d14fe7/Ramiro-Benetti), [Micael](https://fbref.com/en/players/ea95d7a6/Micael) ... |
 | 4 | [ar Argentina](https://fbref.com/en/country/ARG/Argentina-Football) | 34 | 48,559 | [Lionel Messi](https://fbref.com/en/players/d70ce98e/Lionel-Messi), [Nicolás Fernández](https://fbref.com/en/players/3409de86/Nicolas-Fernandez), [Joaquín Pereyra](https://fbref.com/en/players/98af660d/Joaquin-Pereyra), [Martín Ojeda](https://fbref.com/en/players/016a7f95/Martin-Ojeda), [Agustin Ojeda](https://fbref.com/en/players/0dfc20ce/Agustin-Ojeda), [Rodrigo De Paul](https://fbref.com/en/players/162efffd/Rodrigo-De-Paul), [Cristian Espinoza](https://fbref.com/en/players/9c794a80/Cristian-Espinoza), [Elías Báez](https://fbref.com/en/players/ecb61924/Elias-Baez), [Tomás Jacob](https://fbref.com/en/players/3264fa21/Tomas-Jacob), [Lucas Hoyos](https://fbref.com/en/players/848cbc52/Lucas-Hoyos) ... |
@@ -2230,8 +1873,6 @@ FBref.com launched (June 13, 2018) with domestic league coverage for England, Fr
 
 FBref is the most complete sources for women's football data on the internet. This includes the entire history of the [FIFA Women's World Cup](https://fbref.com/en/comps/106/history/Womens-World-Cup-Seasons) as well as recent domestic league seasons from nine countries.
 
-
-View Additional Information
 
 Note that player records are likely not complete for their careers. Players may come from or move to leagues we don't currently cover. This issue will go down over time, as we add new leagues and seasons.
 

@@ -1,225 +1,10 @@
 ---
 source_url: https://fbref.com/en/players/d70ce98e/Lionel-Messi
-scraped_at: 2026-12-07T22:11:52.555188+00:00
+scraped_at: 2026-12-15T05:46:00.462533+00:00
 source: fbref.com
 ---
 
-![Lionel Messi headshot](https://fbref.com/req/202608120/images/headshots/d70ce98e_2022.jpg)
-
 # Lionel Messi
-
-**Lionel Andrés Messi Cuccittini**
-
-**Position:** FW-MF (AM-WM, right) ▪  **Footed:** Left
-
-170cm, 67kg (5-7, 148lb)
-
-**Born:**
-June 24, 1987
-(Age: 39-166d)
-
-in Rosario, Argentina
-
-ar
-
-**National Team:** [Argentina](https://fbref.com/en/country/ARG/Argentina-Football) ar _Other:_ [Spain](https://fbref.com/en/country/ESP/Spain-Football)
-
-**Club:** [Inter Miami](https://fbref.com/en/squads/cb8b86a2/Inter-Miami-Stats)
-
-**Wages**:
-[$25,000,000 Annual](https://fbref.com/en/players/d70ce98e/Lionel-Messi#all_wages)
-Expires December 2028. Via [Capology](https://www.capology.com/).
-
-
-**Instagram:** [@leomessi](https://instagram.com/leomessi/)
-
-More Player Info
-
-- 8x Ballon d'Or
-- 4x The Best FIFA Men's Player
-- 9x La Liga Best Player
-- 2x UEFA Men's Player of the Year
-- 2x FIFA World Cup Golden Ball
-- 2026 FIFA World Cup Silver Ball
-- 2x FIFA World Cup Silver Boot
-- 13x Domestic League Champion
-
-[Become a Stathead & surf this site ad-free.](https://www.sports-reference.com/stathead/?ref=fb&utm_source=fb&utm_medium=sr_xsite&utm_campaign=2024_04_23_adfree_callouts)
-
-**2026**
-
-**MLS**
-
-**Leagues Cup**
-
-**CCC**
-
-**MP**
-
-31
-
-2
-
-2
-
-**Min**
-
-2665
-
-135
-
-180
-
-**Gls**
-
-26
-
-2
-
-1
-
-**Ast**
-
-13
-
-1
-
-0
-
-\\* see our [coverage note](https://fbref.com/en/players/d70ce98e/Lionel-Messi#coverage)
-
-**Lionel Messi** Menu
-
-- [Lionel Messi Overview](https://fbref.com/en/players/d70ce98e/Lionel-Messi)
-- More Lionel Messi Pages
-
-
-Stats by Competition
-
-
-
-  - [All Competitions](https://fbref.com/en/players/d70ce98e/all_comps/Lionel-Messi-Stats---All-Competitions)
-  - [Domestic Leagues](https://fbref.com/en/players/d70ce98e/dom_lg/Lionel-Messi-Domestic-League-Stats)
-  - [Domestic Cups](https://fbref.com/en/players/d70ce98e/dom_cup/Lionel-Messi-Domestic-Cup-Stats)
-  - [International Cups](https://fbref.com/en/players/d70ce98e/intl_cup/Lionel-Messi-International-Cup-Stats)
-  - [National Team](https://fbref.com/en/players/d70ce98e/nat_tm/Lionel-Messi-National-Team-Stats)
-
-Match Logs (Summary)
-
-  - [2004-2005](https://fbref.com/en/players/d70ce98e/matchlogs/2004-2005/summary/Lionel-Messi-Match-Logs)
-  - [2005-2006](https://fbref.com/en/players/d70ce98e/matchlogs/2005-2006/summary/Lionel-Messi-Match-Logs)
-  - [2006-2007](https://fbref.com/en/players/d70ce98e/matchlogs/2006-2007/summary/Lionel-Messi-Match-Logs)
-  - [2007-2008](https://fbref.com/en/players/d70ce98e/matchlogs/2007-2008/summary/Lionel-Messi-Match-Logs)
-  - [2008-2009](https://fbref.com/en/players/d70ce98e/matchlogs/2008-2009/summary/Lionel-Messi-Match-Logs)
-  - [2009-2010](https://fbref.com/en/players/d70ce98e/matchlogs/2009-2010/summary/Lionel-Messi-Match-Logs)
-  - [2010-2011](https://fbref.com/en/players/d70ce98e/matchlogs/2010-2011/summary/Lionel-Messi-Match-Logs)
-  - [2011-2012](https://fbref.com/en/players/d70ce98e/matchlogs/2011-2012/summary/Lionel-Messi-Match-Logs)
-  - [2012-2013](https://fbref.com/en/players/d70ce98e/matchlogs/2012-2013/summary/Lionel-Messi-Match-Logs)
-  - [2013-2014](https://fbref.com/en/players/d70ce98e/matchlogs/2013-2014/summary/Lionel-Messi-Match-Logs)
-  - [2014-2015](https://fbref.com/en/players/d70ce98e/matchlogs/2014-2015/summary/Lionel-Messi-Match-Logs)
-  - [2015-2016](https://fbref.com/en/players/d70ce98e/matchlogs/2015-2016/summary/Lionel-Messi-Match-Logs)
-  - [2016-2017](https://fbref.com/en/players/d70ce98e/matchlogs/2016-2017/summary/Lionel-Messi-Match-Logs)
-  - [2017-2018](https://fbref.com/en/players/d70ce98e/matchlogs/2017-2018/summary/Lionel-Messi-Match-Logs)
-  - [2018-2019](https://fbref.com/en/players/d70ce98e/matchlogs/2018-2019/summary/Lionel-Messi-Match-Logs)
-  - [2019-2020](https://fbref.com/en/players/d70ce98e/matchlogs/2019-2020/summary/Lionel-Messi-Match-Logs)
-  - [2020-2021](https://fbref.com/en/players/d70ce98e/matchlogs/2020-2021/summary/Lionel-Messi-Match-Logs)
-  - [2021-2022](https://fbref.com/en/players/d70ce98e/matchlogs/2021-2022/summary/Lionel-Messi-Match-Logs)
-  - [2022-2023](https://fbref.com/en/players/d70ce98e/matchlogs/2022-2023/summary/Lionel-Messi-Match-Logs)
-  - [2023](https://fbref.com/en/players/d70ce98e/matchlogs/2023/summary/Lionel-Messi-Match-Logs)
-  - [2024](https://fbref.com/en/players/d70ce98e/matchlogs/2024/summary/Lionel-Messi-Match-Logs)
-  - [2025](https://fbref.com/en/players/d70ce98e/matchlogs/2025/summary/Lionel-Messi-Match-Logs)
-  - [2026](https://fbref.com/en/players/d70ce98e/matchlogs/2026/summary/Lionel-Messi-Match-Logs)
-  - [National Team](https://fbref.com/en/players/d70ce98e/matchlogs/nat_tm/summary/Lionel-Messi-Match-Logs)
-
-Goal Logs by Competition
-
-  - [All Competitions](https://fbref.com/en/players/d70ce98e/goallogs/all_comps/Lionel-Messi-Goal-Log)
-  - [Domestic Leagues](https://fbref.com/en/players/d70ce98e/goallogs/dom_lg/Lionel-Messi-Goal-Log)
-  - [Domestic Cups](https://fbref.com/en/players/d70ce98e/goallogs/dom_cup/Lionel-Messi-Goal-Log)
-  - [International Cups](https://fbref.com/en/players/d70ce98e/goallogs/intl_cup/Lionel-Messi-Goal-Log)
-  - [National Team](https://fbref.com/en/players/d70ce98e/goallogs/nat_tm/Lionel-Messi-Goal-Log)
-
-Stathead & Player Comparison
-
-  - [Player Match Finder](https://www.sports-reference.com/stathead/fbref/player-match-finder.cgi?player_id=d70ce98e&comp_gender=m&utm_source=fb&utm_medium=sr_xsite&utm_campaign=2023_11_player_innernav_stathead)
-  - [Player Season Finder](https://www.sports-reference.com/stathead/fbref/player-season-finder.cgi?player_id=d70ce98e&comp_gender=m&utm_source=fb&utm_medium=sr_xsite&utm_campaign=2023_11_player_innernav_stathead)
-  - [Player Comparison](https://fbref.com/en/stathead/player_comparison.cgi?show_form=1&request=1&sum=0&comp_type=by_type&dom_lg=1&player_id1=d70ce98e&p1yrfrom=2026&player_id2=dea698d9&p2yrfrom=2026-2027&player_id3=82ec26c1&p3yrfrom=2026-2027&player_id4=42fd9c7f&p4yrfrom=2026-2027&player_id5=1f44ac21&p5yrfrom=2026-2027&player_id6=3423f250&p6yrfrom=2026-2027)
-
-- Stats by Competition
-
-
-  - [All Competitions](https://fbref.com/en/players/d70ce98e/all_comps/Lionel-Messi-Stats---All-Competitions)
-  - [Domestic Leagues](https://fbref.com/en/players/d70ce98e/dom_lg/Lionel-Messi-Domestic-League-Stats)
-  - [Domestic Cups](https://fbref.com/en/players/d70ce98e/dom_cup/Lionel-Messi-Domestic-Cup-Stats)
-  - [International Cups](https://fbref.com/en/players/d70ce98e/intl_cup/Lionel-Messi-International-Cup-Stats)
-  - [National Team](https://fbref.com/en/players/d70ce98e/nat_tm/Lionel-Messi-National-Team-Stats)
-
-- Match Logs
-
-
-  - [2004-2005](https://fbref.com/en/players/d70ce98e/matchlogs/2004-2005/summary/Lionel-Messi-Match-Logs)
-  - [2005-2006](https://fbref.com/en/players/d70ce98e/matchlogs/2005-2006/summary/Lionel-Messi-Match-Logs)
-  - [2006-2007](https://fbref.com/en/players/d70ce98e/matchlogs/2006-2007/summary/Lionel-Messi-Match-Logs)
-  - [2007-2008](https://fbref.com/en/players/d70ce98e/matchlogs/2007-2008/summary/Lionel-Messi-Match-Logs)
-  - [2008-2009](https://fbref.com/en/players/d70ce98e/matchlogs/2008-2009/summary/Lionel-Messi-Match-Logs)
-  - [2009-2010](https://fbref.com/en/players/d70ce98e/matchlogs/2009-2010/summary/Lionel-Messi-Match-Logs)
-  - [2010-2011](https://fbref.com/en/players/d70ce98e/matchlogs/2010-2011/summary/Lionel-Messi-Match-Logs)
-  - [2011-2012](https://fbref.com/en/players/d70ce98e/matchlogs/2011-2012/summary/Lionel-Messi-Match-Logs)
-  - [2012-2013](https://fbref.com/en/players/d70ce98e/matchlogs/2012-2013/summary/Lionel-Messi-Match-Logs)
-  - [2013-2014](https://fbref.com/en/players/d70ce98e/matchlogs/2013-2014/summary/Lionel-Messi-Match-Logs)
-  - [2014-2015](https://fbref.com/en/players/d70ce98e/matchlogs/2014-2015/summary/Lionel-Messi-Match-Logs)
-  - [2015-2016](https://fbref.com/en/players/d70ce98e/matchlogs/2015-2016/summary/Lionel-Messi-Match-Logs)
-  - [2016-2017](https://fbref.com/en/players/d70ce98e/matchlogs/2016-2017/summary/Lionel-Messi-Match-Logs)
-  - [2017-2018](https://fbref.com/en/players/d70ce98e/matchlogs/2017-2018/summary/Lionel-Messi-Match-Logs)
-  - [2018-2019](https://fbref.com/en/players/d70ce98e/matchlogs/2018-2019/summary/Lionel-Messi-Match-Logs)
-  - [2019-2020](https://fbref.com/en/players/d70ce98e/matchlogs/2019-2020/summary/Lionel-Messi-Match-Logs)
-  - [2020-2021](https://fbref.com/en/players/d70ce98e/matchlogs/2020-2021/summary/Lionel-Messi-Match-Logs)
-  - [2021-2022](https://fbref.com/en/players/d70ce98e/matchlogs/2021-2022/summary/Lionel-Messi-Match-Logs)
-  - [2022-2023](https://fbref.com/en/players/d70ce98e/matchlogs/2022-2023/summary/Lionel-Messi-Match-Logs)
-  - [2023](https://fbref.com/en/players/d70ce98e/matchlogs/2023/summary/Lionel-Messi-Match-Logs)
-  - [2024](https://fbref.com/en/players/d70ce98e/matchlogs/2024/summary/Lionel-Messi-Match-Logs)
-  - [2025](https://fbref.com/en/players/d70ce98e/matchlogs/2025/summary/Lionel-Messi-Match-Logs)
-  - [2026](https://fbref.com/en/players/d70ce98e/matchlogs/2026/summary/Lionel-Messi-Match-Logs)
-  - [National Team](https://fbref.com/en/players/d70ce98e/matchlogs/nat_tm/summary/Lionel-Messi-Match-Logs)
-
-- Goal Logs
-
-
-  - [All Competitions](https://fbref.com/en/players/d70ce98e/goallogs/all_comps/Lionel-Messi-Goal-Log)
-  - [Domestic Leagues](https://fbref.com/en/players/d70ce98e/goallogs/dom_lg/Lionel-Messi-Goal-Log)
-  - [Domestic Cups](https://fbref.com/en/players/d70ce98e/goallogs/dom_cup/Lionel-Messi-Goal-Log)
-  - [International Cups](https://fbref.com/en/players/d70ce98e/goallogs/intl_cup/Lionel-Messi-Goal-Log)
-  - [National Team](https://fbref.com/en/players/d70ce98e/goallogs/nat_tm/Lionel-Messi-Goal-Log)
-
-- Stathead/Compare
-
-
-  - [Player Match Finder](https://www.sports-reference.com/stathead/fbref/player-match-finder.cgi?player_id=d70ce98e&comp_gender=m&utm_source=fb&utm_medium=sr_xsite&utm_campaign=2023_11_player_innernav_stathead)
-  - [Player Season Finder](https://www.sports-reference.com/stathead/fbref/player-season-finder.cgi?player_id=d70ce98e&comp_gender=m&utm_source=fb&utm_medium=sr_xsite&utm_campaign=2023_11_player_innernav_stathead)
-  - [Player Comparison](https://fbref.com/en/stathead/player_comparison.cgi?show_form=1&request=1&sum=0&comp_type=by_type&dom_lg=1&player_id1=d70ce98e&p1yrfrom=2026&player_id2=dea698d9&p2yrfrom=2026-2027&player_id3=82ec26c1&p3yrfrom=2026-2027&player_id4=42fd9c7f&p4yrfrom=2026-2027&player_id5=1f44ac21&p5yrfrom=2026-2027&player_id6=3423f250&p6yrfrom=2026-2027)
-
-- On this page
-
-
-  - [Last 5 Matches](https://fbref.com/en/players/d70ce98e/Lionel-Messi#all_last_5_matchlogs)
-  - [Player News](https://fbref.com/en/players/d70ce98e/Lionel-Messi#all_3765286139)
-  - [Standard Stats](https://fbref.com/en/players/d70ce98e/Lionel-Messi#all_stats_standard)
-  - [Shooting](https://fbref.com/en/players/d70ce98e/Lionel-Messi#all_stats_shooting)
-  - [Playing Time](https://fbref.com/en/players/d70ce98e/Lionel-Messi#all_stats_playing_time)
-  - [Miscellaneous Stats](https://fbref.com/en/players/d70ce98e/Lionel-Messi#all_stats_misc)
-  - [Player Club Summary](https://fbref.com/en/players/d70ce98e/Lionel-Messi#all_stats_player_summary_d70ce98e)
-  - [Leaderboard Appearances, Awards, and Honors](https://fbref.com/en/players/d70ce98e/Lionel-Messi#all_leaders)
-  - [Wages](https://fbref.com/en/players/d70ce98e/Lionel-Messi#all_wages)
-  - [Additional Resources](https://fbref.com/en/players/d70ce98e/Lionel-Messi#all_resources_other)
-  - [Full Site Menu](https://fbref.com/en/players/d70ce98e/Lionel-Messi#site_menu_link)
-
-**Keyboard Shortcuts**
-
-\ to toggle sidebar navigation
-
-/ to toggle search input
-
-[More about this update](https://www.sports-reference.com/blog/2025/11/in-page-navigation-redesign-on-basketball-reference/)
 
 #### Competition Types
 
@@ -238,17 +23,6 @@ Domestic Leagues
 - Share & Export
 
 
-  - Modify, Export & Share Table
-  - Get as Excel Workbook
-  - Get table as CSV (for Excel)
-  - Get Link to Table
-  - About Sharing Tools
-  - [Video: SR Sharing Tools & How-to](https://www.youtube.com/watch?v=MWapXbaWs_U&feature=youtu.be)
-  - [Video: Stats Table Tips & Tricks](https://www.youtube.com/watch?v=JkDLV0roT14&feature=youtu.be)
-  - [Data Usage Terms](https://www.sports-reference.com/data_use.html)
-
-- Glossary
-
 |  | Performance |  |
 | --- | --- | --- |
 | Date | Day | Round | Venue | Result | Squad | Opponent | Start | Pos | Min | Gls | Ast | PK | PKatt | Sh | SoT | CrdY | CrdR | Fls | Fld | Off | Crs | TklW | Int | OG | PKwon | PKcon | Match Report |
@@ -262,18 +36,6 @@ Domestic Leagues
 Last 5 Matches Table
 
 ## Compare Lionel Messi to
-
-Javascript is required for the selection of a player.
-
-Choice is:
-
-Ex: Neymar, Son Heung-min, Antoine Griezmann
-
-Career
-
-
-2026
-
 
 Powered by ![Stathead Logo](https://cdn.ssref.net/req/202101292/logos/stathead-logo.svg)
 
@@ -299,26 +61,12 @@ Sports Reference Hub is your free, customizable homepage for the teams, leagues,
 
 - **7/26** [Vendetta Sports Media: Nicolás Otamendi Retires From International Soccer](https://vendettasportsmedia.com/nicolas-otamendi-retires-from-international-soccer/): _Nicolás Otamendi Retires From International Soccer Argentinian_...
 
-- **6/10** [Philly Sports Reports: The World Cup is Almost Here, Philadelphia: All the Details](https://phillysportsreports.com/2026/06/10/the-world-cup-is-almost-here-philadelphia-all-the-details/): _The city of Philadelphia is preparing not just for the MLB All-Star_...
-
 
 ## Standard Stats: Domestic Leagues
 
 - [Goal Logs](https://fbref.com/en/players/d70ce98e/goallogs/dom_lg/Lionel-Messi-Goal-Log)
 - Share & Export
 
-
-  - Modify, Export & Share Table
-  - Get as Excel Workbook
-  - Get table as CSV (for Excel)
-  - Get Link to Table
-  - About Sharing Tools
-  - [Video: SR Sharing Tools & How-to](https://www.youtube.com/watch?v=MWapXbaWs_U&feature=youtu.be)
-  - [Video: Stats Table Tips & Tricks](https://www.youtube.com/watch?v=JkDLV0roT14&feature=youtu.be)
-  - [Data Usage Terms](https://www.sports-reference.com/data_use.html)
-
-- Glossary
-- Toggle Per90 Stats
 
 |  |  | Playing Time | Performance | Per 90 Minutes |  |
 | --- | --- | --- | --- | --- | --- |
@@ -365,18 +113,6 @@ Standard Stats: Domestic Leagues Table
 - Share & Export
 
 
-  - Modify, Export & Share Table
-  - Get as Excel Workbook
-  - Get table as CSV (for Excel)
-  - Get Link to Table
-  - About Sharing Tools
-  - [Video: SR Sharing Tools & How-to](https://www.youtube.com/watch?v=MWapXbaWs_U&feature=youtu.be)
-  - [Video: Stats Table Tips & Tricks](https://www.youtube.com/watch?v=JkDLV0roT14&feature=youtu.be)
-  - [Data Usage Terms](https://www.sports-reference.com/data_use.html)
-
-- Glossary
-- Toggle Per90 Stats
-
 |  | Standard |  |
 | --- | --- | --- |
 | Season | Age | Squad | Country | Comp | LgRank | 90s | Gls | Sh | SoT | SoT% | Sh/90 | SoT/90 | G/Sh | G/SoT | PK | PKatt | Matches |
@@ -420,18 +156,6 @@ Shooting: Domestic Leagues Table
 
 - Share & Export
 
-
-  - Modify, Export & Share Table
-  - Get as Excel Workbook
-  - Get table as CSV (for Excel)
-  - Get Link to Table
-  - About Sharing Tools
-  - [Video: SR Sharing Tools & How-to](https://www.youtube.com/watch?v=MWapXbaWs_U&feature=youtu.be)
-  - [Video: Stats Table Tips & Tricks](https://www.youtube.com/watch?v=JkDLV0roT14&feature=youtu.be)
-  - [Data Usage Terms](https://www.sports-reference.com/data_use.html)
-
-- Glossary
-- Toggle Per90 Stats
 
 |  |  | Playing Time | Starts | Subs | Team Success |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -477,18 +201,6 @@ Playing Time: Domestic Leagues Table
 - Share & Export
 
 
-  - Modify, Export & Share Table
-  - Get as Excel Workbook
-  - Get table as CSV (for Excel)
-  - Get Link to Table
-  - About Sharing Tools
-  - [Video: SR Sharing Tools & How-to](https://www.youtube.com/watch?v=MWapXbaWs_U&feature=youtu.be)
-  - [Video: Stats Table Tips & Tricks](https://www.youtube.com/watch?v=JkDLV0roT14&feature=youtu.be)
-  - [Data Usage Terms](https://www.sports-reference.com/data_use.html)
-
-- Glossary
-- Toggle Per90 Stats
-
 |  | Performance |  |
 | --- | --- | --- |
 | Season | Age | Squad | Country | Comp | LgRank | 90s | CrdY | CrdR | 2CrdY | Fls | Fld | Off | Crs | Int | TklW | PKwon | PKcon | OG | Matches |
@@ -533,17 +245,6 @@ Miscellaneous Stats: Domestic Leagues Table
 - Share & Export
 
 
-  - Modify, Export & Share Table
-  - Get as Excel Workbook
-  - Get table as CSV (for Excel)
-  - Get Link to Table
-  - About Sharing Tools
-  - [Video: SR Sharing Tools & How-to](https://www.youtube.com/watch?v=MWapXbaWs_U&feature=youtu.be)
-  - [Video: Stats Table Tips & Tricks](https://www.youtube.com/watch?v=JkDLV0roT14&feature=youtu.be)
-  - [Data Usage Terms](https://www.sports-reference.com/data_use.html)
-
-- Glossary
-
 |  | Domestic Leagues | Domestic Cups | International Cups | All Competitions |  |
 | --- | --- | --- | --- | --- | --- |
 | Season | Age | Squad | Country | Comp | MP | Min | Gls | Ast | MP | Min | Gls | Ast | MP | Min | Gls | Ast | MP | Min | Gls | Ast | Matches |
@@ -576,8 +277,6 @@ Miscellaneous Stats: Domestic Leagues Table
 Player Club Summary Table
 
 ## Leaderboard Appearances, Awards, and Honors
-
-- Expand all Leaderboards
 
 #### Global Awards
 
@@ -649,8 +348,6 @@ Player Club Summary Table
 
 [2026 FIFA World Cup Silver Boot](https://fbref.com/en/awards/wc_silver_boot/FIFA-World-Cup-Silver-Boot)
 
-34 Awards
-
 #### Continental Awards
 
 [2008 UEFA Team of the Year](https://fbref.com/en/awards/uefa_toy/UEFA-Team-of-the-Year)
@@ -691,8 +388,6 @@ Player Club Summary Table
 
 [2020 UEFA Team of the Year](https://fbref.com/en/awards/uefa_toy/UEFA-Team-of-the-Year)
 
-19 Awards
-
 #### National Awards
 
 [2005 Argentina Footballer of the Year](https://fbref.com/en/awards/argentina_foy/Argentina-Footballer-of-the-Year)
@@ -726,8 +421,6 @@ Player Club Summary Table
 [2022 Argentina Footballer of the Year](https://fbref.com/en/awards/argentina_foy/Argentina-Footballer-of-the-Year)
 
 [2023 Argentina Footballer of the Year](https://fbref.com/en/awards/argentina_foy/Argentina-Footballer-of-the-Year)
-
-16 Awards
 
 #### Goals
 
@@ -791,8 +484,6 @@ Player Club Summary Table
 
 [2026 Major League Soccer](https://fbref.com/en/comps/22/Major-League-Soccer-Stats)  26 (1st)
 
-30 Appearances in Top 10
-
 #### Goals/90
 
 [2006-2007 La Liga](https://fbref.com/en/comps/12/2006-2007/2006-2007-La-Liga-Stats)  0.64 (7th)
@@ -850,8 +541,6 @@ Player Club Summary Table
 [2025 Major League Soccer](https://fbref.com/en/comps/22/2025/2025-Major-League-Soccer-Stats)  1.08 (1st)
 
 [2026 Major League Soccer](https://fbref.com/en/comps/22/Major-League-Soccer-Stats)  0.88 (2nd)
-
-28 Appearances in Top 10
 
 #### Assists
 
@@ -915,8 +604,6 @@ Player Club Summary Table
 
 [2026 Major League Soccer](https://fbref.com/en/comps/22/Major-League-Soccer-Stats)  13 (1st)
 
-30 Appearances in Top 10
-
 #### Assists/90
 
 [2007-2008 La Liga](https://fbref.com/en/comps/12/2007-2008/2007-2008-La-Liga-Stats)  0.55 (1st)
@@ -960,8 +647,6 @@ Player Club Summary Table
 [2024 Major League Soccer](https://fbref.com/en/comps/22/2024/2024-Major-League-Soccer-Stats)  0.66 (1st)
 
 [2025 Major League Soccer](https://fbref.com/en/comps/22/2025/2025-Major-League-Soccer-Stats)  0.59 (1st)
-
-21 Appearances in Top 10
 
 #### Goals + Assists
 
@@ -1030,8 +715,6 @@ Player Club Summary Table
 [2025 Major League Soccer](https://fbref.com/en/comps/22/2025/2025-Major-League-Soccer-Stats)  45 (1st)
 
 [2026 Major League Soccer](https://fbref.com/en/comps/22/Major-League-Soccer-Stats)  39 (1st)
-
-33 Appearances in Top 10
 
 #### Goals + Assists/90
 
@@ -1105,8 +788,6 @@ Player Club Summary Table
 
 [2026 Major League Soccer](https://fbref.com/en/comps/22/Major-League-Soccer-Stats)  1.32 (1st)
 
-35 Appearances in Top 10
-
 #### Penalty Kicks Made
 
 [2007-2008 La Liga](https://fbref.com/en/comps/12/2007-2008/2007-2008-La-Liga-Stats)  4 (3rd)
@@ -1140,8 +821,6 @@ Player Club Summary Table
 [2019-2020 La Liga](https://fbref.com/en/comps/12/2019-2020/2019-2020-La-Liga-Stats)  5 (4th)
 
 [2020-2021 La Liga](https://fbref.com/en/comps/12/2020-2021/2020-2021-La-Liga-Stats)  3 (9th)
-
-16 Appearances in Top 10
 
 #### Non-Penalty Goals
 
@@ -1207,8 +886,6 @@ Player Club Summary Table
 
 [2026 Major League Soccer](https://fbref.com/en/comps/22/Major-League-Soccer-Stats)  25 (1st)
 
-31 Appearances in Top 10
-
 #### Non-Penalty Goals/90
 
 [2006-2007 La Liga](https://fbref.com/en/comps/12/2006-2007/2006-2007-La-Liga-Stats)  0.64 (4th)
@@ -1270,8 +947,6 @@ Player Club Summary Table
 [2025 Major League Soccer](https://fbref.com/en/comps/22/2025/2025-Major-League-Soccer-Stats)  1.04 (1st)
 
 [2026 Major League Soccer](https://fbref.com/en/comps/22/Major-League-Soccer-Stats)  0.84 (1st)
-
-30 Appearances in Top 10
 
 #### Non-Penalty Goals + Assists/90
 
@@ -1343,8 +1018,6 @@ Player Club Summary Table
 
 [2026 Major League Soccer](https://fbref.com/en/comps/22/Major-League-Soccer-Stats)  1.28 (1st)
 
-34 Appearances in Top 10
-
 #### Shots Total
 
 [2015-2016 La Liga](https://fbref.com/en/comps/12/2015-2016/2015-2016-La-Liga-Stats)  158 (2nd)
@@ -1380,8 +1053,6 @@ Player Club Summary Table
 [2025 Major League Soccer](https://fbref.com/en/comps/22/2025/2025-Major-League-Soccer-Stats)  157 (1st)
 
 [2026 Major League Soccer](https://fbref.com/en/comps/22/Major-League-Soccer-Stats)  182 (1st)
-
-17 Appearances in Top 10
 
 #### Shots Total/90
 
@@ -1420,8 +1091,6 @@ Player Club Summary Table
 [2025 Major League Soccer](https://fbref.com/en/comps/22/2025/2025-Major-League-Soccer-Stats)  5.84 (1st)
 
 [2026 Major League Soccer](https://fbref.com/en/comps/22/Major-League-Soccer-Stats)  6.15 (1st)
-
-18 Appearances in Top 10
 
 #### Shots on Target
 
@@ -1485,8 +1154,6 @@ Player Club Summary Table
 
 [2026 Major League Soccer](https://fbref.com/en/comps/22/Major-League-Soccer-Stats)  74 (1st)
 
-30 Appearances in Top 10
-
 #### Shots on target/90
 
 [2007-2008 La Liga](https://fbref.com/en/comps/12/2007-2008/2007-2008-La-Liga-Stats)  1.51 (9th)
@@ -1549,15 +1216,11 @@ Player Club Summary Table
 
 [2026 Major League Soccer](https://fbref.com/en/comps/22/Major-League-Soccer-Stats)  2.50 (1st)
 
-30 Appearances in Top 10
-
 #### Goals/Shot
 
 [2018-2019 La Liga](https://fbref.com/en/comps/12/2018-2019/2018-2019-La-Liga-Stats)  0.19 (10th)
 
 [2024 Major League Soccer](https://fbref.com/en/comps/22/2024/2024-Major-League-Soccer-Stats)  0.23 (9th)
-
-2 Appearances in Top 10
 
 #### Minutes
 
@@ -1574,8 +1237,6 @@ Player Club Summary Table
 [2022-2023 Ligue 1](https://fbref.com/en/comps/13/2022-2023/2022-2023-Ligue-1-Stats)  2.34 (4th)
 
 [2025 Major League Soccer](https://fbref.com/en/comps/22/2025/2025-Major-League-Soccer-Stats)  2.12 (3rd)
-
-5 Appearances in Top 10
 
 #### Plus/Minus
 
@@ -1607,8 +1268,6 @@ Player Club Summary Table
 
 [2025 Major League Soccer](https://fbref.com/en/comps/22/2025/2025-Major-League-Soccer-Stats)  24 (10th)
 
-14 Appearances in Top 10
-
 #### Plus/Minus/90
 
 [2014-2015 La Liga](https://fbref.com/en/comps/12/2014-2015/2014-2015-La-Liga-Stats)  2.40 (7th)
@@ -1629,8 +1288,6 @@ Player Club Summary Table
 
 [2024 Major League Soccer](https://fbref.com/en/comps/22/2024/2024-Major-League-Soccer-Stats)  1.51 (2nd)
 
-9 Appearances in Top 10
-
 #### Fouls Drawn
 
 [2016-2017 La Liga](https://fbref.com/en/comps/12/2016-2017/2016-2017-La-Liga-Stats)  79 (10th)
@@ -1643,24 +1300,11 @@ Player Club Summary Table
 
 [2020-2021 Big 5 European Leagues](https://fbref.com/en/comps/Big5/2020-2021/2020-2021-Big-5-European-Leagues-Stats)  99 (6th)
 
-5 Appearances in Top 10
-
 ## Wages
 
 - Data via [Capology](https://www.capology.com/).
 - Share & Export
 
-
-  - Modify, Export & Share Table
-  - Get as Excel Workbook
-  - Get table as CSV (for Excel)
-  - Get Link to Table
-  - About Sharing Tools
-  - [Video: SR Sharing Tools & How-to](https://www.youtube.com/watch?v=MWapXbaWs_U&feature=youtu.be)
-  - [Video: Stats Table Tips & Tricks](https://www.youtube.com/watch?v=JkDLV0roT14&feature=youtu.be)
-  - [Data Usage Terms](https://www.sports-reference.com/data_use.html)
-
-- Glossary
 
 | Year | Age | Squad | Country | Comp | Weekly Wages | Annual Wages | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1701,8 +1345,6 @@ FBref.com launched (June 13, 2018) with domestic league coverage for England, Fr
 
 FBref is the most complete sources for women's football data on the internet. This includes the entire history of the [FIFA Women's World Cup](https://fbref.com/en/comps/106/history/Womens-World-Cup-Seasons) as well as recent domestic league seasons from nine countries.
 
-
-View Additional Information
 
 Note that player records are likely not complete for their careers. Players may come from or move to leagues we don't currently cover. This issue will go down over time, as we add new leagues and seasons.
 

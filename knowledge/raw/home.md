@@ -1,6 +1,6 @@
 ---
 source_url: https://www.americansocceranalysis.com/home
-scraped_at: 2026-11-30T21:44:15.505830+00:00
+scraped_at: 2026-12-15T05:46:30.296527+00:00
 source: americansocceranalysis.com
 ---
 
@@ -18,6 +18,26 @@ American Soccer Analysis — American Soccer Analysis
 
 No results found
 
+[December 14, 2026](https://www.americansocceranalysis.com/home/2026/12/14/what-pressing-really-measures-in-mls)
+
+# [What pressing really measures in MLS](https://www.americansocceranalysis.com/home/2026/12/14/what-pressing-really-measures-in-mls)
+
+[December 14, 2026](https://www.americansocceranalysis.com/home/2026/12/14/what-pressing-really-measures-in-mls)/[ASA Staff](https://www.americansocceranalysis.com/home?author=5767f9ab5016e10f9513782e)
+
+[By Zac Rodeheffer](https://x.com/MLSPerception)
+
+_Editor’s Note: Zac has developed a fantastic web app with some really exciting visuals that if you enjoy this piece, you can check out at https://pitchperception.app/._
+
+As I was conducting research on whether it was possible to quantify team tactics (teams don't nicely bucket into separate types of tactics; styles DO sit on a sliding scale of possession and direct play though - more on this in another post), e.g. tiki-taka, low block, gegenpressing and other popular tactical styles you have heard of - using event data, I found out that the usual pressing numbers (PPDA and how high up the pitch a team wins the ball) are closely tied to how strong a team is. Stronger teams win the ball higher up the pitch and press harder, and teams that sit back are often much weaker. So, on their own, these numbers end up mixing a team's style with its quality, and they don't tell us which way the cause runs. My guiding question then was: **Is pressing a tactical decision by coaches knowing their teams are weak/strong? Or is sitting low an unsuccessful tactic in aggregate and pressing a trait that leads to winning?** Answering that turned out to need more than one article. This one covers the first portion: what pressing numbers measure in MLS, and why MLS looks so different from leagues abroad. Whether pressing wins, and whether it follows the coach or the club, is something I'll get into in a future piece. A few surprising results from follow-up questions came up from trying to answer this initial question. This was planned to be an MLS-only piece, but the questions became easier to answer with larger sample sizes. This piece will cover some aspects of foreign leagues while twisting that into an MLS focus.
+
+[Read More](https://www.americansocceranalysis.com/home/2026/12/14/what-pressing-really-measures-in-mls)
+
+[November 25, 2026](https://www.americansocceranalysis.com/home/2026/11/25/how-the-turn-tables)
+
+# [How the Turn Tables](https://www.americansocceranalysis.com/home/2026/11/25/how-the-turn-tables)
+
+[November 25, 2026](https://www.americansocceranalysis.com/home/2026/11/25/how-the-turn-tables)/[Kieran Doyle-Davis](https://www.americansocceranalysis.com/home?author=64cc01e9381e04732b9b0e98)
+
 [![How the Turn Tables](https://images.squarespace-cdn.com/content/v1/5352fb7ce4b0bf79997bfc81/1795626854473-Q1W52RS0QPBVS2XKJX6V/turntables.jpeg)](https://www.americansocceranalysis.com/home/2026/11/25/how-the-turn-tables)
 
 By Kieran Doyle
@@ -28,6 +48,12 @@ So I started by looking at exactly that: do players turn less in the playoffs? F
 
 [Read More](https://www.americansocceranalysis.com/home/2026/11/25/how-the-turn-tables)
 
+[November 23, 2026](https://www.americansocceranalysis.com/home/2026/11/23/the-defense-problem-why-war-doesnt-work-for-soccer-yet-and-what-were-learning-on-the-way)
+
+# [The Defense Problem: Why WAR doesn't work for soccer yet, and what we're learning on the way](https://www.americansocceranalysis.com/home/2026/11/23/the-defense-problem-why-war-doesnt-work-for-soccer-yet-and-what-were-learning-on-the-way)
+
+[November 23, 2026](https://www.americansocceranalysis.com/home/2026/11/23/the-defense-problem-why-war-doesnt-work-for-soccer-yet-and-what-were-learning-on-the-way)/[ASA Staff](https://www.americansocceranalysis.com/home?author=5767f9ab5016e10f9513782e)
+
 [![The Defense Problem: Why WAR doesn't work for soccer yet, and what we're learning on the way](https://images.squarespace-cdn.com/content/v1/5352fb7ce4b0bf79997bfc81/1795412564864-WK8O7BSOQE2EMHDRDQI3/image4.png)](https://www.americansocceranalysis.com/home/2026/11/23/the-defense-problem-why-war-doesnt-work-for-soccer-yet-and-what-were-learning-on-the-way)
 
 By Christopher Gerrish [draftchalkboard.com](http://draftchalkboard.com/)
@@ -35,6 +61,12 @@ By Christopher Gerrish [draftchalkboard.com](http://draftchalkboard.com/)
 The soccer analytics community has spent a lot of time trying to build a WAR (wins above replacement) model for soccer. We've built off-ball positioning models, on-ball action models, and xG systems, but it just isn't quite coming together. It's too difficult to attribute individual actions to players in such a team dependent sport, particularly on the defensive side of the ball. That doesn't mean we aren't getting closer. Here's what we're learning and why we need more data.
 
 [Read More](https://www.americansocceranalysis.com/home/2026/11/23/the-defense-problem-why-war-doesnt-work-for-soccer-yet-and-what-were-learning-on-the-way)
+
+[November 18, 2026](https://www.americansocceranalysis.com/home/2026/11/18/2026-mls-analytics-survey)
+
+# [2026 MLS Analytics Survey](https://www.americansocceranalysis.com/home/2026/11/18/2026-mls-analytics-survey)
+
+[November 18, 2026](https://www.americansocceranalysis.com/home/2026/11/18/2026-mls-analytics-survey)/[ASA Staff](https://www.americansocceranalysis.com/home?author=5767f9ab5016e10f9513782e)
 
 [![2026 MLS Analytics Survey](https://images.squarespace-cdn.com/content/v1/5352fb7ce4b0bf79997bfc81/1795024034339-UEQKDK4D8MLUTDSZNSZP/most+least+title.png)](https://www.americansocceranalysis.com/home/2026/11/18/2026-mls-analytics-survey)
 
@@ -45,6 +77,12 @@ Every year, we update the [State of MLS Analytics](https://www.americansoccerana
 An 11 question survey was sent to a member of the analytics staff at the 27 MLS clubs (an all time high) that have at least one analytics staff member. Responses were anonymous and teams were allowed to skip any question or comment. In the end, we received responses from 17 clubs which were collated and summarized below - note that not all questions were answered by each team. Thanks to all of the analytics staffers who responded for their time and thoughtful responses.
 
 [Read More](https://www.americansocceranalysis.com/home/2026/11/18/2026-mls-analytics-survey)
+
+[November 16, 2026](https://www.americansocceranalysis.com/home/2026/11/16/the-state-of-mls-analytics-2026)
+
+# [The State of MLS Analytics: 2026](https://www.americansocceranalysis.com/home/2026/11/16/the-state-of-mls-analytics-2026)
+
+[November 16, 2026](https://www.americansocceranalysis.com/home/2026/11/16/the-state-of-mls-analytics-2026)/[ASA Staff](https://www.americansocceranalysis.com/home?author=5767f9ab5016e10f9513782e)
 
 [![The State of MLS Analytics: 2026](https://images.squarespace-cdn.com/content/v1/5352fb7ce4b0bf79997bfc81/1794872091591-HH3QDUY1JBN0AKYI6IOF/MLS+Analytics+Tiers%402x.png)](https://www.americansocceranalysis.com/home/2026/11/16/the-state-of-mls-analytics-2026)
 
@@ -62,6 +100,12 @@ Based upon public knowledge and some private communications, and knowing full we
 
 [Read More](https://www.americansocceranalysis.com/home/2026/11/16/the-state-of-mls-analytics-2026)
 
+[November 10, 2026](https://www.americansocceranalysis.com/home/2026/11/9/how-i-voted-in-the-nwsl-awards-race)
+
+# [How I Voted in the NWSL Awards Race](https://www.americansocceranalysis.com/home/2026/11/9/how-i-voted-in-the-nwsl-awards-race)
+
+[November 10, 2026](https://www.americansocceranalysis.com/home/2026/11/9/how-i-voted-in-the-nwsl-awards-race)/[Evan Davis](https://www.americansocceranalysis.com/home?author=64b8367d6782e104cb11db9b)
+
 [By Evan Davis](https://bsky.app/profile/evandavissports.bsky.social)
 
 Today is the day! We’ve got our NWSL awards finalists in place, and fan voting is open until **8pm ET on Wednesday November 11th.** Every race is pretty tight, and no clear favorites exist. Ballots can be found [here](https://g1j9uuaobs1.typeform.com/NWSLfans).
@@ -70,11 +114,23 @@ How will you vote? I can’t know that. I’m not your conscience. I am a voting
 
 [Read More](https://www.americansocceranalysis.com/home/2026/11/9/how-i-voted-in-the-nwsl-awards-race)
 
+[November 08, 2026](https://www.americansocceranalysis.com/home/2026/11/8/2026-mls-end-of-season-awards-ballot)
+
+# [2026 MLS End of Season Awards Ballot](https://www.americansocceranalysis.com/home/2026/11/8/2026-mls-end-of-season-awards-ballot)
+
+[November 08, 2026](https://www.americansocceranalysis.com/home/2026/11/8/2026-mls-end-of-season-awards-ballot)/[Kieran Doyle-Davis](https://www.americansocceranalysis.com/home?author=64cc01e9381e04732b9b0e98)
+
 [![2026 MLS End of Season Awards Ballot](https://images.squarespace-cdn.com/content/v1/5352fb7ce4b0bf79997bfc81/1794176118353-MQGXNYE9UBBFYXGEB804/net-gplus-best-xi-2026.png)](https://www.americansocceranalysis.com/home/2026/11/8/2026-mls-end-of-season-awards-ballot)
 
 It’s that time of year. Decision day has come and gone, the playoff matchups are set. It’s awards time. Here is our ballot at ASA.
 
 [Read More](https://www.americansocceranalysis.com/home/2026/11/8/2026-mls-end-of-season-awards-ballot)
+
+[November 02, 2026](https://www.americansocceranalysis.com/home/2026/11/2/pressure-in-the-aggregate)
+
+# [Pressure in the Aggregate](https://www.americansocceranalysis.com/home/2026/11/2/pressure-in-the-aggregate)
+
+[November 02, 2026](https://www.americansocceranalysis.com/home/2026/11/2/pressure-in-the-aggregate)/[Nate Gilman](https://www.americansocceranalysis.com/home?author=627beb12c931a423c03e32f2)
 
 [![Pressure in the Aggregate](https://images.squarespace-cdn.com/content/v1/5352fb7ce4b0bf79997bfc81/1793668807109-X0BBRCMU1Q7KHQ07EB2Y/moneyball.png)](https://www.americansocceranalysis.com/home/2026/11/2/pressure-in-the-aggregate)
 
@@ -84,11 +140,23 @@ Without publicly available pressing data (RIP pressing data on FBref), understan
 
 [Read More](https://www.americansocceranalysis.com/home/2026/11/2/pressure-in-the-aggregate)
 
+[October 14, 2026](https://www.americansocceranalysis.com/home/2026/10/14/winter-is-coming)
+
+# [Winter Is Coming](https://www.americansocceranalysis.com/home/2026/10/14/winter-is-coming)
+
+[October 14, 2026](https://www.americansocceranalysis.com/home/2026/10/14/winter-is-coming)/[Kieran Doyle-Davis](https://www.americansocceranalysis.com/home?author=64cc01e9381e04732b9b0e98)
+
 [![Winter Is Coming](https://images.squarespace-cdn.com/content/v1/5352fb7ce4b0bf79997bfc81/1791957039144-QT8JYLC7HBE2ICQ6NK4D/Gemini_Generated_Image_qqg1rgqqg1rgqqg1.jpeg)](https://www.americansocceranalysis.com/home/2026/10/14/winter-is-coming)
 
 For reasons unbeknownst to me, the algorithm decided to surface a lot of people talking about the upcoming change in the MLS schedule for the 2027/28 season. Maybe it’s the crisp fall air, the departure from the hottest summer I’ve ever experienced, [people excited for a super El Nino](https://weather.com/2026/10/08/news/weather/super-el-nino-update-winter), I don’t know.
 
 [Read More](https://www.americansocceranalysis.com/home/2026/10/14/winter-is-coming)
+
+[September 17, 2026](https://www.americansocceranalysis.com/home/2026/9/17/hot-foot-fallacy)
+
+# [Hot... Foot? Fallacy](https://www.americansocceranalysis.com/home/2026/9/17/hot-foot-fallacy)
+
+[September 17, 2026](https://www.americansocceranalysis.com/home/2026/9/17/hot-foot-fallacy)/[Kieran Doyle-Davis](https://www.americansocceranalysis.com/home?author=64cc01e9381e04732b9b0e98)
 
 [![Hot... Foot? Fallacy](https://images.squarespace-cdn.com/content/v1/5352fb7ce4b0bf79997bfc81/1789694856711-VTMKDSTGCD96EWVYEDG2/02_01-raw-conversion_conversion-rate-by-what-came-before.png)](https://www.americansocceranalysis.com/home/2026/9/17/hot-foot-fallacy)
 
@@ -97,26 +165,3 @@ For reasons unbeknownst to me, the algorithm decided to surface a lot of people 
 Finishing is a fairly contentious topic when it comes to the world of soccer analytics. The somewhat mainstream analytics practitioner opinion can be summed up as follows: finishing is objectively a skill that exists, but the majority of players possess a skill level that impacts the underlying finishing rate to a much smaller degree than the random noise of sometimes ball go in. This is the thing with soccer as a sport as a whole. Feet are just so much worse than hands. One topic that this has made me think about is the whole hot hand fallacy. Do feet, which are much less good at manipulating balls than hands, get hot? I’m going to try and avoid being too academic and stiff here, but bear with me.
 
 [Read More](https://www.americansocceranalysis.com/home/2026/9/17/hot-foot-fallacy)
-
-[![Replication Project-ish: Projecting MLS Performance based on  MLS Next Pro Data](https://images.squarespace-cdn.com/content/v1/5352fb7ce4b0bf79997bfc81/1787460581956-IWVNPERKCDN08XUFSJG9/backtest_wheel_frankie_westfield.png)](https://www.americansocceranalysis.com/home/2026/8/22/replication-project-ish-projecting-mls-performance-based-on-mls-next-pro-data)
-
-[By Kieran Doyle](https://bsky.app/profile/kierdoyle.bsky.social)
-
-In 2022, Daniel Dinsdale and Joe Gallagher of Stats Perform (the artist formerly known as Opta) released an [arXiv of a paper titled “ _Transfer Portal: Accurately Forecasting the Impact of a Player Transfer in Soccer”._](https://arxiv.org/abs/2201.11533) The paper is a worthwhile read, but the idea can sort of be summed up as the three approaches.
-
-1. Identify how the player is currently doing on a per 90’ basis, for the metrics you care about.
-
-2. Identify how their team and league fits into the global hierarchy, in relation to other teams and leagues.
-
-3. For players with insufficient data, weight the average of their small data sample and some prior for the league/age/position etc.
-
-
-Then take all those things, stick it in some neural networks, and try to predict the impact if that player moved from team A to team B. And it works! It’s a pretty good predictor of how players do when they move clubs, reducing mean squared error by 50% compared to assuming their performance translated over one-to-one. This is a cool result, and league translation/transfer projection is an extremely difficult task.
-
-Where my brain went when I read this paper six years ago was, wow, this would be a great approach to trying to figure out how good young players might be. Three months after this, MLS Next Pro started its inaugural season, in March of 2022. While Opta’s work on this was based on some 26,000 samples and 2600 transfers, after four seasons of MLS Next Pro we certainly don’t have 2600 players graduating to their first team, but we might have enough to try.
-
-[Read More](https://www.americansocceranalysis.com/home/2026/8/22/replication-project-ish-projecting-mls-performance-based-on-mls-next-pro-data)
-
-0items
-
-$0

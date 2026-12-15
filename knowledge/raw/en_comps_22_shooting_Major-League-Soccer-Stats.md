@@ -1,144 +1,20 @@
 ---
 source_url: https://fbref.com/en/comps/22/shooting/Major-League-Soccer-Stats
-scraped_at: 2026-12-07T22:11:30.261499+00:00
+scraped_at: 2026-12-15T05:45:34.673058+00:00
 source: fbref.com
 ---
 
-![ Logo](https://cdn.ssref.net/req/202612020/tlogo/fb/22.png)
-
 # 2026 Major League Soccer Shooting Stats
 
-[Previous Season](https://fbref.com/en/comps/22/2025/shooting/2025-Major-League-Soccer-Stats)
-
-**Governing Country**: [United States](https://fbref.com/en/country/USA/United-States-Football) us
-
-**Level**: 1st Tier ( [See League Structure](https://fbref.com/en/comps/22/Major-League-Soccer-Stats#all_league_structure))
-
-**Gender**: Male
-
-**Most Goals**: [Lionel Messi](https://fbref.com/en/players/d70ce98e/Lionel-Messi) (Inter Miami) - 26
-
-**Most Assists**: [Cristian Espinoza](https://fbref.com/en/players/9c794a80/Cristian-Espinoza) (Nashville SC), [Albert Rusnák](https://fbref.com/en/players/0adeafaa/Albert-Rusnak) (Seattle Sounders)... - 13
-
-**Most Clean Sheets**: [Brian Schwake](https://fbref.com/en/players/e287eefa/Brian-Schwake) (Nashville SC) - 16
-
-[Become a Stathead & surf this site ad-free.](https://www.sports-reference.com/stathead/?ref=fb&utm_source=fb&utm_medium=sr_xsite&utm_campaign=2024_04_23_adfree_callouts)
-
-**2026 Major League Soccer** Menu
-
-- [2026 Major League Soccer Season](https://fbref.com/en/comps/22/Major-League-Soccer-Stats)
-- More 2026 Major League Soccer Pages
-
-
-[Major League Soccer History](https://fbref.com/en/comps/22/history/Major-League-Soccer-Seasons)
-
-
-
-[Scores & Fixtures](https://fbref.com/en/comps/22/schedule/Major-League-Soccer-Scores-and-Fixtures)
-
-
-
-[Nationalities](https://fbref.com/en/comps/22/nations/Major-League-Soccer-Nationalities)
-
-
-
-[Squad & Player Wages](https://fbref.com/en/comps/22/wages/Major-League-Soccer-Wages)
-
-
-
-[2026 MLS Draft](https://fbref.com/en/draft/22/2026/2026-MLS-Draft)
-
-
-
-Squad & Player Stats
-
-
-
-  - [Standard Stats](https://fbref.com/en/comps/22/stats/Major-League-Soccer-Stats)
-  - [Goalkeeping](https://fbref.com/en/comps/22/keepers/Major-League-Soccer-Stats)
-  - [Shooting](https://fbref.com/en/comps/22/shooting/Major-League-Soccer-Stats)
-  - [Playing Time](https://fbref.com/en/comps/22/playingtime/Major-League-Soccer-Stats)
-  - [Miscellaneous Stats](https://fbref.com/en/comps/22/misc/Major-League-Soccer-Stats)
-
-Other 2026 Leagues
-
-  - [2026 National Women's Soccer League (F)](https://fbref.com/en/comps/182/NWSL-Stats)
-  - [2026 USL Championship](https://fbref.com/en/comps/73/USL-Championship-Stats)
-  - [2026 USL League One](https://fbref.com/en/comps/137/USL-League-One-Stats)
-  - [2026 Lamar Hunt U.S. Open Cup](https://fbref.com/en/comps/577/US-Open-Cup-Stats)
-  - [2026 NWSL Challenge Cup (F)](https://fbref.com/en/comps/881/NWSL-Challenge-Cup-Stats)
-
-- [Major League Soccer History](https://fbref.com/en/comps/22/history/Major-League-Soccer-Seasons)
-- [Scores & Fixtures](https://fbref.com/en/comps/22/schedule/Major-League-Soccer-Scores-and-Fixtures)
-- Squad & Player Stats
-
-
-  - [Standard Stats](https://fbref.com/en/comps/22/stats/Major-League-Soccer-Stats)
-  - [Goalkeeping](https://fbref.com/en/comps/22/keepers/Major-League-Soccer-Stats)
-  - [Shooting](https://fbref.com/en/comps/22/shooting/Major-League-Soccer-Stats)
-  - [Playing Time](https://fbref.com/en/comps/22/playingtime/Major-League-Soccer-Stats)
-  - [Miscellaneous Stats](https://fbref.com/en/comps/22/misc/Major-League-Soccer-Stats)
-
-- [Nationalities](https://fbref.com/en/comps/22/nations/Major-League-Soccer-Nationalities)
-- [Squad & Player Wages](https://fbref.com/en/comps/22/wages/Major-League-Soccer-Wages)
-- [2026 MLS Draft](https://fbref.com/en/draft/22/2026/2026-MLS-Draft)
-- Other 2026 Leagues
-
-
-  - [2026 National Women's Soccer League (F)](https://fbref.com/en/comps/182/NWSL-Stats)
-  - [2026 USL Championship](https://fbref.com/en/comps/73/USL-Championship-Stats)
-  - [2026 USL League One](https://fbref.com/en/comps/137/USL-League-One-Stats)
-  - [2026 Lamar Hunt U.S. Open Cup](https://fbref.com/en/comps/577/US-Open-Cup-Stats)
-  - [2026 NWSL Challenge Cup (F)](https://fbref.com/en/comps/881/NWSL-Challenge-Cup-Stats)
-
-- On this page
-
-
-  - [Squad Shooting](https://fbref.com/en/comps/22/shooting/Major-League-Soccer-Stats#all_stats_squads_shooting)
-  - [Player Shooting](https://fbref.com/en/comps/22/shooting/Major-League-Soccer-Stats#all_stats_shooting)
-  - [Full Site Menu](https://fbref.com/en/comps/22/shooting/Major-League-Soccer-Stats#site_menu_link)
-
-**Keyboard Shortcuts**
-
-\ to toggle sidebar navigation
-
-/ to toggle search input
-
-[More about this update](https://www.sports-reference.com/blog/2025/11/in-page-navigation-redesign-on-basketball-reference/)
-
 ## Squad Shooting 2026 Major League Soccer
 
 - Share & Export
 
 
-  - Modify, Export & Share Table
-  - Get as Excel Workbook
-  - Get table as CSV (for Excel)
-  - Get Link to Table
-  - About Sharing Tools
-  - [Video: SR Sharing Tools & How-to](https://www.youtube.com/watch?v=MWapXbaWs_U&feature=youtu.be)
-  - [Video: Stats Table Tips & Tricks](https://www.youtube.com/watch?v=JkDLV0roT14&feature=youtu.be)
-  - [Data Usage Terms](https://www.sports-reference.com/data_use.html)
-
-- Glossary
-- Toggle Per90 Stats
-
 ## Squad Shooting 2026 Major League Soccer
 
 - Share & Export
 
-
-  - Modify, Export & Share Table
-  - Get as Excel Workbook
-  - Get table as CSV (for Excel)
-  - Get Link to Table
-  - About Sharing Tools
-  - [Video: SR Sharing Tools & How-to](https://www.youtube.com/watch?v=MWapXbaWs_U&feature=youtu.be)
-  - [Video: Stats Table Tips & Tricks](https://www.youtube.com/watch?v=JkDLV0roT14&feature=youtu.be)
-  - [Data Usage Terms](https://www.sports-reference.com/data_use.html)
-
-- Glossary
-- Toggle Per90 Stats
 
 Squad Stats
 
@@ -220,8 +96,6 @@ Squad Shooting 2026 Major League Soccer Table
 
 ## Player Shooting 2026 Major League Soccer
 
-Show Player Shooting
-
 ### About FBref.com
 
 FBref.com launched (June 13, 2018) with domestic league coverage for England, France, Germany, Italy, Spain, and United States. Since then we have been steadily expanding our coverage to include domestic leagues from over 40 countries as well as domestic cup, super cup and youth leagues from top European countries. We have also added coverage for major international cups such as the [UEFA Champions League](https://fbref.com/en/comps/8/UEFA-Champions-League-Stats) and [Copa Libertadores](https://fbref.com/en/comps/14/Copa-Libertadores-Stats).
@@ -229,8 +103,6 @@ FBref.com launched (June 13, 2018) with domestic league coverage for England, Fr
 
 FBref is the most complete sources for women's football data on the internet. This includes the entire history of the [FIFA Women's World Cup](https://fbref.com/en/comps/106/history/Womens-World-Cup-Seasons) as well as recent domestic league seasons from nine countries.
 
-
-View Additional Information
 
 Note that player records are likely not complete for their careers. Players may come from or move to leagues we don't currently cover. This issue will go down over time, as we add new leagues and seasons.
 
