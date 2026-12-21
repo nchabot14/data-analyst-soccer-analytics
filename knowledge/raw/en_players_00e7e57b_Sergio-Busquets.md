@@ -1,6 +1,6 @@
 ---
 source_url: https://fbref.com/en/players/00e7e57b/Sergio-Busquets
-scraped_at: 2026-12-15T05:46:02.950259+00:00
+scraped_at: 2026-12-21T18:18:10.563040+00:00
 source: fbref.com
 ---
 
@@ -17,9 +17,9 @@ and the actions you performed just before this error.
 More information about this error may be available
 in the server error log.
 
-Additionally, a 500 Internal Server Error
+Additionally, a 404 Not Found
 error was encountered while trying to use an ErrorDocument to handle the request.
 
 * * *
 
-Apache/2.4.71 (Debian) Server at fbref.com Port 443
+Apache/2.4.72 (Debian) Server at fbref.com Port 443

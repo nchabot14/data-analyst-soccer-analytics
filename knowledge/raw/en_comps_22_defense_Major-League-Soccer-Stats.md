@@ -1,6 +1,6 @@
 ---
 source_url: https://fbref.com/en/comps/22/defense/Major-League-Soccer-Stats
-scraped_at: 2026-12-15T05:45:42.767431+00:00
+scraped_at: 2026-12-21T18:17:54.190072+00:00
 source: fbref.com
 ---
 

@@ -1,6 +1,6 @@
 ---
 source_url: https://fbref.com/en/comps/22/Major-League-Soccer-Stats
-scraped_at: 2026-12-15T05:45:25.803185+00:00
+scraped_at: 2026-12-21T18:17:32.005905+00:00
 source: fbref.com
 ---
 
@@ -290,20 +290,15 @@ Result
 
 ### MLS Cup
 
-Dec 18
+Result
 
-![Club Crest](https://cdn.ssref.net/req/202611301/tlogo/fb/mini.3c079def.png)[NE Revolution](https://fbref.com/en/squads/3c079def/New-England-Revolution-Stats)
+![Club Crest](https://cdn.ssref.net/req/202611301/tlogo/fb/mini.ab41cb90.png)[Vancouver](https://fbref.com/en/squads/ab41cb90/Vancouver-Whitecaps-Stats)
 
+[1–0](https://fbref.com/en/matches/c1dc3c8f/Vancouver-Whitecaps-New-England-Revolution-December-18-2026-Major-League-Soccer)
 
+[NE Revolution](https://fbref.com/en/squads/3c079def/New-England-Revolution-Stats)![Club Crest](https://cdn.ssref.net/req/202611301/tlogo/fb/mini.3c079def.png)
 
-–
-
-
-
-
-[Vancouver](https://fbref.com/en/squads/ab41cb90/Vancouver-Whitecaps-Stats)![Club Crest](https://cdn.ssref.net/req/202611301/tlogo/fb/mini.ab41cb90.png)
-
-Results are from a single match.
+**Vancouver** won match in normal time.
 
 ## Squad Standard Stats 2026 Major League Soccer
 
@@ -339,7 +334,7 @@ Opponent Stats
 | [Inter Miami](https://fbref.com/en/squads/cb8b86a2/Inter-Miami-Stats) | 29 | 28.8 | 57.1 | 34 | 374 | 3,060 | 34.0 | 78 | 56 | 134 | 75 | 3 | 4 | 88 | 3 | 2.29 | 1.65 | 3.94 | 2.21 | 3.85 |
 | [LA Galaxy](https://fbref.com/en/squads/d8b46897/LA-Galaxy-Stats) | 30 | 28.4 | 48.4 | 34 | 374 | 3,060 | 34.0 | 48 | 33 | 81 | 45 | 3 | 3 | 70 | 6 | 1.41 | 0.97 | 2.38 | 1.32 | 2.29 |
 | [LAFC](https://fbref.com/en/squads/81d817a3/Los-Angeles-FC-Stats) | 34 | 30.4 | 47.1 | 34 | 374 | 3,060 | 34.0 | 49 | 38 | 87 | 48 | 1 | 1 | 59 | 1 | 1.44 | 1.12 | 2.56 | 1.41 | 2.53 |
-| [Minnesota Utd](https://fbref.com/en/squads/99ea75a6/Minnesota-United-Stats) | 30 | 27.4 | 46.4 | 34 | 374 | 3,060 | 34.0 | 54 | 42 | 96 | 51 | 3 | 4 | 70 | 1 | 1.59 | 1.24 | 2.82 | 1.50 | 2.74 |
+| [Minnesota Utd](https://fbref.com/en/squads/99ea75a6/Minnesota-United-Stats) | 30 | 27.5 | 46.4 | 34 | 374 | 3,060 | 34.0 | 54 | 42 | 96 | 51 | 3 | 4 | 70 | 1 | 1.59 | 1.24 | 2.82 | 1.50 | 2.74 |
 | [Nashville SC](https://fbref.com/en/squads/35f1b818/Nashville-SC-Stats) | 24 | 27.9 | 54.4 | 34 | 374 | 3,060 | 34.0 | 68 | 46 | 114 | 64 | 4 | 4 | 56 | 1 | 2.00 | 1.35 | 3.35 | 1.88 | 3.24 |
 | [NE Revolution](https://fbref.com/en/squads/3c079def/New-England-Revolution-Stats) | 32 | 26.7 | 50.7 | 34 | 374 | 3,060 | 34.0 | 55 | 41 | 96 | 48 | 7 | 8 | 55 | 0 | 1.62 | 1.21 | 2.82 | 1.41 | 2.62 |
 | [NYCFC](https://fbref.com/en/squads/64e81410/New-York-City-FC-Stats) | 30 | 26.8 | 54.1 | 34 | 374 | 3,060 | 34.0 | 48 | 33 | 81 | 41 | 7 | 9 | 58 | 1 | 1.41 | 0.97 | 2.38 | 1.21 | 2.18 |
@@ -350,8 +345,8 @@ Opponent Stats
 | [Real Salt Lake](https://fbref.com/en/squads/f7d86a43/Real-Salt-Lake-Stats) | 35 | 27.2 | 49.3 | 34 | 374 | 3,060 | 34.0 | 50 | 43 | 93 | 50 | 0 | 0 | 78 | 1 | 1.47 | 1.26 | 2.74 | 1.47 | 2.74 |
 | [San Diego FC](https://fbref.com/en/squads/91b092e1/San-Diego-FC-Stats) | 33 | 26.8 | 59.9 | 34 | 374 | 3,060 | 34.0 | 56 | 39 | 95 | 46 | 10 | 12 | 66 | 8 | 1.65 | 1.15 | 2.79 | 1.35 | 2.50 |
 | [Seattle Sounders](https://fbref.com/en/squads/6218ebd4/Seattle-Sounders-Stats) | 32 | 27.9 | 51.3 | 34 | 374 | 3,060 | 34.0 | 44 | 32 | 76 | 42 | 2 | 3 | 56 | 1 | 1.29 | 0.94 | 2.24 | 1.24 | 2.18 |
-| [SJ Earthquakes](https://fbref.com/en/squads/ca460650/San-Jose-Earthquakes-Stats) | 28 | 27.2 | 48.5 | 34 | 374 | 3,060 | 34.0 | 56 | 43 | 99 | 52 | 4 | 7 | 77 | 2 | 1.65 | 1.26 | 2.91 | 1.53 | 2.79 |
-| [Sporting KC](https://fbref.com/en/squads/4acb0537/Sporting-Kansas-City-Stats) | 30 | 25.8 | 44.8 | 34 | 374 | 3,060 | 34.0 | 40 | 28 | 68 | 39 | 1 | 2 | 62 | 3 | 1.18 | 0.82 | 2.00 | 1.15 | 1.97 |
+| [SJ Earthquakes](https://fbref.com/en/squads/ca460650/San-Jose-Earthquakes-Stats) | 28 | 27.3 | 48.5 | 34 | 374 | 3,060 | 34.0 | 56 | 43 | 99 | 52 | 4 | 7 | 77 | 2 | 1.65 | 1.26 | 2.91 | 1.53 | 2.79 |
+| [Sporting KC](https://fbref.com/en/squads/4acb0537/Sporting-Kansas-City-Stats) | 30 | 25.9 | 44.8 | 34 | 374 | 3,060 | 34.0 | 40 | 28 | 68 | 39 | 1 | 2 | 62 | 3 | 1.18 | 0.82 | 2.00 | 1.15 | 1.97 |
 | [St. Louis City](https://fbref.com/en/squads/bd97ac1f/St-Louis-City-Stats) | 32 | 27.8 | 52.6 | 34 | 374 | 3,060 | 34.0 | 58 | 40 | 98 | 55 | 3 | 3 | 67 | 3 | 1.71 | 1.18 | 2.88 | 1.62 | 2.79 |
 | [Toronto FC](https://fbref.com/en/squads/130f43fa/Toronto-FC-Stats) | 34 | 28.0 | 46.0 | 34 | 374 | 3,060 | 34.0 | 48 | 38 | 86 | 48 | 0 | 0 | 62 | 3 | 1.41 | 1.12 | 2.53 | 1.41 | 2.53 |
 | [Vancouver](https://fbref.com/en/squads/ab41cb90/Vancouver-Whitecaps-Stats) | 32 | 27.2 | 55.1 | 34 | 374 | 3,060 | 34.0 | 73 | 50 | 123 | 66 | 7 | 8 | 68 | 3 | 2.15 | 1.47 | 3.62 | 1.94 | 3.41 |
@@ -367,7 +362,7 @@ Squad Standard Stats 2026 Major League Soccer Table
 | [vs CF Montréal](https://fbref.com/en/squads/fc22273c/CF-Montreal-Stats) | 32 | 27.5 | 52.2 | 34 | 374 | 3,060 | 34.0 | 67 | 35 | 102 | 61 | 6 | 6 | 64 | 4 | 1.97 | 1.03 | 3.00 | 1.79 | 2.82 |
 | [vs Charlotte](https://fbref.com/en/squads/eb57545a/Charlotte-FC-Stats) | 26 | 27.2 | 53.6 | 34 | 374 | 3,060 | 34.0 | 50 | 38 | 88 | 48 | 2 | 2 | 80 | 4 | 1.47 | 1.12 | 2.59 | 1.41 | 2.53 |
 | [vs Chicago Fire](https://fbref.com/en/squads/f9940243/Chicago-Fire-Stats) | 32 | 27.2 | 48.3 | 34 | 374 | 3,060 | 34.0 | 53 | 38 | 91 | 48 | 5 | 5 | 67 | 2 | 1.56 | 1.12 | 2.68 | 1.41 | 2.53 |
-| [vs Colorado Rapids](https://fbref.com/en/squads/415b4465/Colorado-Rapids-Stats) | 32 | 28.0 | 44.5 | 34 | 374 | 3,060 | 34.0 | 47 | 33 | 80 | 44 | 3 | 3 | 74 | 8 | 1.38 | 0.97 | 2.35 | 1.29 | 2.26 |
+| [vs Colorado Rapids](https://fbref.com/en/squads/415b4465/Colorado-Rapids-Stats) | 32 | 28.1 | 44.5 | 34 | 374 | 3,060 | 34.0 | 47 | 33 | 80 | 44 | 3 | 3 | 74 | 8 | 1.38 | 0.97 | 2.35 | 1.29 | 2.26 |
 | [vs Columbus Crew](https://fbref.com/en/squads/529ba333/Columbus-Crew-Stats) | 33 | 27.4 | 45.2 | 34 | 374 | 3,060 | 34.0 | 52 | 40 | 92 | 47 | 5 | 6 | 75 | 3 | 1.53 | 1.18 | 2.71 | 1.38 | 2.56 |
 | [vs D.C. United](https://fbref.com/en/squads/44117292/DC-United-Stats) | 27 | 27.6 | 60.6 | 34 | 374 | 3,060 | 34.0 | 60 | 38 | 98 | 56 | 4 | 5 | 66 | 2 | 1.76 | 1.12 | 2.88 | 1.65 | 2.76 |
 | [vs FC Cincinnati](https://fbref.com/en/squads/e9ea41b2/FC-Cincinnati-Stats) | 29 | 27.5 | 49.3 | 34 | 374 | 3,060 | 34.0 | 72 | 50 | 122 | 63 | 9 | 10 | 59 | 0 | 2.12 | 1.47 | 3.59 | 1.85 | 3.32 |
@@ -386,7 +381,7 @@ Squad Standard Stats 2026 Major League Soccer Table
 | [vs RB New York](https://fbref.com/en/squads/69a0fb10/Red-Bull-New-York-Stats) | 34 | 27.5 | 48.4 | 34 | 374 | 3,060 | 34.0 | 59 | 43 | 102 | 54 | 5 | 6 | 59 | 2 | 1.74 | 1.26 | 3.00 | 1.59 | 2.85 |
 | [vs Real Salt Lake](https://fbref.com/en/squads/f7d86a43/Real-Salt-Lake-Stats) | 35 | 27.7 | 50.7 | 34 | 374 | 3,060 | 34.0 | 50 | 36 | 86 | 48 | 2 | 2 | 70 | 2 | 1.47 | 1.06 | 2.53 | 1.41 | 2.47 |
 | [vs San Diego FC](https://fbref.com/en/squads/91b092e1/San-Diego-FC-Stats) | 33 | 27.5 | 40.1 | 34 | 374 | 3,060 | 34.0 | 62 | 49 | 111 | 59 | 3 | 4 | 77 | 4 | 1.82 | 1.44 | 3.26 | 1.74 | 3.18 |
-| [vs Seattle Sounders](https://fbref.com/en/squads/6218ebd4/Seattle-Sounders-Stats) | 32 | 27.3 | 48.7 | 34 | 374 | 3,060 | 34.0 | 46 | 37 | 83 | 44 | 2 | 3 | 46 | 0 | 1.35 | 1.09 | 2.44 | 1.29 | 2.38 |
+| [vs Seattle Sounders](https://fbref.com/en/squads/6218ebd4/Seattle-Sounders-Stats) | 32 | 27.4 | 48.7 | 34 | 374 | 3,060 | 34.0 | 46 | 37 | 83 | 44 | 2 | 3 | 46 | 0 | 1.35 | 1.09 | 2.44 | 1.29 | 2.38 |
 | [vs SJ Earthquakes](https://fbref.com/en/squads/ca460650/San-Jose-Earthquakes-Stats) | 28 | 27.5 | 51.5 | 34 | 374 | 3,060 | 34.0 | 49 | 41 | 90 | 46 | 3 | 3 | 64 | 5 | 1.44 | 1.21 | 2.65 | 1.35 | 2.56 |
 | [vs Sporting KC](https://fbref.com/en/squads/4acb0537/Sporting-Kansas-City-Stats) | 30 | 27.7 | 55.2 | 34 | 374 | 3,060 | 34.0 | 79 | 57 | 136 | 74 | 5 | 8 | 64 | 1 | 2.32 | 1.68 | 4.00 | 2.18 | 3.85 |
 | [vs St. Louis City](https://fbref.com/en/squads/bd97ac1f/St-Louis-City-Stats) | 32 | 27.9 | 47.4 | 34 | 374 | 3,060 | 34.0 | 48 | 35 | 83 | 45 | 3 | 3 | 71 | 5 | 1.41 | 1.03 | 2.44 | 1.32 | 2.35 |
@@ -609,7 +604,7 @@ Opponent Stats
 | [Inter Miami](https://fbref.com/en/squads/cb8b86a2/Inter-Miami-Stats) | 29 | 28.8 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 83 | 252 | 121 | 20 | 182 | 1.76 | 80 | 59 | +21 | +0.62 |
 | [LA Galaxy](https://fbref.com/en/squads/d8b46897/LA-Galaxy-Stats) | 30 | 28.4 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 81 | 218 | 153 | 21 | 145 | 1.29 | 50 | 57 | -7 | -0.21 |
 | [LAFC](https://fbref.com/en/squads/81d817a3/Los-Angeles-FC-Stats) | 34 | 30.4 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 82 | 226 | 148 | 20 | 158 | 1.38 | 52 | 40 | +12 | +0.35 |
-| [Minnesota Utd](https://fbref.com/en/squads/99ea75a6/Minnesota-United-Stats) | 30 | 27.4 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 83 | 218 | 155 | 16 | 151 | 1.29 | 56 | 58 | -2 | -0.06 |
+| [Minnesota Utd](https://fbref.com/en/squads/99ea75a6/Minnesota-United-Stats) | 30 | 27.5 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 83 | 218 | 155 | 16 | 151 | 1.29 | 56 | 58 | -2 | -0.06 |
 | [Nashville SC](https://fbref.com/en/squads/35f1b818/Nashville-SC-Stats) | 24 | 27.9 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 83 | 208 | 165 | 16 | 141 | 2.26 | 71 | 25 | +46 | +1.35 |
 | [NE Revolution](https://fbref.com/en/squads/3c079def/New-England-Revolution-Stats) | 32 | 26.7 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 84 | 231 | 145 | 15 | 161 | 1.71 | 55 | 47 | +8 | +0.24 |
 | [NYCFC](https://fbref.com/en/squads/64e81410/New-York-City-FC-Stats) | 30 | 26.8 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 83 | 232 | 141 | 19 | 164 | 1.24 | 49 | 45 | +4 | +0.12 |
@@ -620,8 +615,8 @@ Opponent Stats
 | [Real Salt Lake](https://fbref.com/en/squads/f7d86a43/Real-Salt-Lake-Stats) | 35 | 27.2 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 82 | 219 | 155 | 20 | 147 | 1.32 | 53 | 52 | +1 | +0.03 |
 | [San Diego FC](https://fbref.com/en/squads/91b092e1/San-Diego-FC-Stats) | 33 | 26.8 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 81 | 209 | 161 | 20 | 144 | 1.12 | 57 | 63 | -6 | -0.18 |
 | [Seattle Sounders](https://fbref.com/en/squads/6218ebd4/Seattle-Sounders-Stats) | 32 | 27.9 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 79 | 213 | 161 | 25 | 134 | 1.35 | 44 | 46 | -2 | -0.06 |
-| [SJ Earthquakes](https://fbref.com/en/squads/ca460650/San-Jose-Earthquakes-Stats) | 28 | 27.2 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 81 | 215 | 158 | 21 | 147 | 1.53 | 57 | 51 | +6 | +0.18 |
-| [Sporting KC](https://fbref.com/en/squads/4acb0537/Sporting-Kansas-City-Stats) | 30 | 25.8 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 81 | 226 | 145 | 21 | 155 | 0.76 | 40 | 81 | -41 | -1.21 |
+| [SJ Earthquakes](https://fbref.com/en/squads/ca460650/San-Jose-Earthquakes-Stats) | 28 | 27.3 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 81 | 215 | 158 | 21 | 147 | 1.53 | 57 | 51 | +6 | +0.18 |
+| [Sporting KC](https://fbref.com/en/squads/4acb0537/Sporting-Kansas-City-Stats) | 30 | 25.9 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 81 | 226 | 145 | 21 | 155 | 0.76 | 40 | 81 | -41 | -1.21 |
 | [St. Louis City](https://fbref.com/en/squads/bd97ac1f/St-Louis-City-Stats) | 32 | 27.8 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 83 | 223 | 150 | 18 | 154 | 1.59 | 59 | 48 | +11 | +0.32 |
 | [Toronto FC](https://fbref.com/en/squads/130f43fa/Toronto-FC-Stats) | 34 | 28.0 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 82 | 238 | 133 | 22 | 169 | 1.15 | 52 | 67 | -15 | -0.44 |
 | [Vancouver](https://fbref.com/en/squads/ab41cb90/Vancouver-Whitecaps-Stats) | 32 | 27.2 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 81 | 217 | 154 | 22 | 152 | 1.88 | 74 | 34 | +40 | +1.18 |
@@ -637,7 +632,7 @@ Squad Playing Time 2026 Major League Soccer Table
 | [vs CF Montréal](https://fbref.com/en/squads/fc22273c/CF-Montreal-Stats) | 32 | 27.5 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 81 | 222 | 149 | 21 | 156 | 2.00 | 69 | 37 | +32 | +0.94 |
 | [vs Charlotte](https://fbref.com/en/squads/eb57545a/Charlotte-FC-Stats) | 26 | 27.2 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 82 | 227 | 143 | 19 | 156 | 1.15 | 51 | 66 | -15 | -0.44 |
 | [vs Chicago Fire](https://fbref.com/en/squads/f9940243/Chicago-Fire-Stats) | 32 | 27.2 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 82 | 227 | 145 | 19 | 154 | 1.18 | 54 | 64 | -10 | -0.29 |
-| [vs Colorado Rapids](https://fbref.com/en/squads/415b4465/Colorado-Rapids-Stats) | 32 | 28.0 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 80 | 209 | 159 | 20 | 142 | 1.53 | 50 | 47 | +3 | +0.09 |
+| [vs Colorado Rapids](https://fbref.com/en/squads/415b4465/Colorado-Rapids-Stats) | 32 | 28.1 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 80 | 209 | 159 | 20 | 142 | 1.53 | 50 | 47 | +3 | +0.09 |
 | [vs Columbus Crew](https://fbref.com/en/squads/529ba333/Columbus-Crew-Stats) | 33 | 27.4 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 82 | 227 | 146 | 23 | 157 | 1.47 | 52 | 59 | -7 | -0.21 |
 | [vs D.C. United](https://fbref.com/en/squads/44117292/DC-United-Stats) | 27 | 27.6 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 84 | 227 | 146 | 20 | 157 | 1.68 | 61 | 39 | +22 | +0.65 |
 | [vs FC Cincinnati](https://fbref.com/en/squads/e9ea41b2/FC-Cincinnati-Stats) | 29 | 27.5 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 80 | 231 | 143 | 18 | 160 | 1.35 | 75 | 67 | +8 | +0.24 |
@@ -656,7 +651,7 @@ Squad Playing Time 2026 Major League Soccer Table
 | [vs RB New York](https://fbref.com/en/squads/69a0fb10/Red-Bull-New-York-Stats) | 34 | 27.5 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 81 | 218 | 155 | 20 | 151 | 1.59 | 62 | 48 | +14 | +0.41 |
 | [vs Real Salt Lake](https://fbref.com/en/squads/f7d86a43/Real-Salt-Lake-Stats) | 35 | 27.7 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 82 | 224 | 149 | 21 | 155 | 1.50 | 52 | 53 | -1 | -0.03 |
 | [vs San Diego FC](https://fbref.com/en/squads/91b092e1/San-Diego-FC-Stats) | 33 | 27.5 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 81 | 218 | 155 | 21 | 149 | 1.56 | 63 | 57 | +6 | +0.18 |
-| [vs Seattle Sounders](https://fbref.com/en/squads/6218ebd4/Seattle-Sounders-Stats) | 32 | 27.3 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 79 | 227 | 149 | 17 | 154 | 1.35 | 46 | 44 | +2 | +0.06 |
+| [vs Seattle Sounders](https://fbref.com/en/squads/6218ebd4/Seattle-Sounders-Stats) | 32 | 27.4 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 79 | 227 | 149 | 17 | 154 | 1.35 | 46 | 44 | +2 | +0.06 |
 | [vs SJ Earthquakes](https://fbref.com/en/squads/ca460650/San-Jose-Earthquakes-Stats) | 28 | 27.5 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 81 | 224 | 148 | 20 | 154 | 1.18 | 51 | 57 | -6 | -0.18 |
 | [vs Sporting KC](https://fbref.com/en/squads/4acb0537/Sporting-Kansas-City-Stats) | 30 | 27.7 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 81 | 215 | 160 | 19 | 144 | 2.09 | 81 | 40 | +41 | +1.21 |
 | [vs St. Louis City](https://fbref.com/en/squads/bd97ac1f/St-Louis-City-Stats) | 32 | 27.9 | 34 | 3,060 | 90 | 100 | 34.0 | 374 | 83 | 209 | 161 | 23 | 138 | 1.15 | 48 | 59 | -11 | -0.32 |
@@ -1313,17 +1308,17 @@ Squad Miscellaneous Stats 2026 Major League Soccer Table
 
 #### Points per Match
 
-1.[Ralph Priso](https://fbref.com/en/players/acb3e899/Ralph-Priso) • [Vancouver](https://fbref.com/en/squads/ab41cb90/Vancouver-Whitecaps-Stats) 2.32
+1.[Ralph Priso](https://fbref.com/en/players/acb3e899/Ralph-Priso) • [Vancouver](https://fbref.com/en/squads/ab41cb90/Vancouver-Whitecaps-Stats) 2.35
 
-2.[Sebastian Berhalter](https://fbref.com/en/players/f33ee427/Sebastian-Berhalter) • [Vancouver](https://fbref.com/en/squads/ab41cb90/Vancouver-Whitecaps-Stats) 2.29
+2.[Thomas Müller](https://fbref.com/en/players/3c6089ab/Thomas-Muller) • [Vancouver](https://fbref.com/en/squads/ab41cb90/Vancouver-Whitecaps-Stats) 2.30
 
-3.[Thomas Müller](https://fbref.com/en/players/3c6089ab/Thomas-Muller) • [Vancouver](https://fbref.com/en/squads/ab41cb90/Vancouver-Whitecaps-Stats) 2.28
+3.[Sebastian Berhalter](https://fbref.com/en/players/f33ee427/Sebastian-Berhalter) • [Vancouver](https://fbref.com/en/squads/ab41cb90/Vancouver-Whitecaps-Stats) 2.29
 
 4.[Jeison Palacios](https://fbref.com/en/players/44014034/Jeison-Palacios) • [Nashville SC](https://fbref.com/en/squads/35f1b818/Nashville-SC-Stats) 2.21
 
-5.[Cristian Espinoza](https://fbref.com/en/players/9c794a80/Cristian-Espinoza) • [Nashville SC](https://fbref.com/en/squads/35f1b818/Nashville-SC-Stats) 2.19
+5.[Édier Ocampo](https://fbref.com/en/players/a2484ef5/Edier-Ocampo) • [Vancouver](https://fbref.com/en/squads/ab41cb90/Vancouver-Whitecaps-Stats) 2.20
 
-6.[Édier Ocampo](https://fbref.com/en/players/a2484ef5/Edier-Ocampo) • [Vancouver](https://fbref.com/en/squads/ab41cb90/Vancouver-Whitecaps-Stats) 2.18
+6.[Cristian Espinoza](https://fbref.com/en/players/9c794a80/Cristian-Espinoza) • [Nashville SC](https://fbref.com/en/squads/35f1b818/Nashville-SC-Stats) 2.19
 
 7.[Edvard Sandvik Tagseth](https://fbref.com/en/players/215918bf/Edvard-Sandvik-Tagseth) • [Nashville SC](https://fbref.com/en/squads/35f1b818/Nashville-SC-Stats) 2.17
 
@@ -1333,7 +1328,7 @@ Squad Miscellaneous Stats 2026 Major League Soccer Table
 
 [Daniel Lovitz](https://fbref.com/en/players/db97d838/Daniel-Lovitz) • [Nashville SC](https://fbref.com/en/squads/35f1b818/Nashville-SC-Stats) 2.17
 
-[Compare Leaders](https://fbref.com/en/stathead/player_comparison.cgi?request=1&sum=0&comp_type=spec&dom_lg=1&spec_comps=22&player_id1=acb3e899&p1yrfrom=2026&player_id2=f33ee427&p2yrfrom=2026&player_id3=3c6089ab&p3yrfrom=2026&player_id4=44014034&p4yrfrom=2026&player_id5=9c794a80&p5yrfrom=2026&player_id6=a2484ef5&p6yrfrom=2026&player_id7=215918bf&p7yrfrom=2026)
+[Compare Leaders](https://fbref.com/en/stathead/player_comparison.cgi?request=1&sum=0&comp_type=spec&dom_lg=1&spec_comps=22&player_id1=acb3e899&p1yrfrom=2026&player_id2=3c6089ab&p2yrfrom=2026&player_id3=f33ee427&p3yrfrom=2026&player_id4=44014034&p4yrfrom=2026&player_id5=a2484ef5&p5yrfrom=2026&player_id6=9c794a80&p6yrfrom=2026&player_id7=215918bf&p7yrfrom=2026)
 
 #### Plus/Minus
 

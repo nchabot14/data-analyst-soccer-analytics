@@ -1,6 +1,6 @@
 ---
 source_url: https://www.americansocceranalysis.com/home/2023/11/15/mls-expected-goals-leaders
-scraped_at: 2026-12-15T05:46:26.677635+00:00
+scraped_at: 2026-12-21T18:18:33.772648+00:00
 source: americansocceranalysis.com
 ---
 
@@ -17,6 +17,20 @@ American Soccer Analysis — American Soccer Analysis
 [![American Soccer Analysis](https://images.squarespace-cdn.com/content/v1/5352fb7ce4b0bf79997bfc81/1435180609079-51SLX979FJ44N8A4R9PG/banner-03.png?format=1500w)](https://www.americansocceranalysis.com/)
 
 No results found
+
+[December 19, 2026](https://www.americansocceranalysis.com/home/2026/12/19/the-2027-mls-superdraft-big-board)
+
+# [The 2027 MLS SuperDraft Big Board](https://www.americansocceranalysis.com/home/2026/12/19/the-2027-mls-superdraft-big-board)
+
+[December 19, 2026](https://www.americansocceranalysis.com/home/2026/12/19/the-2027-mls-superdraft-big-board)/[Paul Harvey](https://www.americansocceranalysis.com/home?author=62a78ae6d71b55766d879eef)
+
+[By Paul Harvey](https://bsky.app/profile/paulharvey.theoutfield.nyc)
+
+The final “offseason” before a brand new calendar continues apace, and with it one of the major offseason roster building events of the season: the MLS Superdraft. Every year, it seems like the draft is set to be more marginal than the prior years, but it still manages to surprise. In the 2026 draft alone, four players saw over 1000 MLS minutes, another three saw over 500, and an additional eight saw some play time in MLS over the course of the year. Agustin Resch had the best season of all, seeing 2400 mostly serviceable minutes for a playoff-making Houston Dynamo squad.
+
+This will be my fourth year covering the available draft options, and exploring the oddity that is the draft. Unlike the NFL or the NBA, the vast majority of talent that enters the league does not go through the draft. MLS is also, generally speaking, not one of the top tier leagues in the world. That means the draft exists in a weird space.
+
+[Read More](https://www.americansocceranalysis.com/home/2026/12/19/the-2027-mls-superdraft-big-board)
 
 [December 14, 2026](https://www.americansocceranalysis.com/home/2026/12/14/what-pressing-really-measures-in-mls)
 
@@ -151,17 +165,3 @@ Without publicly available pressing data (RIP pressing data on FBref), understan
 For reasons unbeknownst to me, the algorithm decided to surface a lot of people talking about the upcoming change in the MLS schedule for the 2027/28 season. Maybe it’s the crisp fall air, the departure from the hottest summer I’ve ever experienced, [people excited for a super El Nino](https://weather.com/2026/10/08/news/weather/super-el-nino-update-winter), I don’t know.
 
 [Read More](https://www.americansocceranalysis.com/home/2026/10/14/winter-is-coming)
-
-[September 17, 2026](https://www.americansocceranalysis.com/home/2026/9/17/hot-foot-fallacy)
-
-# [Hot... Foot? Fallacy](https://www.americansocceranalysis.com/home/2026/9/17/hot-foot-fallacy)
-
-[September 17, 2026](https://www.americansocceranalysis.com/home/2026/9/17/hot-foot-fallacy)/[Kieran Doyle-Davis](https://www.americansocceranalysis.com/home?author=64cc01e9381e04732b9b0e98)
-
-[![Hot... Foot? Fallacy](https://images.squarespace-cdn.com/content/v1/5352fb7ce4b0bf79997bfc81/1789694856711-VTMKDSTGCD96EWVYEDG2/02_01-raw-conversion_conversion-rate-by-what-came-before.png)](https://www.americansocceranalysis.com/home/2026/9/17/hot-foot-fallacy)
-
-[By Kieran Doyle](https://bsky.app/profile/kierdoyle.bsky.social)
-
-Finishing is a fairly contentious topic when it comes to the world of soccer analytics. The somewhat mainstream analytics practitioner opinion can be summed up as follows: finishing is objectively a skill that exists, but the majority of players possess a skill level that impacts the underlying finishing rate to a much smaller degree than the random noise of sometimes ball go in. This is the thing with soccer as a sport as a whole. Feet are just so much worse than hands. One topic that this has made me think about is the whole hot hand fallacy. Do feet, which are much less good at manipulating balls than hands, get hot? I’m going to try and avoid being too academic and stiff here, but bear with me.
-
-[Read More](https://www.americansocceranalysis.com/home/2026/9/17/hot-foot-fallacy)

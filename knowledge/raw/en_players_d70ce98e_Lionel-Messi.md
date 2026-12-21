@@ -1,6 +1,6 @@
 ---
 source_url: https://fbref.com/en/players/d70ce98e/Lionel-Messi
-scraped_at: 2026-12-15T05:46:00.462533+00:00
+scraped_at: 2026-12-21T18:18:08.024920+00:00
 source: fbref.com
 ---
 
@@ -1333,8 +1333,8 @@ Wages Table
 
 [Wikipedia](https://en.wikipedia.org/wiki/Lionel%20Messi)
 · [FIFA.com](https://fbref.com/en/players/d70ce98e/229397)
-· [BDFutbol.com](http://www.bdfutbol.com/en/j/j1753.html)
 · [Transfermarkt.com](https://www.transfermarkt.com/xx-xx/profil/spieler/28003)
+· [BDFutbol.com](http://www.bdfutbol.com/en/j/j1753.html)
 · [Soccerway.com](http://www.soccerway.com/matches/2007/09/22/spain/primera-division/futbol-club-barcelona/sevilla-fut)
 · [Wikidata](https://www.wikidata.org/wiki/Q615)
 
